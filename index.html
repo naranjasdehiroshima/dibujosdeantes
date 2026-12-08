@@ -1,0 +1,531 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="referrer" content="no-referrer-when-downgrade">
+<title>Dibujos de Antes</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect x='6' y='14' width='52' height='38' rx='9' fill='%23f2b134'/><rect x='12' y='20' width='34' height='26' rx='5' fill='%23251a14'/><circle cx='52' cy='26' r='2.5' fill='%23251a14'/><circle cx='52' cy='34' r='2.5' fill='%23251a14'/><path d='M22 14 14 4M42 14l8-10' stroke='%23f2b134' stroke-width='3'/></svg>">
+<style>
+:root{
+  --bg:#17110d; --bg2:#211812; --panel:#2a1f18; --line:#3b2d23;
+  --ink:#f4e9dc; --mut:#b9a796; --dim:#8a7867;
+  --sol:#f2b134; --tomate:#e0573b; --cielo:#5fb3c9; --hierba:#8cc265;
+  --r:14px;
+  --serif: "Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua",Georgia,serif;
+  --sans: system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 var(--sans)}
+body{background:
+  radial-gradient(1200px 500px at 85% -10%, #3a2414 0%, transparent 60%),
+  radial-gradient(900px 400px at -10% 0%, #2b1e15 0%, transparent 55%), var(--bg);
+  min-height:100vh}
+a{color:var(--sol)}
+button,select,input{font:inherit;color:inherit}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+header.top{display:flex;align-items:center;gap:18px;padding:22px 0 10px;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--ink)}
+.logo svg{width:46px;height:46px}
+.logo b{font:700 28px/1 var(--serif);letter-spacing:.2px}
+.logo small{display:block;color:var(--mut);font-size:13px;margin-top:4px;letter-spacing:.3px}
+nav.tabs{margin-left:auto;display:flex;gap:6px}
+nav.tabs a{padding:8px 14px;border-radius:999px;text-decoration:none;color:var(--mut);border:1px solid var(--line)}
+nav.tabs a.on{background:var(--sol);color:#251a14;border-color:var(--sol);font-weight:600}
+
+.filters{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:18px 0 8px}
+.chip{padding:7px 13px;border-radius:999px;border:1px solid var(--line);background:var(--bg2);cursor:pointer;color:var(--mut);font-size:14px}
+.chip.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.filters select,.filters input,.buscador input,.buscador select{background:var(--bg2);border:1px solid var(--line);border-radius:10px;padding:8px 12px}
+.filters input{flex:1;min-width:200px}
+
+h2.sec{font:600 20px/1.2 var(--serif);margin:28px 0 12px;color:var(--ink)}
+h2.sec span{color:var(--dim);font:400 14px var(--sans);margin-left:8px}
+
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(205px,1fr));gap:18px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;cursor:pointer;text-decoration:none;color:inherit;display:flex;flex-direction:column;transition:transform .15s,border-color .15s}
+.card:hover{transform:translateY(-3px);border-color:var(--sol)}
+.thumb{aspect-ratio:4/3;background:#120d0a center/cover no-repeat;position:relative}
+.thumb .ph{position:absolute;inset:0;display:grid;place-items:center;padding:14px;text-align:center;font:700 20px/1.15 var(--serif);color:#251a14}
+.card .meta{padding:11px 13px 13px;display:flex;flex-direction:column;gap:6px;flex:1}
+.card .t{font-weight:650;line-height:1.25}
+.card .s{color:var(--dim);font-size:13px}
+.badges{display:flex;flex-wrap:wrap;gap:5px}
+.b{font-size:11.5px;padding:2px 7px;border-radius:6px;background:#3a2b20;color:var(--mut);letter-spacing:.2px}
+.b.es{background:#4a2a1c;color:#ffb995}.b.ca{background:#4a3c14;color:#ffd970}.b.va{background:#3f2e16;color:#ffc970}
+.b.sop{background:#1d3038;color:#9fdced}
+
+.cont{display:flex;gap:14px;overflow-x:auto;padding-bottom:6px;scroll-snap-type:x mandatory}
+.cont .card{min-width:240px;max-width:240px;scroll-snap-align:start}
+.bar{height:4px;background:#00000066}.bar i{display:block;height:100%;background:var(--tomate)}
+
+/* serie */
+.serie-head{display:grid;grid-template-columns:260px 1fr;gap:26px;margin:22px 0}
+.serie-head .thumb{border-radius:var(--r);border:1px solid var(--line)}
+.serie-head h1{font:700 38px/1.05 var(--serif);margin:0 0 6px}
+.serie-head .orig{color:var(--mut);font-style:italic;margin-bottom:10px}
+.serie-head p{color:var(--mut);max-width:70ch}
+.fuentes{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 4px}
+.fuente-btn{border:1px solid var(--line);background:var(--bg2);border-radius:12px;padding:9px 13px;cursor:pointer;text-align:left}
+.fuente-btn.on{border-color:var(--sol);box-shadow:0 0 0 1px var(--sol) inset}
+.fuente-btn small{display:block;color:var(--dim);font-size:12px}
+.nota{background:#2f2418;border-left:3px solid var(--sol);padding:9px 13px;border-radius:8px;color:var(--mut);font-size:14px;margin:12px 0}
+
+.sala{display:grid;grid-template-columns:minmax(0,1fr) 360px;gap:20px;align-items:start}
+.pantalla{background:#000;border-radius:var(--r);overflow:hidden;border:1px solid var(--line);aspect-ratio:16/9;display:grid;place-items:center;position:relative}
+.pantalla video,.pantalla iframe{width:100%;height:100%;border:0;background:#000;display:block}
+.pantalla .vacia{color:var(--dim);text-align:center;padding:20px}
+.controles{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:10px 0 0}
+.btn{border:1px solid var(--line);background:var(--bg2);padding:7px 12px;border-radius:10px;cursor:pointer;text-decoration:none;color:var(--ink);font-size:14px;display:inline-flex;gap:6px;align-items:center}
+.btn:hover{border-color:var(--sol)}
+.btn.pri{background:var(--sol);color:#251a14;border-color:var(--sol);font-weight:600}
+.ahora{font:600 18px/1.3 var(--serif);margin:12px 0 0}
+.ahora small{display:block;color:var(--dim);font:400 13px var(--sans)}
+
+.lista{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);max-height:72vh;overflow:auto}
+.lista h4{margin:0;padding:10px 14px;font-size:13px;color:var(--sol);background:#221912;position:sticky;top:0;z-index:1;border-bottom:1px solid var(--line);letter-spacing:.3px}
+.ep{display:flex;gap:10px;padding:9px 14px;border-bottom:1px solid #33271e;cursor:pointer;align-items:flex-start}
+.ep:hover{background:#33261c}
+.ep.on{background:#3d2c1d}
+.ep .n{color:var(--dim);font-variant-numeric:tabular-nums;min-width:26px;font-size:13px;padding-top:1px}
+.ep .x{flex:1;font-size:14px;line-height:1.35}
+.ep .x small{display:block;color:var(--dim);font-size:12px}
+.ep .ok{color:var(--hierba);font-size:13px}
+.ep.descarga{cursor:default;opacity:.8}
+.carga{padding:18px;color:var(--dim)}
+.err{color:#ff9d86}
+
+/* buscador */
+.buscador{display:flex;gap:10px;flex-wrap:wrap;margin:18px 0}
+.buscador input{flex:1;min-width:240px}
+.res{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:14px}
+.ri{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column}
+.ri .thumb{aspect-ratio:16/9}
+.ri .meta{padding:10px 12px;display:flex;flex-direction:column;gap:6px;font-size:14px;flex:1}
+.ri code{font-size:11.5px;color:var(--dim);word-break:break-all}
+.ri .acc{display:flex;gap:6px;flex-wrap:wrap;margin-top:auto}
+.mas{margin:18px 0;padding:14px;background:var(--panel);border:1px solid var(--line);border-radius:var(--r)}
+.mas label{display:flex;gap:10px;padding:6px 0;border-bottom:1px solid #33271e;font-size:14px;align-items:flex-start}
+.mas label code{color:var(--dim);font-size:12px;display:block;word-break:break-all}
+
+dialog{background:var(--panel);color:var(--ink);border:1px solid var(--line);border-radius:var(--r);max-width:720px;width:92vw}
+dialog::backdrop{background:#000a}
+dialog textarea{width:100%;min-height:260px;background:#120d0a;color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:10px;font:13px/1.45 ui-monospace,Menlo,Consolas,monospace}
+
+footer{color:var(--dim);font-size:13px;padding:40px 0 30px;border-top:1px solid var(--line);margin-top:50px}
+@media (max-width:900px){
+  .sala{grid-template-columns:1fr}
+  .serie-head{grid-template-columns:1fr}
+  .serie-head .thumb{max-width:320px}
+  .serie-head h1{font-size:30px}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <a class="logo" href="#/">
+      <svg viewBox="0 0 64 64" aria-hidden="true"><rect x="6" y="14" width="52" height="38" rx="9" fill="#f2b134"/><rect x="12" y="20" width="34" height="26" rx="5" fill="#251a14"/><circle cx="52" cy="26" r="2.5" fill="#251a14"/><circle cx="52" cy="34" r="2.5" fill="#251a14"/><path d="M22 14 14 4M42 14l8-10" stroke="#f2b134" stroke-width="3" stroke-linecap="round"/><path d="M18 40c4-8 8-12 11-12s5 3 9 3" stroke="#e0573b" stroke-width="3" fill="none" stroke-linecap="round"/></svg>
+      <span><b>Dibujos de Antes</b><small>Series y animación clásica · castellano i català</small></span>
+    </a>
+    <nav class="tabs">
+      <a href="#/" data-tab="inicio">Catálogo</a>
+      <a href="tele.html">📺 La tele</a>
+      <a href="tele.html#videoclub">📼 Videoclub</a>
+      <a href="#/buscar" data-tab="buscar">Buscar en archive.org</a>
+    </nav>
+  </header>
+  <main id="app"></main>
+  <footer>
+    Uso privado y familiar, sin ánimo de lucro. Esta web no aloja ningún vídeo: solo enlaza y reproduce material público de
+    <a href="https://archive.org" target="_blank" rel="noopener">Internet Archive</a> y YouTube, que sigue en su sitio original.
+    Si eres titular de derechos y quieres que se quite un enlace, escribe a <a href="mailto:kinoluiggi@gmail.com">kinoluiggi@gmail.com</a>.
+  </footer>
+</div>
+
+<dialog id="dlg">
+  <h3 id="dlg-t" style="margin-top:0"></h3>
+  <p id="dlg-p" style="color:var(--mut);font-size:14px"></p>
+  <textarea id="dlg-txt" readonly></textarea>
+  <div class="controles"><button class="btn pri" id="dlg-copy">Copiar</button><button class="btn" onclick="dlg.close()">Cerrar</button></div>
+</dialog>
+
+<script src="catalogo.js"></script>
+<script src="nucleo.js"></script>
+<script>
+"use strict";
+const app = $("#app");
+const dlg = $("#dlg");
+/* ---------- vista: catálogo ---------- */
+const F = store.get("dda:filtros", {idioma: "todos", soporte: "", texto: "", orden: "titulo"});
+function vistaInicio() {
+  const p = progreso();
+  const seguir = Object.entries(p).filter(([, v]) => v.d && v.t / v.d < 0.92 && v.t > 30).sort((a, b) => b[1].ts - a[1].ts).slice(0, 10);
+  const chips = [["todos","Todos"],["es","Castellano"],["ca","Català"],["otros","Otros idiomas"]];
+  app.innerHTML = `
+    ${seguir.length ? `<h2 class="sec">Seguir viendo</h2><div class="cont">${seguir.map(([k, v]) => {
+      const s = CAT.find(x => x.id === v.serie); if (!s) return "";
+      return `<a class="card" href="#/serie/${esc(s.id)}/${v.fuente}/${encodeURIComponent(k)}">${thumbHTML(s)}<div class="bar"><i style="width:${Math.round(100 * v.t / v.d)}%"></i></div><div class="meta"><div class="t">${esc(s.titulo)}</div><div class="s">${esc(v.titulo)}</div></div></a>`;
+    }).join("")}</div>` : ""}
+    <div class="filters">
+      ${chips.map(([v, l]) => `<button class="chip ${F.idioma === v ? "on" : ""}" data-idioma="${v}">${l}</button>`).join("")}
+      <select id="f-sop"><option value="">Cualquier soporte</option>${SOPORTES.map(x => `<option ${F.soporte === x ? "selected" : ""}>${x}</option>`).join("")}</select>
+      <select id="f-ord"><option value="titulo">Orden alfabético</option><option value="anyo" ${F.orden === "anyo" ? "selected" : ""}>Por año</option></select>
+      <input id="f-txt" type="search" placeholder="Buscar serie, estudio, año…" value="${esc(F.texto)}">
+    </div>
+    <div id="lista-series"></div>`;
+  app.querySelectorAll("[data-idioma]").forEach(b => b.onclick = () => { F.idioma = b.dataset.idioma; guardarF(); vistaInicio(); });
+  $("#f-sop").onchange = e => { F.soporte = e.target.value; guardarF(); pintarSeries(); };
+  $("#f-ord").onchange = e => { F.orden = e.target.value; guardarF(); pintarSeries(); };
+  $("#f-txt").oninput = e => { F.texto = e.target.value; guardarF(); pintarSeries(); };
+  pintarSeries();
+}
+function guardarF() { store.set("dda:filtros", F); }
+function pintarSeries() {
+  const t = F.texto.trim().toLowerCase();
+  const pend = CAT.filter(s => !sintonizable(s)).length;
+  let ls = CAT.filter(s => {
+    if (!F.pendientes && !sintonizable(s)) return false;
+    const L = idiomasDe(s);
+    if (F.idioma === "es" && !L.includes("es")) return false;
+    if (F.idioma === "ca" && !L.includes("ca") && !L.includes("va")) return false;
+    if (F.idioma === "otros" && !L.some(l => !["es","ca","va"].includes(l))) return false;
+    if (F.soporte && !soportesDe(s).includes(F.soporte)) return false;
+    if (t && ![s.titulo, s.original, s.estudio, s.pais, s.anyo, s.sinopsis].join(" ").toLowerCase().includes(t)) return false;
+    return true;
+  });
+  ls.sort(F.orden === "anyo" ? (a, b) => (a.anyo || 9999) - (b.anyo || 9999) || nat(a.titulo, b.titulo) : (a, b) => nat(a.titulo, b.titulo));
+  $("#lista-series").innerHTML = `<h2 class="sec">Series <span>${ls.length} ${F.pendientes ? "" : "con vídeo"}${pend ? ` · <a href="#" id="ver-pend">${F.pendientes ? "ocultar" : "mostrar también"} las ${pend} pendientes de encontrar</a>` : ""}</span></h2>
+    <div class="grid">${ls.map(s => `<a class="card" href="#/serie/${esc(s.id)}">${thumbHTML(s)}<div class="meta">
+      <div class="t">${esc(s.titulo)}</div>
+      <div class="s">${[s.anyo, s.pais].filter(Boolean).map(esc).join(" · ")}</div>
+      ${sintonizable(s) ? badges(idiomasDe(s), soportesDe(s)) : `<div class="badges"><span class="b">pendiente</span></div>`}</div></a>`).join("") || `<p class="carga">No hay nada con esos filtros.</p>`}</div>`;
+  const vp = $("#ver-pend"); if (vp) vp.onclick = e => { e.preventDefault(); F.pendientes = !F.pendientes; guardarF(); pintarSeries(); };
+}
+
+/* ---------- vista: serie ---------- */
+let CTX = null;
+function vistaSerie(sid, fi = 0, epKey = null) {
+  const s = CAT.find(x => x.id === sid);
+  if (!s) { app.innerHTML = `<p class="carga">No encuentro esa serie. <a href="#/">Volver</a></p>`; return; }
+  fi = Math.min(+fi || 0, s.fuentes.length - 1);
+  const f = s.fuentes[fi];
+  app.innerHTML = `
+    <section class="serie-head">
+      ${thumbHTML(s)}
+      <div>
+        <h1>${esc(s.titulo)}</h1>
+        ${s.original && s.original !== s.titulo ? `<div class="orig">${esc(s.original)}</div>` : ""}
+        <div class="s" style="color:var(--dim)">${[s.anyo, s.pais, s.estudio, s.episodios && s.episodios + " episodios"].filter(Boolean).map(esc).join(" · ")}</div>
+        ${s.sinopsis ? `<p>${esc(s.sinopsis)}</p>` : ""}
+        <div class="fuentes">${s.fuentes.map((x, i) => `<button class="fuente-btn ${i === fi ? "on" : ""}" data-fi="${i}">${esc(x.nombre || "Versión " + (i + 1))}
+          <small>${[(x.idioma || []).map(l => IDIOMAS[l] || l).join(" / "), x.soporte, x.calidad].filter(Boolean).map(esc).join(" · ")}</small></button>`).join("")}</div>
+        ${f.nota ? `<div class="nota">${esc(f.nota)}</div>` : ""}
+      </div>
+    </section>
+    <section id="sala"></section>
+    <section id="mas"></section>`;
+  app.querySelectorAll("[data-fi]").forEach(b => b.onclick = () => { location.hash = `#/serie/${sid}/${b.dataset.fi}`; });
+  CTX = {serie: s, fi, fuente: f, eps: [], idx: -1, calidad: store.get("dda:calidad", "alta")};
+  cargarFuente(epKey);
+}
+
+async function cargarFuente(epKey) {
+  const {fuente: f, serie: s} = CTX;
+  const sala = $("#sala");
+  if (f.tipo === "youtube-lista") {
+    sala.innerHTML = `<div class="pantalla"><iframe src="https://www.youtube-nocookie.com/embed/videoseries?list=${encodeURIComponent(f.id)}" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></div>
+      <div class="controles"><a class="btn" target="_blank" rel="noopener" href="https://www.youtube.com/playlist?list=${encodeURIComponent(f.id)}">Abrir la lista en YouTube ↗</a>
+      <span class="s" style="color:var(--dim);font-size:13px">Usa el icono de lista del reproductor para elegir el capítulo.</span></div>`;
+    return;
+  }
+  if (f.tipo === "youtube-busqueda") {
+    sala.innerHTML = `<div class="pantalla"><div class="vacia">Esta versión aún no tiene una lista fija.<br><br>
+      <a class="btn pri" target="_blank" rel="noopener" href="https://www.youtube.com/results?search_query=${encodeURIComponent(f.q)}">Buscar «${esc(f.q)}» en YouTube ↗</a>
+      <br><br><small>Cuando des con la lista buena, copia su ID (lo que va después de <code>list=</code>) en <code>catalogo.js</code> con <code>tipo: "youtube-lista"</code>.</small></div></div>`;
+    return;
+  }
+  if (f.tipo === "youtube-videos") {
+    CTX.eps = (f.ids || []).map((id, i) => ({key: "yt:" + id, yt: id, titulo: (f.titulos && f.titulos[i]) || "Vídeo " + (i + 1), item: "YouTube"}));
+    montarSala(); elegirInicial(epKey); return;
+  }
+  // archive.org
+  sala.innerHTML = `<p class="carga">Cargando capítulos desde archive.org…</p>`;
+  let ids = [];
+  try {
+    if (f.tipo === "archive-busqueda") ids = (await iaSearch(f.q, 500)).map(d => d.identifier);
+    else ids = [...(f.ids || [])];
+  } catch (e) { sala.innerHTML = `<p class="carga err">No se pudo consultar archive.org (${esc(e.message)}). Prueba a recargar.</p>`; return; }
+  ids = [...new Set([...ids, ...extras(s.id, CTX.fi)])];
+  if (f.tipo === "archive-busqueda") ids.sort(nat);
+  const metas = await Promise.all(ids.map(id => iaMeta(id).then(m => ({id, m})).catch(() => ({id, m: null}))));
+  CTX.items = [];
+  const descargas = [];
+  for (const {id, m} of metas) {
+    if (!m || !m.files) { CTX.items.push({id, titulo: id, error: true, eps: []}); continue; }
+    const r = episodiosDeItem(id, m, f, s.titulo);
+    CTX.items.push({id, titulo: (m.metadata && m.metadata.title) || id, eps: r.eps, uploader: m.metadata && m.metadata.uploader});
+    descargas.push(...r.descargas.map(d => ({...d, item: id})));
+  }
+  CTX.eps = CTX.items.flatMap(it => it.eps);
+  CTX.descargas = descargas;
+  montarSala();
+  elegirInicial(epKey);
+  montarBuscarMas();
+}
+
+function montarSala() {
+  const {eps, items} = CTX;
+  const p = progreso();
+  const multi = items && items.length > 1;
+  let html = "", n = 0;
+  if (items) {
+    for (const it of items) {
+      if (multi || it.error) html += `<h4>${esc(it.titulo)}${it.error ? ' · <span class="err">no disponible</span>' : ""}</h4>`;
+      for (const ep of it.eps) html += epHTML(ep, CTX.eps.indexOf(ep), ++n, p);
+      if (!it.eps.length && !it.error) html += `<div class="ep descarga"><div class="x"><small>Sin vídeo reproducible en este item.</small></div></div>`;
+    }
+  } else eps.forEach((ep, i) => html += epHTML(ep, i, i + 1, p));
+  if (CTX.descargas && CTX.descargas.length) {
+    html += `<h4>Descargas (imagen de disco, todas las pistas)</h4>` + CTX.descargas.map(d =>
+      `<div class="ep descarga"><div class="x">${esc(d.name)}<small>${(d.size / 1073741824).toFixed(2)} GB · <a href="${esc(d.url)}" target="_blank" rel="noopener">descargar</a></small></div></div>`).join("");
+  }
+  $("#sala").innerHTML = `<div class="sala">
+    <div>
+      <div class="pantalla" id="pantalla"><div class="vacia">Elige un capítulo</div></div>
+      <div class="ahora" id="ahora"></div>
+      <div class="controles" id="controles"></div>
+    </div>
+    <div class="lista" id="lista">${html || `<p class="carga">No he encontrado vídeos.</p>`}</div>
+  </div>`;
+  $("#lista").querySelectorAll("[data-i]").forEach(el => el.onclick = () => reproducir(+el.dataset.i, true));
+}
+function epHTML(ep, i, n, p) {
+  const pr = p[ep.key];
+  const visto = pr && pr.d && pr.t / pr.d > 0.92;
+  const sin = !ep.yt && !ep.jugables.length;
+  const peso = ep.original && ep.original.size ? ` · ${(ep.original.size / 1048576 / 1024 >= 1 ? (ep.original.size / 1073741824).toFixed(1) + " GB" : Math.round(ep.original.size / 1048576) + " MB")}` : "";
+  return `<div class="ep" data-i="${i}" id="ep-${i}"><span class="n">${n}</span><span class="x">${esc(ep.titulo)}
+    <small>${ep.yt ? "YouTube" : esc((ep.original.name.split(".").pop() || "").toUpperCase()) + peso}${sin ? " · solo descarga" : ""}${pr && !visto && pr.t > 30 ? ` · ${Math.round(pr.t / 60)} min vistos` : ""}</small></span>${visto ? '<span class="ok">✓</span>' : ""}</div>`;
+}
+function elegirInicial(epKey) {
+  if (!CTX.eps.length) return;
+  let i = epKey ? CTX.eps.findIndex(e => e.key === epKey) : -1;
+  if (i < 0) {
+    // último visto de esta fuente
+    const p = progreso();
+    let best = null;
+    CTX.eps.forEach((e, j) => { const v = p[e.key]; if (v && (!best || v.ts > best.ts)) best = {j, ts: v.ts, fin: v.d && v.t / v.d > 0.92}; });
+    if (best) i = best.fin ? Math.min(best.j + 1, CTX.eps.length - 1) : best.j;
+  }
+  reproducir(Math.max(i, 0), !!epKey);
+}
+
+function candidatos(ep) {
+  const j = [...ep.jugables];
+  // mp4/webm antes que mkv; dentro, alta = más pesado primero, ligera = más ligero primero
+  j.sort((a, b) => (b.jug - a.jug) || (CTX.calidad === "alta" ? b.size - a.size : a.size - b.size));
+  return j;
+}
+function reproducir(i, auto) {
+  const ep = CTX.eps[i]; if (!ep) return;
+  CTX.idx = i;
+  document.querySelectorAll(".ep.on").forEach(e => e.classList.remove("on"));
+  const li = $("#ep-" + i); if (li) { li.classList.add("on"); li.scrollIntoView({block: "nearest"}); }
+  const pant = $("#pantalla");
+  const item = CTX.items && CTX.items.find(it => it.id === ep.item);
+  $("#ahora").innerHTML = `${esc(ep.titulo)}<small>${esc(item && CTX.items.length > 1 ? item.titulo : (CTX.fuente.nombre || ""))}</small>`;
+  if (ep.yt) {
+    pant.innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${encodeURIComponent(ep.yt)}?autoplay=${auto ? 1 : 0}&rel=0" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>`;
+    pintarControles(ep, null); return;
+  }
+  const cands = candidatos(ep);
+  if (!cands.length) {
+    pant.innerHTML = `<div class="vacia">Este archivo (${esc(ep.original.name.split(".").pop().toUpperCase())}) no se puede ver en el navegador.<br><br><a class="btn pri" href="${esc(ep.original.url)}" target="_blank" rel="noopener">Descargar original</a></div>`;
+    pintarControles(ep, null); return;
+  }
+  pant.innerHTML = `<video controls playsinline preload="metadata"></video>`;
+  const v = $("video", pant);
+  let k = 0;
+  const probar = () => {
+    if (k >= cands.length) { pant.innerHTML = `<div class="vacia">El navegador no puede reproducir este archivo.<br><br><a class="btn pri" href="${esc(ep.original.url)}" target="_blank" rel="noopener">Descargar original</a></div>`; return; }
+    v.src = cands[k].url; pintarControles(ep, cands[k]);
+  };
+  v.onerror = () => { k++; probar(); };
+  const prev = progreso()[ep.key];
+  v.addEventListener("loadedmetadata", () => {
+    if (prev && prev.t > 15 && prev.d && prev.t / prev.d < 0.95) v.currentTime = prev.t;
+    if (auto) v.play().catch(() => {});
+  }, {once: true});
+  let ult = 0;
+  v.ontimeupdate = () => { if (Date.now() - ult > 4000 && v.duration) { ult = Date.now(); guardarProg(ep, v.currentTime, v.duration, CTX); } };
+  v.onpause = () => v.duration && guardarProg(ep, v.currentTime, v.duration, CTX);
+  v.onended = () => { guardarProg(ep, v.duration, v.duration, CTX); marcarVisto(i); if (store.get("dda:seguido", true) && i + 1 < CTX.eps.length) reproducir(i + 1, true); };
+  probar();
+  history.replaceState(null, "", `#/serie/${CTX.serie.id}/${CTX.fi}/${encodeURIComponent(ep.key)}`);
+}
+function marcarVisto(i) { const li = $("#ep-" + i); if (li && !$(".ok", li)) li.insertAdjacentHTML("beforeend", '<span class="ok">✓</span>'); }
+function pintarControles(ep, actual) {
+  const c = $("#controles"); const i = CTX.idx;
+  const seguido = store.get("dda:seguido", true);
+  const variasCal = ep.jugables && ep.jugables.length > 1;
+  c.innerHTML = `
+    <button class="btn" id="c-prev" ${i <= 0 ? "disabled" : ""}>⏮ Anterior</button>
+    <button class="btn" id="c-next" ${i >= CTX.eps.length - 1 ? "disabled" : ""}>Siguiente ⏭</button>
+    ${variasCal ? `<button class="btn" id="c-cal" title="Cambiar entre el archivo original y la copia ligera de archive.org">Calidad: ${CTX.calidad === "alta" ? "original" : "ligera"}</button>` : ""}
+    <button class="btn" id="c-seg">${seguido ? "▶︎ Seguido: sí" : "▶︎ Seguido: no"}</button>
+    ${actual ? `<span style="color:var(--dim);font-size:13px">${esc(actual.fmt || actual.name.split(".").pop())} · ${actual.size >= 1073741824 ? (actual.size / 1073741824).toFixed(1) + " GB" : Math.round(actual.size / 1048576) + " MB"}</span>` : ""}
+    <span style="flex:1"></span>
+    ${ep.original ? `<a class="btn" href="${esc(ep.original.url)}" target="_blank" rel="noopener">Descargar original</a>` : ""}
+    ${ep.item && ep.item !== "YouTube" ? `<a class="btn" href="https://archive.org/details/${encodeURIComponent(ep.item)}" target="_blank" rel="noopener">archive.org ↗</a>` : ""}
+    ${ep.yt ? `<a class="btn" href="https://www.youtube.com/watch?v=${encodeURIComponent(ep.yt)}" target="_blank" rel="noopener">YouTube ↗</a>` : ""}`;
+  $("#c-prev").onclick = () => reproducir(i - 1, true);
+  $("#c-next").onclick = () => reproducir(i + 1, true);
+  $("#c-seg").onclick = () => { store.set("dda:seguido", !seguido); pintarControles(ep, actual); };
+  if (variasCal) $("#c-cal").onclick = () => { CTX.calidad = CTX.calidad === "alta" ? "ligera" : "alta"; store.set("dda:calidad", CTX.calidad); reproducir(i, true); };
+}
+
+/* ---------- buscar más partes de la misma serie ---------- */
+function montarBuscarMas() {
+  const f = CTX.fuente;
+  if (!f.tipo.startsWith("archive")) return;
+  $("#mas").innerHTML = `<div class="mas"><div class="controles" style="margin:0">
+    <b style="font-family:var(--serif);font-size:17px">¿Faltan capítulos?</b>
+    <span style="color:var(--dim);font-size:14px;flex:1">Busca en archive.org otras partes de quien subió esto y con el mismo título.</span>
+    <button class="btn pri" id="buscar-mas">Buscar más partes</button></div><div id="mas-res"></div></div>`;
+  $("#buscar-mas").onclick = buscarMas;
+}
+async function buscarMas() {
+  const out = $("#mas-res");
+  out.innerHTML = `<p class="carga">Buscando…</p>`;
+  const ya = new Set((CTX.items || []).map(i => i.id));
+  const uploaders = [...new Set((CTX.items || []).map(i => i.uploader).filter(Boolean))];
+  const palabras = (CTX.serie.titulo + " " + (CTX.serie.original || "")).toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "")
+    .replace(/[^a-z0-9 ]/g, " ").split(/\s+/).filter(w => w.length > 2 && !["los","las","del","the","and","una","els","les"].includes(w));
+  const tit = [...new Set(palabras)].slice(0, 4);
+  const qs = [];
+  for (const u of uploaders) qs.push(`uploader:"${u}" AND mediatype:movies`);
+  if (tit.length) qs.push(`title:(${tit.slice(0, 3).join(" AND ")}) AND mediatype:movies`);
+  if (tit.length > 1) qs.push(`identifier:*${tit.slice(0, 2).join("-")}* AND mediatype:movies`);
+  try {
+    const res = (await Promise.all(qs.map(q => iaSearch(q, 300).catch(() => [])))).flat();
+    const vistos = new Map();
+    for (const d of res) if (!ya.has(d.identifier) && !vistos.has(d.identifier)) vistos.set(d.identifier, d);
+    // primero lo que comparte palabras del título
+    const score = d => tit.filter(w => (d.identifier + " " + (d.title || "")).toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").includes(w)).length;
+    const ls = [...vistos.values()].filter(d => score(d) > 0).sort((a, b) => score(b) - score(a) || nat(a.identifier, b.identifier));
+    if (!ls.length) { out.innerHTML = `<p class="carga">No he encontrado nada nuevo. Prueba la pestaña «Buscar en archive.org».</p>`; return; }
+    out.innerHTML = `<p style="color:var(--mut);font-size:14px">${ls.length} items que podrían ser de esta serie. Marca los buenos:</p>
+      ${ls.map(d => `<label><input type="checkbox" value="${esc(d.identifier)}" ${score(d) >= Math.min(2, tit.length) ? "checked" : ""}>
+        <span><a href="https://archive.org/details/${encodeURIComponent(d.identifier)}" target="_blank" rel="noopener">${esc(d.title || d.identifier)}</a>
+        <code>${esc(d.identifier)} · ${esc([].concat(d.language || []).join(", "))} ${d.item_size ? "· " + (d.item_size / 1073741824).toFixed(1) + " GB" : ""}</code></span></label>`).join("")}
+      <div class="controles"><button class="btn pri" id="mas-add">Añadir en este navegador</button><button class="btn" id="mas-copy">Copiar ids para catalogo.js</button></div>`;
+    const sel = () => [...out.querySelectorAll("input:checked")].map(i => i.value);
+    $("#mas-add").onclick = () => { setExtras(CTX.serie.id, CTX.fi, [...new Set([...extras(CTX.serie.id, CTX.fi), ...sel()])]); vistaSerie(CTX.serie.id, CTX.fi); };
+    $("#mas-copy").onclick = () => {
+      const todos = [...new Set([...(CTX.fuente.ids || []), ...extras(CTX.serie.id, CTX.fi), ...sel()])].sort(nat);
+      mostrar("Ids para catalogo.js", `Sustituye la línea ids: [...] de la fuente «${CTX.fuente.nombre || ""}» por esto:`, "ids: " + JSON.stringify(todos, null, 2).replace(/\n/g, "\n  "));
+    };
+  } catch (e) { out.innerHTML = `<p class="carga err">Error al buscar: ${esc(e.message)}</p>`; }
+}
+
+/* ---------- vista: buscador general ---------- */
+const B = store.get("dda:busq", {q: "", lang: "", solo: true});
+function vistaBuscar() {
+  app.innerHTML = `
+    <h2 class="sec">Buscar en archive.org <span>para encontrar series y añadirlas al catálogo</span></h2>
+    <form class="buscador" id="fb">
+      <input id="bq" type="search" placeholder="p. ej. mazinger z, vickie el vikingo, les tres bessones…" value="${esc(B.q)}">
+      <select id="bl"><option value="">Cualquier idioma</option><option value="spa" ${B.lang === "spa" ? "selected" : ""}>Castellano</option><option value="cat" ${B.lang === "cat" ? "selected" : ""}>Català</option></select>
+      <label class="chip" style="display:flex;gap:6px;align-items:center"><input type="checkbox" id="bs" ${B.solo ? "checked" : ""}> solo vídeo</label>
+      <button class="btn pri">Buscar</button>
+    </form>
+    <p style="color:var(--dim);font-size:13px;margin-top:-6px">Consejo: muchas subidas llevan el idioma solo en el título («castellano», «català», «VHS», «TV3»), así que añadirlo a la búsqueda ayuda. También vale la sintaxis de archive.org, como <code>uploader:alguien@correo.com</code>.</p>
+    <div id="bres"></div>
+    <div id="bprev" style="margin-top:24px"></div>`;
+  $("#fb").onsubmit = e => { e.preventDefault(); B.q = $("#bq").value.trim(); B.lang = $("#bl").value; B.solo = $("#bs").checked; store.set("dda:busq", B); buscar(); };
+  if (B.q) buscar();
+}
+async function buscar() {
+  const out = $("#bres");
+  if (!B.q) { out.innerHTML = ""; return; }
+  out.innerHTML = `<p class="carga">Buscando…</p>`;
+  let q = /[:"()]/.test(B.q) ? B.q : B.q.split(/\s+/).map(w => w).join(" ");
+  q = `(${q})`;
+  if (B.solo) q += " AND mediatype:movies";
+  if (B.lang) q += ` AND language:(${B.lang})`;
+  try {
+    const docs = await iaSearch(q, 120);
+    if (!docs.length) { out.innerHTML = `<p class="carga">Sin resultados.</p>`; return; }
+    docs.sort((a, b) => (b.downloads || 0) - (a.downloads || 0));
+    out.innerHTML = `<p style="color:var(--mut);font-size:14px">${docs.length} resultados</p><div class="res">${docs.map((d, i) => `
+      <div class="ri"><div class="thumb" style="background-image:url('${esc(iaImg(d.identifier))}')"></div>
+      <div class="meta"><b>${esc(d.title || d.identifier)}</b><code>${esc(d.identifier)}</code>
+      <span style="color:var(--dim);font-size:12.5px">${[].concat(d.language || []).map(esc).join(", ")}${d.item_size ? " · " + (d.item_size / 1073741824).toFixed(1) + " GB" : ""}${d.downloads ? " · " + d.downloads + " descargas" : ""}</span>
+      <div class="acc"><button class="btn" data-ver="${i}">Previsualizar</button><button class="btn" data-cp="${i}">Copiar para el catálogo</button>
+      <a class="btn" target="_blank" rel="noopener" href="https://archive.org/details/${encodeURIComponent(d.identifier)}">↗</a></div></div></div>`).join("")}</div>`;
+    out.querySelectorAll("[data-ver]").forEach(b => b.onclick = () => previsualizar(docs[+b.dataset.ver]));
+    out.querySelectorAll("[data-cp]").forEach(b => b.onclick = () => copiarEntrada(docs[+b.dataset.cp]));
+  } catch (e) { out.innerHTML = `<p class="carga err">No se pudo consultar archive.org (${esc(e.message)}).</p>`; }
+}
+function previsualizar(d) {
+  const s = {id: "__prev", titulo: d.title || d.identifier, fuentes: [{nombre: d.identifier, tipo: "archive", ids: [d.identifier], idioma: [].concat(d.language || []).map(l => IA_LANG[l] || l)}]};
+  const box = $("#bprev");
+  box.innerHTML = `<h2 class="sec">Vista previa <span>${esc(d.title || d.identifier)}</span></h2><div class="controles" style="margin-bottom:10px"><button class="btn" id="cp2">Copiar para el catálogo</button><button class="btn" id="mas2">Buscar más partes</button></div><section id="sala"></section><section id="mas"></section>`;
+  CTX = {serie: s, fi: 0, fuente: s.fuentes[0], eps: [], idx: -1, calidad: store.get("dda:calidad", "alta")};
+  $("#cp2").onclick = () => copiarEntrada(d);
+  $("#mas2").onclick = () => { $("#mas").scrollIntoView({behavior: "smooth"}); const b = $("#buscar-mas"); if (b) b.click(); };
+  cargarFuente(null).then(() => {
+    // en la vista previa no tocamos la URL
+    history.replaceState(null, "", "#/buscar");
+  });
+  box.scrollIntoView({behavior: "smooth"});
+}
+function slug(t) { return String(t).toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "").slice(0, 50); }
+function copiarEntrada(d) {
+  const langs = [].concat(d.language || []).map(l => IA_LANG[l] || l);
+  const t = (d.title || d.identifier);
+  const sop = /vhs/i.test(t + d.identifier) ? "VHS" : /beta/i.test(t + d.identifier) ? "Beta" : /laser ?disc|\bld\b/i.test(t + d.identifier) ? "LaserDisc" : /blu-?ray|bdrip|bdremux/i.test(t + d.identifier) ? "Blu-ray" : /dvd/i.test(t + d.identifier) ? "DVD" : /\btv\b|tv3|tve|hdtv|dvb/i.test(t + d.identifier) ? "TV" : "";
+  const entrada = {
+    id: slug(t), titulo: t, anyo: d.year ? +String(d.year).slice(0, 4) : undefined, pais: "", estudio: "", sinopsis: "",
+    fuentes: [{nombre: "", idioma: langs.length ? langs : ["es"], soporte: sop || "TV", calidad: "", tipo: "archive", ids: [d.identifier]}]
+  };
+  mostrar("Entrada para catalogo.js", "Pégala dentro de window.CATALOGO = [ … ] (con una coma detrás) y completa los huecos.", JSON.stringify(entrada, null, 2).replace(/"([a-z]+)":/g, "$1:") + ",");
+}
+function mostrar(t, p, txt) {
+  $("#dlg-t").textContent = t; $("#dlg-p").textContent = p; $("#dlg-txt").value = txt;
+  $("#dlg-copy").textContent = "Copiar";
+  $("#dlg-copy").onclick = async () => {
+    try { await navigator.clipboard.writeText(txt); } catch { $("#dlg-txt").select(); try { document.execCommand("copy"); } catch {} }
+    $("#dlg-copy").textContent = "¡Copiado!";
+  };
+  dlg.showModal();
+}
+
+/* ---------- rutas ---------- */
+function ruta() {
+  const h = location.hash.replace(/^#\/?/, "");
+  const [a, b, c, ...d] = h.split("/");
+  document.querySelectorAll("nav.tabs a[data-tab]").forEach(x => x.classList.toggle("on", (a === "buscar") === (x.dataset.tab === "buscar")));
+  if (a === "serie" && b) {
+    if (CTX && CTX.serie.id === b && String(CTX.fi) === String(+c || 0) && d.length) {
+      const k = decodeURIComponent(d.join("/")); const i = CTX.eps.findIndex(e => e.key === k);
+      if (i >= 0 && i !== CTX.idx) { reproducir(i, true); return; }
+      if (i === CTX.idx) return;
+    }
+    vistaSerie(b, c, d.length ? decodeURIComponent(d.join("/")) : null);
+  } else if (a === "buscar") vistaBuscar();
+  else vistaInicio();
+  window.scrollTo(0, 0);
+}
+window.addEventListener("hashchange", ruta);
+document.addEventListener("keydown", e => {
+  if (!CTX || /input|textarea|select/i.test(document.activeElement.tagName)) return;
+  if (e.key === "n" || e.key === "N") reproducir(CTX.idx + 1, true);
+  if (e.key === "p" || e.key === "P") reproducir(CTX.idx - 1, true);
+});
+ruta();
+</script>
+</body>
+</html>

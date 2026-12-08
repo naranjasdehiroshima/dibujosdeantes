@@ -1,0 +1,1998 @@
+/*
+  CATÁLOGO — aquí se añaden las series.
+  ------------------------------------------------------------
+  Cada serie tiene una o varias "fuentes" (versiones): idioma, soporte y de dónde sale.
+
+  Tipos de fuente:
+    tipo: "archive"            ids: ["identificador", ...]   → uno o varios items de archive.org
+    tipo: "archive-busqueda"   q: "consulta archive.org"      → la web busca los items sola (útil para colecciones que siguen creciendo)
+    tipo: "youtube-lista"      id: "PLxxxxxxxx"               → lista de reproducción de YouTube
+    tipo: "youtube-videos"     ids: ["videoId", ...]          → vídeos sueltos de YouTube
+    tipo: "youtube-busqueda"   q: "texto"                     → solo un enlace a la búsqueda en YouTube (cuando aún no hay lista fija)
+
+  Campos de la serie: emision = año en que se vio en España (decide si sale en «La tele de los 80» o «de los 90»).
+                     anyo = año original de producción.
+
+  Campos opcionales de una fuente:
+    idioma:  ["es"] castellano · ["ca"] català · ["va"] valencià · ["eu"] euskera · ["gl"] galego · ["es-419"] latino · ["ja"] japonés · ["en"] inglés
+    soporte: "Blu-ray" | "DVD" | "LaserDisc" | "TV" | "Beta" | "VHS" | "VCD" | "Web"
+    calidad: texto libre ("DVDRemux", "MicroHD 1080p", "grabación TV3"...)
+    minMB:   descarta archivos más pequeños (menús, extras). Por defecto 15.
+    nota:    texto libre
+*/
+
+window.CATALOGO = [
+  {
+    id: "ruy-el-pequeno-cid",
+    emision: 1980,
+    titulo: "Ruy, el pequeño Cid",
+    anyo: 1980,
+    pais: "España · Japón",
+    estudio: "BRB Internacional / Nippon Animation",
+    episodios: 26,
+    sinopsis: "La infancia de Rodrigo Díaz de Vivar, el futuro Cid Campeador, contada en clave de aventura para niños en la Castilla del siglo XI.",
+    fuentes: [
+      {
+        nombre: "Edición especial 25 aniversario",
+        idioma: ["es"], soporte: "DVD", calidad: "DVDRemux (MKV original + MP4)",
+        tipo: "archive", ids: ["ruy-el-pequeno-cid"]
+      }
+    ]
+  },
+  {
+    id: "bola-de-drac-z",
+    emision: 1994,
+    titulo: "Bola de Drac Z",
+    original: "Dragon Ball Z",
+    anyo: 1989,
+    pais: "Japón",
+    estudio: "Toei Animation",
+    sinopsis: "Goku, ya adulto, se enfrenta a los guerreros del espacio y descubre su origen saiyajin. Aquí, el doblaje catalán de TV3.",
+    fuentes: [
+      {
+        nombre: "Sèrie completa en català (El Millor Anime)",
+        idioma: ["ca"], soporte: "TV", nota: "Capítulos separados, en dos partes.",
+        tipo: "archive", ids: ["boladedracz-1", "boladedracz-2"]
+      },
+      {
+        nombre: "Paquets de capítols 1–95 (sagues Saiyan i Freezer)",
+        idioma: ["ca"], soporte: "TV", calidad: "MicroHD 1080p (alguns 720p)",
+        nota: "Cada archivo junta 6–7 capítulos (unas 2 horas). La calidad «original» pesa ~13 GB por archivo: si va a tirones, usa la ligera.",
+        tipo: "archive", ids: [
+          "01-bola-de-drac-z-raditz-aleitorrent-micro-hd-720p",
+          "02-bola-de-drac-z-entrenament-abans-que-arriven-els-super-guerrers-de-lespai-ale",
+          "03-bola-de-drac-z-entrenament-amb-el-mestre-kaito-aleitorrent-micro-hd-1080p.mp-4",
+          "04-bola-de-drac-z-forca-vital-aleitorrent-micro-hd-1080p",
+          "05-bola-de-drac-z-els-super-guerrers-de-lespai-aleitorrent-micro-hd-1080p",
+          "06-bola-de-drac-z-son-goku-contra-vegeta-aleitorrent-micro-hd-1080p",
+          "07-bola-de-drac-z-la-batalla-den-vegeta-arriva-a-la-fi-aleitorrent-micro-hd-1080p",
+          "08-bola-de-drac-z-el-llarg-cami-al-planeta-namek-aleitorrent-micro-hd-1080p",
+          "09-bola-de-drac-z-planeta-namek-i-els-esbirros-den-freezer-aleitorrent-micro-hd-1080p",
+          "10-bola-de-drac-z-corre-goku-namek-et-necesita-aleitorrent-micro-hd-1080p",
+          "11-bola-de-drac-z-les-forces-especials-den-freezer-aleitorrent-micro-hd-1080p",
+          "12-bola-de-drac-z-el-nou-poder-den-goku-cap.-64-69-aleitorrent-micro-hd-1080p",
+          "13-bola-de-drac-z-lintens-combat-amb-les-forces-especials.-cap-70-75-aleitorrent-micro-hd-1080p",
+          "14-bola-de-drac-z-la-nova-transformacio-den-freezer-cap-76-82-aleitorrent-micro-hd-1080p",
+          "15-bola-de-drac-z-aguanta-vegeta-cap-83-88-aleitorrent-micro-hd-1080p",
+          "16-bola-de-drac-z-son-goku-contra-freezer-el-combat-final-cap-89-95-aleitorrent-micro-hd-1080p"
+        ]
+      },
+      {
+        nombre: "Pel·lícules",
+        idioma: ["ca"], soporte: "TV", calidad: "MicroHD 720p",
+        tipo: "archive", ids: [
+          "bola-de-drac-aventura-mistica-1988-aleitorrent",
+          "bola-de-drac-z-garlick-junior-immortal-1989-aleitorrent-micro-hd-720p"
+        ]
+      }
+    ]
+  },
+  {
+    id: "bola-de-drac",
+    emision: 1990,
+    titulo: "Bola de Drac",
+    original: "Dragon Ball",
+    anyo: 1986,
+    pais: "Japón",
+    estudio: "Toei Animation",
+    sinopsis: "Las aventuras de Son Goku de niño, buscando las siete bolas mágicas junto a Bulma. La serie con la que TV3 marcó a toda una generación.",
+    fuentes: [
+      {
+        nombre: "Sèrie completa en català (El Millor Anime)",
+        idioma: ["ca"], soporte: "TV",
+        tipo: "archive", ids: ["boladedrac-cat"]
+      },
+      {
+        nombre: "Col·lecció DVD Salvat",
+        idioma: ["ca", "es"], soporte: "DVD", calidad: "DVD (MP4 por capítulo + ISO)",
+        nota: "La colección está incompleta en archive.org y se busca sola, así que los discos nuevos aparecerán aquí sin tocar nada. En el navegador solo suena la primera pista de audio del DVD; con el ISO tienes todas.",
+        tipo: "archive-busqueda", q: "identifier:bola-de-drac-dvd-*"
+      },
+      {
+        nombre: "DVD en català",
+        idioma: ["ca"], soporte: "DVD",
+        tipo: "archive", ids: ["bola_de_drac_catala_dvd"]
+      }
+    ]
+  },
+  {
+    id: "bola-de-drac-gt",
+    emision: 1999,
+    titulo: "Bola de Drac GT",
+    original: "Dragon Ball GT",
+    anyo: 1996,
+    pais: "Japón",
+    estudio: "Toei Animation",
+    fuentes: [
+      { nombre: "Doblatge català (El Millor Anime)", idioma: ["ca"], soporte: "TV", tipo: "archive", ids: ["bola-de-drac-gt"] }
+    ]
+  },
+  {
+    id: "willy-fog",
+    emision: 1984,
+    titulo: "La vuelta al mundo de Willy Fog",
+    original: "La volta al món de Willy Fog",
+    anyo: 1983,
+    pais: "España · Japón",
+    estudio: "BRB Internacional / Nippon Animation",
+    episodios: 26,
+    sinopsis: "Phileas Fog, convertido en león, apuesta que dará la vuelta al mundo en ochenta días, con Rigodón, Tico y Romy, y con Transfer siempre detrás.",
+    fuentes: [
+      {
+        nombre: "Doblatge català (Circuit Català de TVE-2, 1988)",
+        idioma: ["ca"], soporte: "TV",
+        tipo: "archive", ids: ["la-vuelta-al-mundo-de-willy-fog-la-volta-al-mon-de-willy-fog-catala"]
+      },
+      {
+        nombre: "Castellano — buscar en YouTube (canal oficial BRB)",
+        idioma: ["es"], soporte: "Web",
+        tipo: "youtube-busqueda", q: "La vuelta al mundo de Willy Fog capítulo completo"
+      }
+    ]
+  },
+  {
+    id: "tintin",
+    emision: 1992,
+    titulo: "Les aventures de Tintín",
+    original: "Les Aventures de Tintin",
+    anyo: 1991,
+    pais: "Francia · Canadá",
+    estudio: "Ellipse / Nelvana",
+    sinopsis: "La adaptación animada de los álbumes de Hergé, con el doblaje catalán que emitió TV3 en los noventa.",
+    fuentes: [
+      {
+        nombre: "Doblatge TV3 (recuperat per una biblioteca municipal)",
+        idioma: ["ca"], soporte: "DVD",
+        tipo: "archive", ids: ["tintin_catala"]
+      }
+    ]
+  },
+  {
+    id: "cobi-troupe",
+    emision: 1992,
+    titulo: "La Troupe d'en Cobi",
+    original: "The Cobi Troupe",
+    anyo: 1992,
+    pais: "España",
+    estudio: "BRB Internacional / TVE",
+    sinopsis: "Cobi, la mascota de Barcelona 92, y su pandilla, en la serie que acompañó a los Juegos Olímpicos.",
+    fuentes: [
+      {
+        nombre: "Doblatge català",
+        idioma: ["ca"], soporte: "TV",
+        tipo: "archive", ids: ["the-cobi-troupe-01-catalan-dub"]
+      }
+    ]
+  },
+  {
+    id: "dartacan",
+    emision: 1982,
+    titulo: "D'Artacán y los tres mosqueperros",
+    anyo: 1981,
+    pais: "España · Japón",
+    estudio: "BRB Internacional / Nippon Animation",
+    episodios: 26,
+    sinopsis: "Un joven perro gascón llega a París para ser mosqueperro del rey, junto a Amis, Pontos y Dogos y frente a Milady y Richelieu.",
+    fuentes: [
+      {
+        nombre: "Castellano — buscar en YouTube (canal oficial BRB)",
+        idioma: ["es"], soporte: "Web",
+        nota: "BRB tiene la serie completa en YouTube. Pega aquí el ID de su lista para verla dentro de la web.",
+        tipo: "youtube-busqueda", q: "D'Artacán y los tres mosqueperros capítulo completo"
+      }
+    ]
+  },
+  {
+    id: "david-el-gnomo",
+    emision: 1985,
+    titulo: "David el gnomo",
+    anyo: 1985,
+    pais: "España",
+    estudio: "BRB Internacional",
+    episodios: 26,
+    sinopsis: "David, médico de los animales del bosque, viaja en su zorro Swift junto a Lisa para curar, proteger la naturaleza y burlar a los trolls.",
+    fuentes: [
+      {
+        nombre: "Episodios completos (canal oficial David el Gnomo)",
+        idioma: ["es"], soporte: "Web",
+        tipo: "youtube-lista", id: "PL6jgvKHZMaUX_JfZPZ_GCsHx1aSNmnIjo"
+      },
+      {
+        nombre: "The World of David the Gnome (doblaje inglés de CINAR)",
+        idioma: ["en"], soporte: "TV", calidad: "serie completa",
+        tipo: "archive", ids: ["David_The_Gnome"]
+      }
+    ]
+  },
+  {
+    id: "erase-una-vez-la-vida",
+    emision: 1988,
+    titulo: "Érase una vez… la vida",
+    original: "Il était une fois… la vie",
+    anyo: 1987,
+    pais: "Francia",
+    estudio: "Procidis",
+    episodios: 26,
+    sinopsis: "El Maestro y sus glóbulos explican cómo funciona el cuerpo humano por dentro.",
+    fuentes: [
+      {
+        nombre: "Imagen de DVD (ISO)",
+        idioma: ["es"], soporte: "DVD",
+        nota: "Por ahora solo hay un ISO para descargar, que no se puede ver en el navegador.",
+        tipo: "archive", ids: ["erase-una-vez-la-vida"]
+      }
+    ]
+  },
+  {
+    id: "galaxy-rangers",
+    emision: 1990,
+    titulo: "Els Guardians de la Galàxia",
+    original: "The Adventures of the Galaxy Rangers",
+    anyo: 1986,
+    pais: "Estados Unidos · Japón",
+    estudio: "Gaylord / Transcom, animación de Tokyo Movie Shinsha",
+    episodios: 65,
+    sinopsis: "Un western espacial: en 2086, cuatro rangers con implantes biónicos patrullan la galaxia contra la Reina de la Corona. En castellano se llamó «La Patrulla Galáctica»; en Canal 9, «Els Guardians de la Galàxia».",
+    fuentes: [
+      {
+        nombre: "Doblatge valencià (Canal 9)",
+        idioma: ["va"], soporte: "TV",
+        nota: "De momento solo hay un capítulo («Rebel·lió en la presó»). Si aparecen más, «Buscar más partes» los encontrará.",
+        tipo: "archive", ids: ["els-guardians-de-la-galaxia-galaxy-rangers-rebel.lio-en-la-preso-valencia"]
+      },
+      {
+        nombre: "La Patrulla Galáctica — serie completa",
+        idioma: ["es"], soporte: "DVD", calidad: "DVDRip (65 capítulos)",
+        nota: "El archivo original lleva castellano, latino e inglés; la copia que reproduce el navegador solo conserva la primera pista.",
+        tipo: "archive", ids: ["la-patrulla-galactica-1986-galaxy-rangers"]
+      }
+    ]
+  },
+  {
+    id: "aldea-del-arce",
+    emision: 1987,
+    titulo: "La aldea del arce",
+    original: "Maple Town Monogatari",
+    anyo: 1986,
+    pais: "Japón",
+    estudio: "Toei Animation",
+    sinopsis: "Patty, una conejita, y su familia se mudan a la Aldea del Arce, un pueblo de animalitos donde siempre hay algún lío que arreglar con Bobby y sus amigos.",
+    fuentes: [
+      { nombre: "Castellano (España)", idioma: ["es"], soporte: "DVD", calidad: "DVDRip (51 de 52 capítulos; falta el 50)",
+        tipo: "archive", ids: ["la-aldea-del-arce"] }
+    ]
+  },
+  {
+    id: "musculman",
+    emision: 1991,
+    titulo: "Musculman",
+    original: "Kinnikuman",
+    anyo: 1983,
+    pais: "Japón",
+    estudio: "Toei Animation",
+    sinopsis: "Un superhéroe torpe y comilón, príncipe de un planeta lejano, que lucha en combates de lucha libre contra superhombres de todo el mundo. En TV3, con doblaje catalán.",
+    fuentes: [
+      { nombre: "Doblatge TV3", idioma: ["ca"], soporte: "TV", tipo: "youtube-lista", id: "PL_SMSR5nBSe-wnrpJOnqyLXQWx5qLMKTB" }
+    ]
+  },
+  {
+    id: "dr-slump",
+    emision: 1991,
+    titulo: "Doctor Slump",
+    original: "Dr. Slump – Arale-chan",
+    anyo: 1981,
+    pais: "Japón",
+    estudio: "Toei Animation",
+    sinopsis: "Arale, la niña robot que fabricó el despistado profesor Senbei, siembra el caos en la Villa Pingüino. La otra serie de Toriyama que hizo historia en las teles autonómicas.",
+    fuentes: [
+      { nombre: "Doblatge català (El Millor Anime, 5 paquets)", idioma: ["ca"], soporte: "TV", calidad: "1080p reescalado",
+        nota: "Unos 50 capítulos por paquete. La web busca los paquetes sola, así que si sube el que falta aparecerá aquí.",
+        tipo: "archive-busqueda", q: 'uploader:"elmilloranime@gmail.com" AND title:("Dr Slump")' },
+      { nombre: "Pel·lícules i OVAs", idioma: ["ca"], soporte: "TV", tipo: "archive", ids: ["OVAS-PELIS-DR-SLUMP"] }
+    ]
+  },
+  {
+    id: "bola-de-dan",
+    emision: 1993,
+    titulo: "Bola de Dan",
+    original: "Honō no Tōkyūji: Dodge Danpei",
+    anyo: 1991,
+    pais: "Japón",
+    estudio: "Sunrise",
+    sinopsis: "Dan llega a un colegio nuevo y lleva a su equipo de balón prisionero a lo más alto, partido a partido y a pelotazos imposibles.",
+    fuentes: [
+      { nombre: "Serie completa", idioma: ["es"], soporte: "TV", tipo: "youtube-lista", id: "PLw5sGqz3kVPC7QoQEr6lzYAOFsIAkD8dj" }
+    ]
+  },
+  {
+    id: "chicho-terremoto",
+    emision: 1991,
+    titulo: "Chicho Terremoto",
+    original: "Dash Kappei",
+    anyo: 1981,
+    pais: "Japón",
+    estudio: "Tatsunoko Production",
+    sinopsis: "Un chaval bajito y descarado se convierte en la estrella del equipo de baloncesto del instituto, mientras intenta llamar la atención de Rosita.",
+    fuentes: [
+      { nombre: "DVD (65 capítulos)", idioma: ["es"], soporte: "DVD", calidad: "DVDRip", tipo: "archive", ids: ["chicho_terremoto_1981dvdripmp4cap.-01_65aac2.0_castellano"] },
+      { nombre: "Serie completa (España)", idioma: ["es"], soporte: "TV", tipo: "youtube-lista", id: "PLvX57HUyTZhzJEldRWgsN75TxWFkL6GfW" }
+    ]
+  },
+
+  /* ---- Añadidas desde la lista (búsqueda automática revisada) ---- */
+  {
+    "id": "heidi",
+    "emision": 1980,
+    "titulo": "Heidi",
+    "original": "Arupusu no Shōjo Haiji",
+    "anyo": 1974,
+    "fuentes": [
+      {
+        "nombre": "Heidi Temporada 1 Serie Completa Castellano (YouTube · Miguel Lozoya López)",
+        "idioma": [
+          "es"
+        ],
+        "soporte": "Web",
+        "nota": "Lista encontrada automáticamente en YouTube: comprueba que sea el doblaje que recuerdas.",
+        "tipo": "youtube-lista",
+        "id": "PLOC8qjJ4-6Tfa4ZzOZYhJnDvfQr_rqCfn"
+      },
+      {
+        "nombre": "Doblatge valencià/català (YouTube · IbunkaTV)",
+        "idioma": [
+          "va"
+        ],
+        "soporte": "Web",
+        "nota": "Lista encontrada automáticamente en YouTube: comprueba que sea el doblaje que recuerdas.",
+        "tipo": "youtube-lista",
+        "id": "PLtPSkXMpJJlO0-LYeQ_fpBwuD_RlP2kKm"
+      },
+      {
+        "nombre": "DVD España (discos sueltos)",
+        "idioma": [
+          "es"
+        ],
+        "soporte": "DVD",
+        "tipo": "archive-busqueda",
+        "q": "identifier:heidi-dvd-*",
+        "nota": "Se buscan solos los discos que haya subidos."
+      }
+    ]
+  },
+  {
+    "id": "marco",
+    "emision": 1980,
+    "titulo": "Marco",
+    "original": "Haha wo Tazunete Sanzenri",
+    "anyo": 1976,
+    "fuentes": [
+      {
+        "nombre": "Buscar en YouTube",
+        "idioma": [
+          "es"
+        ],
+        "soporte": "Web",
+        "tipo": "youtube-busqueda",
+        "q": "Marco capítulo completo castellano"
+      }
+    ]
+  },
+  {
+    "id": "candy-candy",
+    "emision": 1984,
+    "titulo": "Candy Candy",
+    "anyo": 1976,
+    "fuentes": [
+      {
+        "nombre": "Buscar en YouTube",
+        "idioma": [
+          "es"
+        ],
+        "soporte": "Web",
+        "tipo": "youtube-busqueda",
+        "q": "Candy Candy capítulo completo castellano"
+      }
+    ]
+  },
+  {
+    "id": "perro-de-flandes",
+    "emision": 1984,
+    "titulo": "El perro de Flandes",
+    "original": "Furandāsu no Inu",
+    "anyo": 1975,
+    "fuentes": [
+      {
+        "nombre": "Buscar en YouTube",
+        "idioma": [
+          "es"
+        ],
+        "soporte": "Web",
+        "tipo": "youtube-busqueda",
+        "q": "El perro de Flandes capítulo completo castellano"
+      }
+    ]
+  },
+  {
+    "id": "banner-y-flappy",
+    "emision": 1982,
+    "titulo": "Banner y Flappy",
+    "original": "Risu no Banner",
+    "anyo": 1979,
+    "fuentes": [
+      {
+        "nombre": "Serie completa",
+        "idioma": [
+          "es"
+        ],
+        "soporte": "Web",
+        "calidad": "26 capítulos",
+        "tipo": "archive",
+        "ids": [
+          "banner-y-flappy"
+        ]
+      },
+      {
+        "nombre": "Banner y Flappy, serie COMPLETA. (YouTube · OrecchiTV テレビの耳)",
+        "idioma": [
+          "es"
+        ],
+        "soporte": "Web",
+        "nota": "Lista encontrada automáticamente en YouTube: comprueba que sea el doblaje que recuerdas.",
+        "tipo": "youtube-lista",
+        "id": "PL-VZRg2zNTZq4IXZj8BoQfBO-32p-No6R"
+      }
+    ]
+  },
+  {
+    "id": "familia-robinson",
+    "emision": 1983,
+    "titulo": "La familia Robinson",
+    "original": "Kazoku Robinson Hyōryūki: Fushigi na Shima no Furōne",
+    "anyo": 1981,
+    "fuentes": [
+      {
+        "nombre": "Buscar en YouTube",
+        "idioma": [
+          "es"
+        ],
+        "soporte": "Web",
+        "tipo": "youtube-busqueda",
+        "q": "La familia Robinson capítulo completo castellano"
+      }
+    ]
+  },
+  {
+    "id": "vicky-el-vikingo",
+    "emision": 1980,
+    "titulo": "Vicky el vikingo",
+    "original": "Vicky the Viking",
+    "anyo": 1974,
+    "fuentes": [
+      {
+        "nombre": "Capítulos en castellano",
+        "idioma": [
+          "es"
+        ],
+        "soporte": "Web",
+        "calidad": "14 capítulos",
+        "tipo": "archive",
+        "ids": [
+          "vicky-el-vikingo-capitulo-1-la-apuesta"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bosque-de-tallac",
+    "emision": 1983,
+    "titulo": "El bosque de Tallac",
+    "original": "Seton Dōbutsuki Kuma no Ko Jacky",
+    "anyo": 1977,
+    "fuentes": [
+      {
+        "nombre": "El bosque de Tallac (YouTube · Studio100 Kids España)",
+        "idioma": [
+          "es"
+        ],
+        "soporte": "Web",
+        "tipo": "youtube-lista",
+        "id": "PLBy6KvkIQY3_uSB8mDx1dIJZSqONcgCvv"
+      }
+    ]
+  },
+  {
+    "id": "abeja-maya",
+    "emision": 1980,
+    "titulo": "La abeja Maya",
+    "original": "Mitsubachi Māya no Bōken",
+    "anyo": 1975,
+    "fuentes": [
+      {
+        "nombre": "Buscar en YouTube",
+        "idioma": [
+          "es"
+        ],
+        "soporte": "Web",
+        "tipo": "youtube-busqueda",
+        "q": "La abeja Maya capítulo completo castellano"
+      }
+    ]
+  },
+  {
+    "id": "sherlock-holmes",
+    "emision": 1985,
+    "titulo": "Sherlock Holmes",
+    "original": "Meitantei Holmes",
+    "anyo": 1984,
+    "fuentes": [
+      {
+        "nombre": "🎬 SERIE  ANIME COMPLETA 🇯🇵 │ Sherlock Holmes (castellano) (YouTube · EL RINCÓN DE LAS CURIOSIDADES)",
+        "idioma": [
+          "es"
+        ],
+        "soporte": "Web",
+        "nota": "Lista encontrada automáticamente en YouTube: comprueba que sea el doblaje que recuerdas.",
+        "tipo": "youtube-lista",
+        "id": "PLyq8RHRc3jNjz1n_LW--Q8cFztS5hYcR6"
+      }
+    ]
+  },
+  {
+    "id": "ulises-31",
+    "emision": 1982,
+    "titulo": "Ulises 31",
+    "original": "Ulysse 31",
+    "anyo": 1981,
+    "fuentes": [
+      {
+        "nombre": "🎬 SERIE ANIME COMPLETA │ Ulises 31 (castellano) (YouTube · 𝓐 ٭𝓜 ٭⭐)",
+        "idioma": [
+          "es"
+        ],
+        "soporte": "Web",
+        "nota": "Lista encontrada automáticamente en YouTube: comprueba que sea el doblaje que recuerdas.",
+        "tipo": "youtube-lista",
+        "id": "PL9l0u6jVrDr4vfkQgWtAS8HDhFIrYRv5u"
+      }
+    ]
+  },
+  {
+    "id": "capitan-harlock",
+    "emision": 1984,
+    "titulo": "Capitán Harlock",
+    "original": "Uchū Kaizoku Captain Harlock",
+    "anyo": 1978,
+    "fuentes": [
+      {
+        "nombre": "Doblatge català (El Millor Anime)",
+        "idioma": [
+          "ca"
+        ],
+        "soporte": "TV",
+        "calidad": "42 capítols",
+        "tipo": "archive",
+        "ids": [
+          "el-capita-harlock-cat"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "mazinger-z",
+    "emision": 1980,
+    "titulo": "Mazinger Z",
+    "anyo": 1972,
+    "fuentes": [
+      {
+        "nombre": "Castellano",
+        "idioma": [
+          "es"
+        ],
+        "soporte": "Web",
+        "calidad": "92 capítulos",
+        "tipo": "archive",
+        "ids": [
+          "mazinger-z_202304"
+        ]
+      },
+      {
+        "nombre": "Doblatge català (Canal 33)",
+        "idioma": [
+          "ca"
+        ],
+        "soporte": "TV",
+        "nota": "Copia encontrada automáticamente en archive.org: comprueba que sea el doblaje que recuerdas.",
+        "tipo": "archive",
+        "ids": [
+          "mazinger-z-33-love-stoorey-210.net-lovestoorey-210.blogspot.com-stoorey-210-dram"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "caballeros-del-zodiaco",
+    "emision": 1990,
+    "titulo": "Los Caballeros del Zodiaco",
+    "original": "Saint Seiya",
+    "anyo": 1986,
+    "fuentes": [
+      {
+        "nombre": "Memorial box",
+        "idioma": [
+          "es"
+        ],
+        "soporte": "TV",
+        "tipo": "archive",
+        "ids": [
+          "cdz-memorialbox"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "campeones",
+    "emision": 1990,
+    "titulo": "Campeones (Oliver y Benji)",
+    "original": "Captain Tsubasa",
+    "anyo": 1983,
+    "fuentes": [
+      {
+        "nombre": "Oliver y benji. Serie completa ordenada (YouTube · Andres Jesus Bernardo Carranza)",
+        "idioma": [
+          "es"
+        ],
+        "soporte": "Web",
+        "nota": "Lista encontrada automáticamente en YouTube: comprueba que sea el doblaje que recuerdas.",
+        "tipo": "youtube-lista",
+        "id": "PLFWMo_gjXR-P0YdtDG4NlIgEaC9tJaEwl"
+      }
+    ]
+  },
+  {
+    "id": "ranma",
+    "emision": 1993,
+    "titulo": "Ranma ½",
+    "anyo": 1989,
+    "fuentes": [
+      {
+        "nombre": "Doblatge català (El Millor Anime)",
+        "idioma": [
+          "ca"
+        ],
+        "soporte": "TV",
+        "tipo": "archive",
+        "ids": [
+          "ranma161cat"
+        ]
+      },
+      {
+        "nombre": "Doblatge català (Nettô-hen)",
+        "idioma": [
+          "ca"
+        ],
+        "soporte": "TV",
+        "tipo": "archive",
+        "ids": [
+          "urusei-yatsura-170-incursio-damor-el-romanticisme-no-te-fre-4540216-b-33.ia"
+        ]
+      },
+      {
+        "nombre": "Antena 3",
+        "idioma": [
+          "es"
+        ],
+        "soporte": "TV",
+        "tipo": "archive",
+        "ids": [
+          "ranma-anime-antena-3"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sailor-moon",
+    "emision": 1995,
+    "titulo": "Sailor Moon",
+    "original": "Bishōjo Senshi Sailor Moon",
+    "anyo": 1992,
+    "fuentes": [
+      {
+        "nombre": "Sailor Moon en català (YouTube)",
+        "idioma": [
+          "ca"
+        ],
+        "soporte": "Web",
+        "nota": "Lista encontrada automáticamente en YouTube: comprueba que sea el doblaje que recuerdas.",
+        "tipo": "youtube-lista",
+        "id": "PLHecR03cJyy-cZgTJhj_oxuaLb-ICWk6g"
+      },
+      {
+        "nombre": "Animelliure (català)",
+        "idioma": [
+          "ca"
+        ],
+        "soporte": "TV",
+        "tipo": "archive",
+        "ids": [
+          "animelliure-sailor-moon"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lupin-iii",
+    "emision": 1990,
+    "titulo": "Lupin III",
+    "anyo": 1977,
+    "fuentes": [
+      {
+        "nombre": "Buscar en YouTube",
+        "idioma": [
+          "es"
+        ],
+        "soporte": "Web",
+        "tipo": "youtube-busqueda",
+        "q": "Lupin III capítulo completo castellano"
+      }
+    ]
+  },
+  {
+    "id": "fly-dragon-quest",
+    "emision": 1993,
+    "titulo": "Fly",
+    "original": "Dragon Quest: Dai no Daibōken",
+    "anyo": 1991,
+    "fuentes": [
+      {
+        "nombre": "Buscar en YouTube",
+        "idioma": [
+          "es"
+        ],
+        "soporte": "Web",
+        "tipo": "youtube-busqueda",
+        "q": "Fly capítulo completo castellano"
+      }
+    ]
+  },
+  {
+    "id": "bateadores",
+    "emision": 1990,
+    "titulo": "Bateadores",
+    "original": "Touch",
+    "anyo": 1985,
+    "fuentes": [
+      {
+        "nombre": "Buscar en YouTube",
+        "idioma": [
+          "es"
+        ],
+        "soporte": "Web",
+        "tipo": "youtube-busqueda",
+        "q": "Bateadores capítulo completo castellano"
+      }
+    ]
+  },
+  {
+    "id": "tom-sawyer",
+    "emision": 1983,
+    "titulo": "Las aventuras de Tom Sawyer",
+    "original": "Tom Sawyer no Bōken",
+    "anyo": 1980,
+    "fuentes": [
+      {
+        "nombre": "Buscar en YouTube",
+        "idioma": [
+          "es"
+        ],
+        "soporte": "Web",
+        "tipo": "youtube-busqueda",
+        "q": "Las aventuras de Tom Sawyer capítulo completo castellano"
+      }
+    ]
+  },
+  {
+    "id": "gatos-samurai",
+    "emision": 1993,
+    "titulo": "Los gatos samurái",
+    "original": "Kyatto Ninden Teyandee",
+    "anyo": 1990,
+    "fuentes": [
+      {
+        "nombre": "Serie (1990)",
+        "idioma": [
+          "es"
+        ],
+        "soporte": "Web",
+        "calidad": "55 capítulos",
+        "tipo": "archive",
+        "ids": [
+          "GatosSamurai90"
+        ]
+      },
+      {
+        "nombre": "🎬 SERIE COMPLETA │ Los Gatos Samurai (castellano) (YouTube · EL RINCÓN DE LAS CURIOSIDADES)",
+        "idioma": [
+          "es"
+        ],
+        "soporte": "Web",
+        "nota": "Lista encontrada automáticamente en YouTube: comprueba que sea el doblaje que recuerdas.",
+        "tipo": "youtube-lista",
+        "id": "PLyq8RHRc3jNgQPK70eSzWet0X1ImrvxXF"
+      }
+    ]
+  },
+  {
+    "id": "llamada-de-los-gnomos",
+    "emision": 1987,
+    "titulo": "La llamada de los gnomos",
+    "anyo": 1987,
+    "fuentes": [
+      {
+        "nombre": "Buscar en YouTube",
+        "idioma": [
+          "es"
+        ],
+        "soporte": "Web",
+        "tipo": "youtube-busqueda",
+        "q": "La llamada de los gnomos capítulo completo castellano"
+      }
+    ]
+  },
+  {
+    "id": "fruittis",
+    "emision": 1990,
+    "titulo": "Los Fruittis",
+    "anyo": 1990,
+    "fuentes": [
+      {
+        "nombre": "Buscar en YouTube",
+        "idioma": [
+          "es"
+        ],
+        "soporte": "Web",
+        "tipo": "youtube-busqueda",
+        "q": "Los Fruittis capítulo completo castellano"
+      }
+    ]
+  },
+  {
+    "id": "trotamusicos",
+    "emision": 1989,
+    "titulo": "Los Trotamúsicos",
+    "anyo": 1989,
+    "fuentes": [
+      {
+        "nombre": "Serie completa (DVD)",
+        "idioma": [
+          "es"
+        ],
+        "soporte": "DVD",
+        "calidad": "DVDRemux",
+        "tipo": "archive",
+        "ids": [
+          "los-trotamusicos-DVDremux"
+        ]
+      },
+      {
+        "nombre": "Grabaciones de TV",
+        "idioma": [
+          "es"
+        ],
+        "soporte": "TV",
+        "tipo": "archive",
+        "ids": [
+          "los.-trotamusicos"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "mofli",
+    "emision": 1987,
+    "titulo": "Mofli, el último koala",
+    "anyo": 1987,
+    "fuentes": [
+      {
+        "nombre": "Buscar en YouTube",
+        "idioma": [
+          "es"
+        ],
+        "soporte": "Web",
+        "tipo": "youtube-busqueda",
+        "q": "Mofli, el último koala capítulo completo castellano"
+      }
+    ]
+  },
+  {
+    "id": "aurones",
+    "emision": 1987,
+    "titulo": "Los Aurones",
+    "anyo": 1987,
+    "fuentes": [
+      {
+        "nombre": "Serie completa",
+        "idioma": [
+          "es"
+        ],
+        "soporte": "Web",
+        "calidad": "25 capítulos",
+        "tipo": "archive",
+        "ids": [
+          "los-aurones"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "snorkels",
+    "emision": 1986,
+    "titulo": "Los Snorkels",
+    "original": "Snorks",
+    "anyo": 1984,
+    "fuentes": [
+      {
+        "nombre": "Buscar en YouTube",
+        "idioma": [
+          "es"
+        ],
+        "soporte": "Web",
+        "tipo": "youtube-busqueda",
+        "q": "Los Snorkels capítulo completo castellano"
+      }
+    ]
+  },
+  {
+    "id": "pitufos",
+    "emision": 1983,
+    "titulo": "Los Pitufos",
+    "original": "The Smurfs",
+    "anyo": 1981,
+    "fuentes": [
+      {
+        "nombre": "Buscar en YouTube",
+        "idioma": [
+          "es"
+        ],
+        "soporte": "Web",
+        "tipo": "youtube-busqueda",
+        "q": "Los Pitufos capítulo completo castellano"
+      }
+    ]
+  },
+  {
+    "id": "diminutos",
+    "emision": 1985,
+    "titulo": "Los diminutos",
+    "original": "Les Minipouss",
+    "anyo": 1983,
+    "fuentes": [
+      {
+        "nombre": "Buscar en YouTube",
+        "idioma": [
+          "es"
+        ],
+        "soporte": "Web",
+        "tipo": "youtube-busqueda",
+        "q": "Los diminutos capítulo completo castellano"
+      }
+    ]
+  },
+  {
+    "id": "inspector-gadget",
+    "emision": 1985,
+    "titulo": "Inspector Gadget",
+    "anyo": 1983,
+    "fuentes": [
+      {
+        "nombre": "Buscar en YouTube",
+        "idioma": [
+          "es"
+        ],
+        "soporte": "Web",
+        "tipo": "youtube-busqueda",
+        "q": "Inspector Gadget capítulo completo castellano"
+      }
+    ]
+  },
+  {
+    "id": "erase-hombre",
+    "emision": 1980,
+    "titulo": "Érase una vez... el hombre",
+    "original": "Il était une fois... l'homme",
+    "anyo": 1978,
+    "fuentes": [
+      {
+        "nombre": "Castellano",
+        "idioma": [
+          "es"
+        ],
+        "soporte": "Web",
+        "calidad": "720p",
+        "tipo": "archive",
+        "ids": [
+          "EraseUnaVezElHombre25LosANosLocos720p"
+        ]
+      },
+      {
+        "nombre": "🎬 SERIE COMPLETA 🇪🇸 │ Erase Una Vez El Hombre (castellano) (YouTube · EL RINCÓN DE LAS CURIOSIDADES)",
+        "idioma": [
+          "es"
+        ],
+        "soporte": "Web",
+        "nota": "Lista encontrada automáticamente en YouTube: comprueba que sea el doblaje que recuerdas.",
+        "tipo": "youtube-lista",
+        "id": "PLyq8RHRc3jNjLVazCX1Vdn4LPlU5jeTKq"
+      }
+    ]
+  },
+  {
+    "id": "erase-espacio",
+    "emision": 1983,
+    "titulo": "Érase una vez... el espacio",
+    "original": "Il était une fois... l'espace",
+    "anyo": 1982,
+    "fuentes": [
+      {
+        "nombre": "Buscar en YouTube",
+        "idioma": [
+          "es"
+        ],
+        "soporte": "Web",
+        "tipo": "youtube-busqueda",
+        "q": "Érase una vez... el espacio capítulo completo castellano"
+      }
+    ]
+  },
+  {
+    "id": "pantera-rosa",
+    "emision": 1985,
+    "titulo": "La pantera rosa",
+    "original": "The Pink Panther",
+    "anyo": 1969,
+    "fuentes": [
+      {
+        "nombre": "Castellano",
+        "idioma": [
+          "es"
+        ],
+        "soporte": "Web",
+        "tipo": "archive",
+        "ids": [
+          "la-pantera-rosa-2"
+        ]
+      },
+      {
+        "nombre": "La Pantera Rosa - Capítulos Completos ✅ (YouTube · Libre Streaming)",
+        "idioma": [
+          "es"
+        ],
+        "soporte": "Web",
+        "nota": "Lista encontrada automáticamente en YouTube: comprueba que sea el doblaje que recuerdas.",
+        "tipo": "youtube-lista",
+        "id": "PLnRWgs8VJa1WM5rS8Sl1iNJaXFAPiHOON"
+      }
+    ]
+  },
+  {
+    "id": "garfield",
+    "emision": 1991,
+    "titulo": "Garfield y sus amigos",
+    "original": "Garfield and Friends",
+    "anyo": 1988,
+    "fuentes": [
+      {
+        "nombre": "Buscar en YouTube",
+        "idioma": [
+          "es"
+        ],
+        "soporte": "Web",
+        "tipo": "youtube-busqueda",
+        "q": "Garfield y sus amigos capítulo completo castellano"
+      }
+    ]
+  },
+  {
+    "id": "cazafantasmas",
+    "emision": 1990,
+    "titulo": "Los verdaderos Cazafantasmas",
+    "original": "The Real Ghostbusters",
+    "anyo": 1986,
+    "fuentes": [
+      {
+        "nombre": "Castellano (serie completa)",
+        "idioma": [
+          "es"
+        ],
+        "soporte": "Web",
+        "calidad": "146 capítulos",
+        "tipo": "archive",
+        "ids": [
+          "Cazafantasmas86"
+        ]
+      },
+      {
+        "nombre": "Els Caçafantasmes (Anime en Valencià)",
+        "idioma": [
+          "va"
+        ],
+        "soporte": "TV",
+        "calidad": "98 capítols",
+        "tipo": "archive",
+        "ids": [
+          "anime-en-valencia.-els.-cacafantasmes.-2x-50.-un.-fantasma.-creix.-a.-brooklyn.-"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "he-man",
+    "emision": 1985,
+    "titulo": "He-Man y los Masters del Universo",
+    "original": "He-Man and the Masters of the Universe",
+    "anyo": 1983,
+    "fuentes": [
+      {
+        "nombre": "Buscar en YouTube",
+        "idioma": [
+          "es"
+        ],
+        "soporte": "Web",
+        "tipo": "youtube-busqueda",
+        "q": "He-Man y los Masters del Universo capítulo completo castellano"
+      }
+    ]
+  },
+  {
+    "id": "she-ra",
+    "emision": 1987,
+    "titulo": "She-Ra, la princesa del poder",
+    "original": "She-Ra: Princess of Power",
+    "anyo": 1985,
+    "fuentes": [
+      {
+        "nombre": "SHE-RA La Princesa del Poder   SERIE COMPLETA (YouTube · Polar)",
+        "idioma": [
+          "es"
+        ],
+        "soporte": "Web",
+        "nota": "Lista encontrada automáticamente en YouTube: comprueba que sea el doblaje que recuerdas.",
+        "tipo": "youtube-lista",
+        "id": "PLSrYWRwvSFuShfiNsYko_Qi9l2yXdelwE"
+      }
+    ]
+  },
+  {
+    "id": "transformers",
+    "emision": 1986,
+    "titulo": "Transformers",
+    "original": "The Transformers",
+    "anyo": 1984,
+    "fuentes": [
+      {
+        "nombre": "Buscar en YouTube",
+        "idioma": [
+          "es"
+        ],
+        "soporte": "Web",
+        "tipo": "youtube-busqueda",
+        "q": "Transformers capítulo completo castellano"
+      }
+    ]
+  },
+  {
+    "id": "gi-joe",
+    "emision": 1987,
+    "titulo": "G.I. Joe",
+    "original": "G.I. Joe: A Real American Hero",
+    "anyo": 1985,
+    "fuentes": [
+      {
+        "nombre": "Buscar en YouTube",
+        "idioma": [
+          "es"
+        ],
+        "soporte": "Web",
+        "tipo": "youtube-busqueda",
+        "q": "G.I. Joe capítulo completo castellano"
+      }
+    ]
+  },
+  {
+    "id": "thundercats",
+    "emision": 1987,
+    "titulo": "Thundercats",
+    "original": "ThunderCats",
+    "anyo": 1985,
+    "fuentes": [
+      {
+        "nombre": "Castellano (serie completa)",
+        "idioma": [
+          "es"
+        ],
+        "soporte": "Web",
+        "calidad": "130 capítulos",
+        "tipo": "archive",
+        "ids": [
+          "thundercats_202303"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "motorratones",
+    "emision": 1994,
+    "titulo": "Los motorratones de Marte",
+    "original": "Biker Mice from Mars",
+    "anyo": 1993,
+    "fuentes": [
+      {
+        "nombre": "Buscar en YouTube",
+        "idioma": [
+          "es"
+        ],
+        "soporte": "Web",
+        "tipo": "youtube-busqueda",
+        "q": "Los motorratones de Marte capítulo completo castellano"
+      }
+    ]
+  },
+  {
+    "id": "tortugas-ninja",
+    "emision": 1990,
+    "titulo": "Las tortugas Ninja",
+    "original": "Teenage Mutant Ninja Turtles",
+    "anyo": 1987,
+    "fuentes": [
+      {
+        "nombre": "Castellano",
+        "idioma": [
+          "es"
+        ],
+        "soporte": "Web",
+        "tipo": "archive",
+        "ids": [
+          "las-tortugas-ninjalos-ninja-tortugas-adolescentes-mutantes-decima-temporada"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "osos-amorosos",
+    "emision": 1987,
+    "titulo": "Los osos amorosos",
+    "original": "The Care Bears",
+    "anyo": 1985,
+    "fuentes": [
+      {
+        "nombre": "Buscar en YouTube",
+        "idioma": [
+          "es"
+        ],
+        "soporte": "Web",
+        "tipo": "youtube-busqueda",
+        "q": "Los osos amorosos capítulo completo castellano"
+      }
+    ]
+  },
+  {
+    "id": "ewoks",
+    "emision": 1987,
+    "titulo": "Los Ewoks",
+    "original": "Ewoks",
+    "anyo": 1985,
+    "fuentes": [
+      {
+        "nombre": "Buscar en YouTube",
+        "idioma": [
+          "es"
+        ],
+        "soporte": "Web",
+        "tipo": "youtube-busqueda",
+        "q": "Los Ewoks capítulo completo castellano"
+      }
+    ]
+  },
+  {
+    "id": "tiny-toons",
+    "emision": 1992,
+    "titulo": "Tiny Toons",
+    "original": "Tiny Toon Adventures",
+    "anyo": 1990,
+    "fuentes": [
+      {
+        "nombre": "Buscar en YouTube",
+        "idioma": [
+          "es"
+        ],
+        "soporte": "Web",
+        "tipo": "youtube-busqueda",
+        "q": "Tiny Toons capítulo completo castellano"
+      }
+    ]
+  },
+  {
+    "id": "animaniacs",
+    "emision": 1995,
+    "titulo": "Animaniacs",
+    "anyo": 1993,
+    "fuentes": [
+      {
+        "nombre": "Buscar en YouTube",
+        "idioma": [
+          "es"
+        ],
+        "soporte": "Web",
+        "tipo": "youtube-busqueda",
+        "q": "Animaniacs capítulo completo castellano"
+      }
+    ]
+  },
+  {
+    "id": "batman-tas",
+    "emision": 1993,
+    "titulo": "Batman: la serie animada",
+    "original": "Batman: The Animated Series",
+    "anyo": 1992,
+    "fuentes": [
+      {
+        "nombre": "Buscar en YouTube",
+        "idioma": [
+          "es"
+        ],
+        "soporte": "Web",
+        "tipo": "youtube-busqueda",
+        "q": "Batman: la serie animada capítulo completo castellano"
+      }
+    ]
+  },
+  {
+    "id": "x-men",
+    "emision": 1994,
+    "titulo": "X-Men",
+    "original": "X-Men: The Animated Series",
+    "anyo": 1992,
+    "fuentes": [
+      {
+        "nombre": "Buscar en YouTube",
+        "idioma": [
+          "es"
+        ],
+        "soporte": "Web",
+        "tipo": "youtube-busqueda",
+        "q": "X-Men capítulo completo castellano"
+      }
+    ]
+  },
+  {
+    "id": "dexter",
+    "emision": 1998,
+    "titulo": "El laboratorio de Dexter",
+    "original": "Dexter's Laboratory",
+    "anyo": 1996,
+    "fuentes": [
+      {
+        "nombre": "Buscar en YouTube",
+        "idioma": [
+          "es"
+        ],
+        "soporte": "Web",
+        "tipo": "youtube-busqueda",
+        "q": "El laboratorio de Dexter capítulo completo castellano"
+      }
+    ]
+  },
+  {
+    "id": "supernenas",
+    "emision": 1999,
+    "titulo": "Las Supernenas",
+    "original": "The Powerpuff Girls",
+    "anyo": 1998,
+    "fuentes": [
+      {
+        "nombre": "Las Supernenas Capitulos Completos Castellano (YouTube · Rauf Khan info)",
+        "idioma": [
+          "es"
+        ],
+        "soporte": "Web",
+        "nota": "Lista encontrada automáticamente en YouTube: comprueba que sea el doblaje que recuerdas.",
+        "tipo": "youtube-lista",
+        "id": "PLqjfJ2LcU1kC3llab7-jDudzSQfrrg9wG"
+      }
+    ]
+  },
+  {
+    "id": "pokemon",
+    "emision": 1999,
+    "titulo": "Pokémon",
+    "original": "Pocket Monsters",
+    "anyo": 1997,
+    "fuentes": [
+      {
+        "nombre": "Buscar en YouTube",
+        "idioma": [
+          "es"
+        ],
+        "soporte": "Web",
+        "tipo": "youtube-busqueda",
+        "q": "Pokémon capítulo completo castellano"
+      }
+    ]
+  },
+  {
+    "id": "pac-man",
+    "emision": 1985,
+    "titulo": "Pac-Man",
+    "anyo": 1982,
+    "fuentes": [
+      {
+        "nombre": "Cercar a YouTube",
+        "idioma": [
+          "ca"
+        ],
+        "soporte": "Web",
+        "tipo": "youtube-busqueda",
+        "q": "Pac-Man català capítol"
+      }
+    ]
+  },
+  {
+    "id": "sandybell",
+    "emision": 1985,
+    "titulo": "Hola! Sandybell",
+    "original": "Hello! Sandybell",
+    "anyo": 1981,
+    "fuentes": [
+      {
+        "nombre": "DVD (castellano)",
+        "idioma": [
+          "es"
+        ],
+        "soporte": "DVD",
+        "calidad": "DVDRemux, 47 capítulos",
+        "tipo": "archive",
+        "ids": [
+          "hello-sandybell-1981-dvdremux"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "rei-artur",
+    "emision": 1985,
+    "titulo": "El rei Artur",
+    "original": "Entaku no Kishi Monogatari: Moero Arthur",
+    "anyo": 1979,
+    "fuentes": [
+      {
+        "nombre": "Cercar a YouTube",
+        "idioma": [
+          "ca"
+        ],
+        "soporte": "Web",
+        "tipo": "youtube-busqueda",
+        "q": "El rei Artur català capítol"
+      }
+    ]
+  },
+  {
+    "id": "simbad",
+    "emision": 1985,
+    "titulo": "Simbad",
+    "original": "Arabian Nights: Sinbad no Bōken",
+    "anyo": 1975,
+    "fuentes": [
+      {
+        "nombre": "Cercar a YouTube",
+        "idioma": [
+          "ca"
+        ],
+        "soporte": "Web",
+        "tipo": "youtube-busqueda",
+        "q": "Simbad català capítol"
+      }
+    ]
+  },
+  {
+    "id": "osset-faluc",
+    "emision": 1985,
+    "titulo": "L'osset Faluc",
+    "original": "Miś Uszatek",
+    "anyo": 1975,
+    "fuentes": [
+      {
+        "nombre": "Cercar a YouTube",
+        "idioma": [
+          "ca"
+        ],
+        "soporte": "Web",
+        "tipo": "youtube-busqueda",
+        "q": "L'osset Faluc català capítol"
+      }
+    ]
+  },
+  {
+    "id": "bobobobs",
+    "emision": 1988,
+    "titulo": "Els Bobobobs",
+    "original": "Bobobobs",
+    "anyo": 1988,
+    "fuentes": [
+      {
+        "nombre": "Cercar a YouTube",
+        "idioma": [
+          "ca"
+        ],
+        "soporte": "Web",
+        "tipo": "youtube-busqueda",
+        "q": "Els Bobobobs català capítol"
+      }
+    ]
+  },
+  {
+    "id": "magic-brufi",
+    "emision": 1986,
+    "titulo": "El món màgic del màgic Brufi",
+    "anyo": 1984,
+    "fuentes": [
+      {
+        "nombre": "Cercar a YouTube",
+        "idioma": [
+          "ca"
+        ],
+        "soporte": "Web",
+        "tipo": "youtube-busqueda",
+        "q": "El món màgic del màgic Brufi català capítol"
+      }
+    ]
+  },
+  {
+    "id": "kiu",
+    "emision": 1985,
+    "titulo": "Kiu i els seus amics",
+    "anyo": 1985,
+    "fuentes": [
+      {
+        "nombre": "Cercar a YouTube",
+        "idioma": [
+          "ca"
+        ],
+        "soporte": "Web",
+        "tipo": "youtube-busqueda",
+        "q": "Kiu i els seus amics català capítol"
+      }
+    ]
+  },
+  {
+    "id": "hipo-tomas",
+    "emision": 1986,
+    "titulo": "Hipo i Tomàs",
+    "original": "Kaiketsu Tamagon",
+    "anyo": 1972,
+    "fuentes": [
+      {
+        "nombre": "Cercar a YouTube",
+        "idioma": [
+          "ca"
+        ],
+        "soporte": "Web",
+        "tipo": "youtube-busqueda",
+        "q": "Hipo i Tomàs català capítol"
+      }
+    ]
+  },
+  {
+    "id": "memole",
+    "emision": 1987,
+    "titulo": "La petita Memole",
+    "original": "Tongari Bōshi no Memoru",
+    "anyo": 1984,
+    "fuentes": [
+      {
+        "nombre": "Cercar a YouTube",
+        "idioma": [
+          "ca"
+        ],
+        "soporte": "Web",
+        "tipo": "youtube-busqueda",
+        "q": "La petita Memole català capítol"
+      }
+    ]
+  },
+  {
+    "id": "polon",
+    "emision": 1986,
+    "titulo": "La petita Polon",
+    "original": "Ochamegami Monogatari: Korokoro Poron",
+    "anyo": 1974,
+    "fuentes": [
+      {
+        "nombre": "Cercar a YouTube",
+        "idioma": [
+          "ca"
+        ],
+        "soporte": "Web",
+        "tipo": "youtube-busqueda",
+        "q": "La petita Polon català capítol"
+      }
+    ]
+  },
+  {
+    "id": "gari-gori",
+    "emision": 1987,
+    "titulo": "El bosc de Gari-Gori",
+    "anyo": 1986,
+    "fuentes": [
+      {
+        "nombre": "Cercar a YouTube",
+        "idioma": [
+          "ca"
+        ],
+        "soporte": "Web",
+        "tipo": "youtube-busqueda",
+        "q": "El bosc de Gari-Gori català capítol"
+      }
+    ]
+  },
+  {
+    "id": "llibre-selva",
+    "emision": 1990,
+    "titulo": "El llibre de la selva",
+    "original": "Janguru Bukku Shōnen Mowgli",
+    "anyo": 1989,
+    "fuentes": [
+      {
+        "nombre": "Cercar a YouTube",
+        "idioma": [
+          "ca"
+        ],
+        "soporte": "Web",
+        "tipo": "youtube-busqueda",
+        "q": "El llibre de la selva català capítol"
+      }
+    ]
+  },
+  {
+    "id": "doraemon",
+    "emision": 1994,
+    "titulo": "Doraemon",
+    "anyo": 1979,
+    "fuentes": [
+      {
+        "nombre": "Doraemon (Català) (YouTube · magiblot1)",
+        "idioma": [
+          "ca"
+        ],
+        "soporte": "Web",
+        "nota": "Lista encontrada automáticamente en YouTube: comprueba que sea el doblaje que recuerdas.",
+        "tipo": "youtube-lista",
+        "id": "PLOvgjgsJe2Y7IAv2wEV017yR4YZz3qU9I"
+      },
+      {
+        "nombre": "Doraemonn! En castellano (YouTube · ★•𝚡𝚒𝚖𝚎•★)",
+        "idioma": [
+          "es"
+        ],
+        "soporte": "Web",
+        "nota": "Lista encontrada automáticamente en YouTube: comprueba que sea el doblaje que recuerdas.",
+        "tipo": "youtube-lista",
+        "id": "PLhpZujA6kzEfrtn_AstRBA381QpiMl53S"
+      }
+    ]
+  },
+  {
+    "id": "misha-ossa",
+    "emision": 1991,
+    "titulo": "Misha, el petit ós",
+    "original": "Koguma no Misha",
+    "anyo": 1979,
+    "fuentes": [
+      {
+        "nombre": "El osito Misha (DVD)",
+        "idioma": [
+          "es"
+        ],
+        "soporte": "DVD",
+        "calidad": "26 capítulos",
+        "tipo": "archive",
+        "ids": [
+          "misha-the-bearcub-dvd"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "conan-futur",
+    "emision": 1990,
+    "titulo": "Conan, el noi del futur",
+    "original": "Mirai Shōnen Conan",
+    "anyo": 1978,
+    "fuentes": [
+      {
+        "nombre": "Doblatge català (El Millor Anime)",
+        "idioma": [
+          "ca"
+        ],
+        "soporte": "TV",
+        "calidad": "26 capítols",
+        "tipo": "archive",
+        "ids": [
+          "conan-el-noi-del-futur"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "diari-escolar",
+    "emision": 1991,
+    "titulo": "Diari d'un escolar",
+    "original": "Ai no Gakkō Cuore Monogatari",
+    "anyo": 1981,
+    "fuentes": [
+      {
+        "nombre": "Cercar a YouTube",
+        "idioma": [
+          "ca"
+        ],
+        "soporte": "Web",
+        "tipo": "youtube-busqueda",
+        "q": "Diari d'un escolar català capítol"
+      }
+    ]
+  },
+  {
+    "id": "petit-princep",
+    "emision": 1991,
+    "titulo": "El petit príncep",
+    "original": "Hoshi no Ōjisama Puchi Purinsu",
+    "anyo": 1978,
+    "fuentes": [
+      {
+        "nombre": "Cercar a YouTube",
+        "idioma": [
+          "ca"
+        ],
+        "soporte": "Web",
+        "tipo": "youtube-busqueda",
+        "q": "El petit príncep català capítol"
+      }
+    ]
+  },
+  {
+    "id": "trito-del-mar",
+    "emision": 1991,
+    "titulo": "El tritó del mar",
+    "original": "Umi no Toriton",
+    "anyo": 1972,
+    "fuentes": [
+      {
+        "nombre": "Doblatge català (El Millor Anime)",
+        "idioma": [
+          "ca"
+        ],
+        "soporte": "TV",
+        "tipo": "archive",
+        "ids": [
+          "el-trito-del-mar"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lamu",
+    "emision": 1991,
+    "titulo": "Lamu",
+    "original": "Urusei Yatsura",
+    "anyo": 1981,
+    "fuentes": [
+      {
+        "nombre": "Doblatge català (El Millor Anime)",
+        "idioma": [
+          "ca"
+        ],
+        "soporte": "TV",
+        "calidad": "sèrie, pel·lícules i OVAs",
+        "tipo": "archive",
+        "ids": [
+          "urusei-yatsura-lamu"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "calimero",
+    "emision": 1991,
+    "titulo": "Calimero",
+    "anyo": 1974,
+    "fuentes": [
+      {
+        "nombre": "Cercar a YouTube",
+        "idioma": [
+          "ca"
+        ],
+        "soporte": "Web",
+        "tipo": "youtube-busqueda",
+        "q": "Calimero català capítol"
+      }
+    ]
+  },
+  {
+    "id": "tres-bessones",
+    "emision": 1997,
+    "titulo": "Les tres bessones",
+    "anyo": 1995,
+    "fuentes": [
+      {
+        "nombre": "Cercar a YouTube",
+        "idioma": [
+          "ca"
+        ],
+        "soporte": "Web",
+        "tipo": "youtube-busqueda",
+        "q": "Les tres bessones català capítol"
+      }
+    ]
+  },
+  {
+    "id": "lucky-luke",
+    "emision": 1991,
+    "titulo": "Lucky Luke",
+    "anyo": 1983,
+    "fuentes": [
+      {
+        "nombre": "Lucky Luke Castellano Con 52 Capítulos Completos En Español España. (YouTube · ANDREAS EL VIAJERO. )",
+        "idioma": [
+          "es"
+        ],
+        "soporte": "Web",
+        "nota": "Lista encontrada automáticamente en YouTube: comprueba que sea el doblaje que recuerdas.",
+        "tipo": "youtube-lista",
+        "id": "PLmdLOXt-r6Y94QmmyoJ-cm3dhFdGsgOKg"
+      },
+      {
+        "nombre": "Lucky Luke en catalán completa (YouTube · Ortega xlr8)",
+        "idioma": [
+          "ca"
+        ],
+        "soporte": "Web",
+        "nota": "Lista encontrada automáticamente en YouTube: comprueba que sea el doblaje que recuerdas.",
+        "tipo": "youtube-lista",
+        "id": "PLLDUNilPjc5y4R3fV5gpdMXaSEpfkCIAs"
+      }
+    ]
+  },
+  {
+    "id": "ninja-hattori",
+    "emision": 1992,
+    "titulo": "Ninja Hattori",
+    "original": "Ninja Hattori-kun",
+    "anyo": 1981,
+    "fuentes": [
+      {
+        "nombre": "Ninja Hattori en Español (YouTube, canal oficial)",
+        "idioma": [
+          "es"
+        ],
+        "soporte": "Web",
+        "tipo": "youtube-lista",
+        "id": "PLs14L_mtbw0dtbYFEK1pNLN3GcpamOMao"
+      }
+    ]
+  },
+  {
+    "id": "massagran",
+    "emision": 1994,
+    "titulo": "Les aventures extraordinàries d'en Massagran",
+    "anyo": 1994,
+    "fuentes": [
+      {
+        "nombre": "Cercar a YouTube",
+        "idioma": [
+          "ca"
+        ],
+        "soporte": "Web",
+        "tipo": "youtube-busqueda",
+        "q": "Les aventures extraordinàries d'en Massagran català capítol"
+      }
+    ]
+  },
+  {
+    "id": "historia-catalunya",
+    "emision": 1988,
+    "titulo": "Història de Catalunya",
+    "anyo": 1988,
+    "fuentes": [
+      {
+        "nombre": "Història de Catalunya (Dragui)",
+        "idioma": [
+          "ca"
+        ],
+        "soporte": "Web",
+        "calidad": "39 capítols",
+        "tipo": "archive",
+        "ids": [
+          "historia-de-catalunya-1x-39-un-poble-en-marxa-webrip-catala-mecanoscrit.cat"
+        ]
+      },
+      {
+        "nombre": "Història de Catalunya d'en Dragui (YouTube)",
+        "idioma": [
+          "ca"
+        ],
+        "soporte": "Web",
+        "tipo": "youtube-lista",
+        "id": "PLj8Meb1kzambwr1corfyPCyTA4baebjGq"
+      }
+    ]
+  },
+  {
+    "id": "deu-mes-dos",
+    "emision": 1990,
+    "titulo": "10+2",
+    "anyo": 1990,
+    "fuentes": [
+      {
+        "nombre": "Cercar a YouTube",
+        "idioma": [
+          "ca"
+        ],
+        "soporte": "Web",
+        "tipo": "youtube-busqueda",
+        "q": "10+2 català capítol"
+      }
+    ]
+  },
+  {
+    "id": "misha-gata",
+    "emision": 1990,
+    "titulo": "Misha, la gata violeta",
+    "anyo": 1990,
+    "fuentes": [
+      {
+        "nombre": "Cercar a YouTube",
+        "idioma": [
+          "ca"
+        ],
+        "soporte": "Web",
+        "tipo": "youtube-busqueda",
+        "q": "Misha, la gata violeta català capítol"
+      }
+    ]
+  },
+  {
+    "id": "rovello",
+    "emision": 1999,
+    "titulo": "Rovelló",
+    "anyo": 1999,
+    "fuentes": [
+      {
+        "nombre": "Cercar a YouTube",
+        "idioma": [
+          "ca"
+        ],
+        "soporte": "Web",
+        "tipo": "youtube-busqueda",
+        "q": "Rovelló català capítol"
+      }
+    ]
+  }
+];
