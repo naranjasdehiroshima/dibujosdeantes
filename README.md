@@ -46,3 +46,10 @@ Si prefieres que el repositorio no esté a la vista, ten en cuenta que GitHub Pa
 - En el **Videoclub → Cine en VHS**, cada cinta se pone en la tele de su década. Las rutas son `tele.html#cine80/5/play`, etc.
 - **Tráilers:** tres canales de listas de YouTube, uno con tráilers de los 80 en castellano y dos con originales de los 80 y de los 90.
 - Para añadir una película, pon `{ "id": "identificador-de-archive", "titulo": "…", "anyo": 1985, "idioma": "es", "origen": "VHS de videoclub", "genero": "Aventuras" }` dentro de `pelis` en `cine.js`.
+
+## Televisión
+
+`tele.html#tv/1` lleva a una tele de los 90 con canales de televisión de verdad, que se configuran en `cine.js` → `tele`:
+- **Zapping 1980–2000:** 113 cintas grabadas de TVE, Antena 3, Telecinco y las autonómicas. Cada vez caes en una cinta y en un momento al azar, y el botón «🔀 Zapping» salta a otra.
+- **Pressing Catch** (TVE, 1990–92), **Cine de la tele con anuncios**, **Cinema a TV3**, **La Bola de Cristal** y **Planeta Imaginario**.
+- Los canales con `"zapping": true` funcionan al azar. Los demás siguen el orden y recuerdan por dónde ibas.

@@ -854,6 +854,41 @@ window.CATALOGO = [
     ]
   },
   {
+    id: "saint-seiya-omega",
+    emision: 2013,
+    portada: "https://i.ytimg.com/vi/lg-CeEvaO0E/hqdefault.jpg",
+    titulo: "Los Caballeros del Zodiaco Omega",
+    original: "Saint Seiya Omega",
+    anyo: 2012,
+    pais: "Japón",
+    estudio: "Toei Animation",
+    sinopsis: "Una nueva generación de caballeros, con Kōga como Pegaso, defiende a Atenea veinticinco años después de la serie clásica.",
+    fuentes: [
+      { nombre: "Serie completa", idioma: ["es-419"], soporte: "Web", calidad: "56 capítulos",
+        nota: "Es la serie de 2012, no la clásica, así que no sale en las teles de los 70, 80 o 90.",
+        tipo: "youtube-lista", id: "PL139FE8MJtbVD8F-xI-neflUPfirrbhuH" }
+    ]
+  },
+  {
+    id: "monster",
+    emision: 2009,
+    portada: "https://archive.org/services/img/monster-by-naoki-urasawa",
+    titulo: "Monster",
+    original: "Monster",
+    anyo: 2004,
+    pais: "Japón",
+    estudio: "Madhouse",
+    episodios: 74,
+    sinopsis: "El doctor Tenma salva la vida a un niño, Johan, y años después descubre que ha devuelto al mundo a un asesino. Thriller de Naoki Urasawa por la Alemania de después del Muro. No es para niños.",
+    fuentes: [
+      { nombre: "Castellano (720p, MKV)", idioma: ["es"], soporte: "Web", calidad: "49 de 74 capítulos",
+        nota: "Archivos MKV con audio en castellano, inglés y japonés. En el navegador suena la primera pista, que debería ser la castellana. Si algún capítulo no arranca, usa la versión en japonés.",
+        tipo: "archive", ids: ["monster-01-720p-cast-eng-jap-subs"] },
+      { nombre: "Versión original japonesa (74 capítulos)", idioma: ["ja"], soporte: "Web", calidad: "serie completa",
+        tipo: "archive", ids: ["monster-by-naoki-urasawa"] }
+    ]
+  },
+  {
     id: "musculman",
     portada: "https://i.ytimg.com/vi/G4tyZLo06Zw/hqdefault.jpg",
     emision: 1991,
@@ -1240,7 +1275,8 @@ window.CATALOGO = [
         "ids": [
           "cdz-memorialbox"
         ]
-      }
+      },
+      {"nombre": "Las 12 casas (doblaje latino)", "idioma": ["es-419"], "soporte": "Web", "calidad": "saga del Santuario en un vídeo", "tipo": "youtube-videos", "ids": ["ie4F9ARN6xU"], "titulos": ["Las 12 casas"]}
     ]
   },
   {
@@ -1822,6 +1858,7 @@ window.CATALOGO = [
     "original": "G.I. Joe: A Real American Hero",
     "anyo": 1985,
     "fuentes": [
+      {"nombre": "Temporada completa (YouTube · Recuerdos Animados y Series)", "idioma": ["es"], "soporte": "TV", "calidad": "63 capítulos", "tipo": "youtube-lista", "id": "PLS2kNQdKyUzra1OYQC9TeiwNVwE7tVv1e"},
       {
         "nombre": "Buscar en YouTube",
         "idioma": [

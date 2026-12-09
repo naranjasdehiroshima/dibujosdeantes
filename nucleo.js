@@ -145,5 +145,6 @@ async function cargarEpisodios(serie, fi) {
 function candidatosDe(ep, calidad) {
   return [...ep.jugables].sort((a, b) => (b.jug - a.jug) || (calidad === "alta" ? b.size - a.size : a.size - b.size));
 }
-const decadaDe = s => (Math.floor((s.emision || s.anyo || 0) / 10) * 10) % 100;
+const decadaDe = s => { const y = s.emision || s.anyo || 0; return y >= 2000 ? 100 : (Math.floor(y / 10) * 10) % 100; };
+const nombreDecada = e => e === 100 ? "2000" : String(e);
 const sintonizable = s => s.fuentes.some(f => f.tipo !== "youtube-busqueda");

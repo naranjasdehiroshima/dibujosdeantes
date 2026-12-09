@@ -120,7 +120,7 @@ footer{color:var(--dim);font-size:13px;padding:40px 0 30px;border-top:1px solid 
 .pantalla.crt-on{border-radius:28px/24px}
 .pantalla .crt.s{background:repeating-linear-gradient(0deg,#0000 0 2px,#0006 2px 3px);mix-blend-mode:multiply}
 .pantalla .crt.g{background:radial-gradient(120% 90% at 30% 20%,#ffffff1c,transparent 45%),radial-gradient(130% 120% at 50% 50%,transparent 55%,#000c 100%)}
-.pantalla .crt.p{background:#000;animation:parpadeo .12s steps(2) infinite}
+.pantalla .crt.p{display:none!important}
 @keyframes parpadeo{0%{opacity:0}50%{opacity:.07}}
 @media (prefers-reduced-motion:reduce){.pantalla .crt.p{animation:none}}
 @media (max-width:900px){
@@ -143,6 +143,7 @@ footer{color:var(--dim);font-size:13px;padding:40px 0 30px;border-top:1px solid 
       <a href="#/peliculas" data-tab="peliculas">🎬 Películas</a>
       <a href="tele.html">📺 La tele</a>
       <a href="tele.html#videoclub">📼 Videoclub</a>
+      <a href="tele.html#tv/1">📡 Televisión</a>
       <a href="#/buscar" data-tab="buscar">Buscar en archive.org</a>
     </nav>
   </header>
@@ -223,8 +224,9 @@ let CTX = null;
 const decadaPeli = y => { y = y || 1985; return y < 1980 ? 70 : (Math.floor(y / 10) * 10) % 100; };
 const PELIS = ((window.CINE && window.CINE.pelis) || []).map(p => ({
   id: "cine-" + p.id, peli: true, titulo: p.titulo, anyo: p.anyo, genero: p.genero || "Otras", origen: p.origen,
-  portada: p.caratula || iaImg(p.id), pais: "", sinopsis: "",
-  fuentes: [{nombre: p.origen, idioma: [p.idioma], soporte: /Emisión/.test(p.origen) ? "TV" : "VHS", tipo: "archive", ids: [p.id], minMB: 0}]
+  portada: p.caratula || (p.yt ? `https://i.ytimg.com/vi/${p.yt}/hqdefault.jpg` : iaImg(p.id)), pais: "", sinopsis: "",
+  fuentes: [p.yt ? {nombre: p.origen, idioma: [p.idioma], soporte: "Web", tipo: "youtube-videos", ids: [p.yt], titulos: [p.titulo]}
+                 : {nombre: p.origen, idioma: [p.idioma], soporte: /Emisión/.test(p.origen) ? "TV" : "VHS", tipo: "archive", ids: [p.id], minMB: 0}]
 }));
 function enlaceTele(s) {   // mismo orden que en tele.html: por década y título
   const e = decadaPeli(s.anyo);

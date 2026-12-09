@@ -2181,6 +2181,16 @@ window.CINE = {
    "caratula": "https://archive.org/download/street-fighter-ii-the-animated-movie-1994-esp-bdrip/81HbN40ZfQL._AC_UF894%2C1000_QL80_.jpg"
   },
   {
+   "id": "yt-tango-y-cash",
+   "yt": "cGCHdxR20p0",
+   "titulo": "Tango y Cash",
+   "anyo": 1989,
+   "idioma": "es-419",
+   "origen": "YouTube",
+   "genero": "Acción",
+   "caratula": null
+  },
+  {
    "id": "tarzan-en-manhattan",
    "titulo": "Tarzan En Manhattan",
    "anyo": 1989,
@@ -2426,6 +2436,231 @@ window.CINE = {
  ],
  "trailers": [
   {
+   "id": "PLYiS3L6zQyBAVSWyplKjRTF7fh543oZqz",
+   "titulo": "Archivo Video Análogo (La Pequeña Filmoteca)",
+   "idioma": "es",
+   "n": 37,
+   "portada": "https://i.ytimg.com/vi/_ONUHB0PRIo/hqdefault.jpg"
+  },
+  {
+   "id": "evaristo-fox",
+   "titulo": "Tráilers y promos VHS (Evaristo Fox)",
+   "idioma": "es",
+   "n": 45,
+   "portada": "https://i.ytimg.com/vi/aWrf2xxi2-c/hqdefault.jpg",
+   "videos": [
+    {
+     "id": "aWrf2xxi2-c",
+     "titulo": "Trailers de los 80 III"
+    },
+    {
+     "id": "1fq__LpqTik",
+     "titulo": "Trailers de los 80, parte 2"
+    },
+    {
+     "id": "y54YXbq8Zpw",
+     "titulo": "Guerreros del espacio"
+    },
+    {
+     "id": "-Z16tjpCUvU",
+     "titulo": "La aventura de los ewok"
+    },
+    {
+     "id": "h3p6P_k-bnA",
+     "titulo": "Cortocircuito 2"
+    },
+    {
+     "id": "lfxU29dolrk",
+     "titulo": "Dispara a matar"
+    },
+    {
+     "id": "RGMVoiEb8GE",
+     "titulo": "Desaparecido en combate 2"
+    },
+    {
+     "id": "RxaUsxMXtoo",
+     "titulo": "Flash Gordon (1)"
+    },
+    {
+     "id": "MiCFhELGqeg",
+     "titulo": "No hay salida"
+    },
+    {
+     "id": "rx_IzfM3DJ8",
+     "titulo": "Los inmortales"
+    },
+    {
+     "id": "Fz9-XpTgfvU",
+     "titulo": "Depredador"
+    },
+    {
+     "id": "gJdwVa0-Arg",
+     "titulo": "Cruce de caminos"
+    },
+    {
+     "id": "uFBorD02Ze8",
+     "titulo": "Flash Gordon (2)"
+    },
+    {
+     "id": "VK6TdRt3GIQ",
+     "titulo": "Power"
+    },
+    {
+     "id": "_5qezvcAzso",
+     "titulo": "Runaway, brigada especial"
+    },
+    {
+     "id": "F4p9R9vKx68",
+     "titulo": "Cobra"
+    },
+    {
+     "id": "rGDrPM8341g",
+     "titulo": "La venganza de los muñecos"
+    },
+    {
+     "id": "rUiSu1Ol-Iw",
+     "titulo": "Estado crítico"
+    },
+    {
+     "id": "NZZz8FUQGtw",
+     "titulo": "Adiós, polizonte"
+    },
+    {
+     "id": "sK1fAJmXSUc",
+     "titulo": "Razorback"
+    },
+    {
+     "id": "19dA3pSwMp8",
+     "titulo": "Colección 007 Warner"
+    },
+    {
+     "id": "26e1KBVxCeA",
+     "titulo": "Vampiros (2)"
+    },
+    {
+     "id": "kH6EhrOa52k",
+     "titulo": "Sensación de vivir (Beverly Hills 90210)"
+    },
+    {
+     "id": "bHrm1nCxBYg",
+     "titulo": "Promo Alf · Antena 3"
+    },
+    {
+     "id": "dpN1Yvf7PYE",
+     "titulo": "El perro de los Baskerville"
+    },
+    {
+     "id": "zQsmexKTpTw",
+     "titulo": "Promo Picket Fences · Antena 3"
+    },
+    {
+     "id": "DK1O4ATwzJM",
+     "titulo": "Tío, ¿de verdad vienen de París? · Canal 9"
+    },
+    {
+     "id": "XQihPE_6o4Y",
+     "titulo": "La mosca"
+    },
+    {
+     "id": "rfBRc_cGyLQ",
+     "titulo": "Loca academia de policía 3"
+    },
+    {
+     "id": "gnxOUz5B45c",
+     "titulo": "Vampiros (1)"
+    },
+    {
+     "id": "5AZaJFbmsyo",
+     "titulo": "Sueños siniestros (créditos)"
+    },
+    {
+     "id": "XyJBGgxp4mY",
+     "titulo": "Promo El aparecido · Antena 3"
+    },
+    {
+     "id": "nhqQX-b_yr4",
+     "titulo": "Innatural"
+    },
+    {
+     "id": "5tvrFa_PIeU",
+     "titulo": "Escalofrío en la noche"
+    },
+    {
+     "id": "poXo9AIoUBg",
+     "titulo": "Bahía de sangre"
+    },
+    {
+     "id": "x47H7duemqQ",
+     "titulo": "Tenebre"
+    },
+    {
+     "id": "4Db_aT4xD5M",
+     "titulo": "2010, Odisea dos"
+    },
+    {
+     "id": "oCHjJLZpgyo",
+     "titulo": "Exploradores (2)"
+    },
+    {
+     "id": "y1jSGBvZcCs",
+     "titulo": "Promo Wild Palms · Antena 3"
+    },
+    {
+     "id": "QtLqFCMQ4d4",
+     "titulo": "Rescate"
+    },
+    {
+     "id": "VZis3tnd1TY",
+     "titulo": "Exploradores (1)"
+    },
+    {
+     "id": "ZT8oi7OMe9c",
+     "titulo": "Loca (2)"
+    },
+    {
+     "id": "Z5nM-eOhDRM",
+     "titulo": "La princesa prometida"
+    },
+    {
+     "id": "z0TA75BcdKs",
+     "titulo": "La revolución de los novatos"
+    },
+    {
+     "id": "xN77jDK85-Q",
+     "titulo": "Loca (1)"
+    }
+   ]
+  },
+  {
+   "id": "sueltos-castellano",
+   "titulo": "Grandes tráilers en castellano",
+   "idioma": "es",
+   "n": 5,
+   "portada": "https://i.ytimg.com/vi/uR39ff-jXMI/hqdefault.jpg",
+   "videos": [
+    {
+     "id": "uR39ff-jXMI",
+     "titulo": "La historia interminable"
+    },
+    {
+     "id": "4nXRb-1-n60",
+     "titulo": "Solo en casa"
+    },
+    {
+     "id": "mkn19sQf61A",
+     "titulo": "Dune (1984)"
+    },
+    {
+     "id": "dLDkNge_AhE",
+     "titulo": "Jurassic Park"
+    },
+    {
+     "id": "QeFz8abGyos",
+     "titulo": "Cortocircuito (VHS de EE. UU.)"
+    }
+   ]
+  },
+  {
    "id": "PLV6RRVqW1ROmvhav0WT0V-PjeaQTZsuU1",
    "titulo": "Tráilers en castellano (años 80)",
    "idioma": "es",
@@ -2442,6 +2677,152 @@ window.CINE = {
    "titulo": "Tráilers originales de los 90",
    "idioma": "en",
    "n": 409
+  }
+ ],
+ "tele": [
+  {
+   "id": "tv-zapping",
+   "titulo": "Zapping 1980–2000",
+   "emision": 1990,
+   "zapping": true,
+   "portada": "https://archive.org/services/img/rtve-tve-antena-3-telecinco-1980-2000",
+   "sinopsis": "113 cintas VHS grabadas de TVE1, TVE2, Antena 3, Telecinco y las autonómicas. Cada vez que enciendes caes en una cinta y en un momento al azar, como al encender la tele de casa.",
+   "fuentes": [
+    {
+     "nombre": "Cintas de la tele",
+     "idioma": [
+      "es"
+     ],
+     "soporte": "TV",
+     "calidad": "113 cintas, hasta 8 horas cada una",
+     "tipo": "archive",
+     "ids": [
+      "rtve-tve-antena-3-telecinco-1980-2000"
+     ],
+     "minMB": 0
+    }
+   ]
+  },
+  {
+   "id": "tv-pressing-catch",
+   "titulo": "Pressing Catch",
+   "emision": 1990,
+   "portada": "https://archive.org/services/img/pressing-catch-001-1990",
+   "sinopsis": "La lucha libre de la WWF tal como la dio TVE: Hulk Hogan, el Último Guerrero y compañía, con los comentarios en castellano.",
+   "fuentes": [
+    {
+     "nombre": "Grabaciones de TVE (1990–1992)",
+     "idioma": [
+      "es"
+     ],
+     "soporte": "TV",
+     "tipo": "archive",
+     "ids": [
+      "pressing-catch-001-1990",
+      "pressing-catch-002-1990",
+      "pressing-catch-saturday-main-event-1990",
+      "pressing-catch-saturday-main-event",
+      "pressing-catch-wrestlemania-vi-1-parte-24-12-1990",
+      "pressing-catch-survivor-series-1990",
+      "pressing-catch-incompleto-31-12-1990",
+      "pressing-catch-royal-rumble-1991-3-parte",
+      "pressing-catch-sumerslam-parte-1-1991",
+      "pressing-catch-royal-rumble-1992-1-parte"
+     ],
+     "minMB": 0
+    }
+   ]
+  },
+  {
+   "id": "tv-cine-anuncios",
+   "titulo": "Cine de la tele, con anuncios",
+   "emision": 1992,
+   "portada": "https://archive.org/services/img/la-historia-interminable-tele-5",
+   "sinopsis": "Películas grabadas tal como se emitieron, con sus cortes de publicidad, sus cortinillas y sus avances.",
+   "fuentes": [
+    {
+     "nombre": "TVE, Tele 5 y Antena 3",
+     "idioma": [
+      "es"
+     ],
+     "soporte": "TV",
+     "tipo": "archive",
+     "ids": [
+      "la-historia-interminable-tele-5",
+      "desafio-total-tele-5-navidad-1993",
+      "yo-el-halcon-tele-5-anuncios",
+      "limite-48h-tele-5",
+      "robocop-tele-5",
+      "et-el-extraterrestre-tve-1-21-12-1991-sabado-cine",
+      "esta-casa-es-una-ruina-tve-1-1990",
+      "los-gemelos-golpean-dos-veces-tve-1-17-agosto-1993",
+      "el-final-de-la-cuenta-atras-tve-1-28-11-1992",
+      "pacto-de-sangre-antena-3",
+      "la-torre-antena-3-1995"
+     ],
+     "minMB": 0
+    }
+   ]
+  },
+  {
+   "id": "tv-tv3",
+   "titulo": "Cinema a TV3",
+   "emision": 1990,
+   "portada": "https://archive.org/services/img/blade-runner-tv-3",
+   "sinopsis": "Pel·lícules en català tal com les va emetre TV3.",
+   "fuentes": [
+    {
+     "nombre": "Emissions de TV3",
+     "idioma": [
+      "ca"
+     ],
+     "soporte": "TV",
+     "tipo": "archive",
+     "ids": [
+      "blade-runner-tv-3",
+      "indiana-jones-y-el-templo-maldito-tv-3",
+      "el-nombre-de-la-rosa-catalan-fecha-entre-6121990-y-el-0",
+      "furia-oriental-tv-3-catalan",
+      "la-noche-de-los-muertos-vivientes-tv-3",
+      "la-dimension-desconocida-epi-100-i-sing-the-body-electr"
+     ],
+     "minMB": 0
+    }
+   ]
+  },
+  {
+   "id": "tv-bola-cristal",
+   "titulo": "La Bola de Cristal",
+   "emision": 1984,
+   "portada": "https://i.ytimg.com/vi/ljuk2pL6I-s/hqdefault.jpg",
+   "fuentes": [
+    {
+     "nombre": "Programas completos",
+     "idioma": [
+      "es"
+     ],
+     "soporte": "TV",
+     "tipo": "youtube-lista",
+     "id": "PLaCQxemyt61GJYcuGx89MavkcY9JSWFkL"
+    }
+   ]
+  },
+  {
+   "id": "tv-planeta-imaginario",
+   "titulo": "Planeta Imaginario",
+   "emision": 1983,
+   "portada": "https://i.ytimg.com/vi/jimm-MiIDVQ/hqdefault.jpg",
+   "fuentes": [
+    {
+     "nombre": "Programas completos",
+     "idioma": [
+      "es"
+     ],
+     "soporte": "TV",
+     "tipo": "youtube-lista",
+     "id": "PLaCQxemyt61FTlznc2LDf8cGwFbIP-w1z"
+    }
+   ]
   }
  ]
 };

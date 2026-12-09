@@ -56,10 +56,17 @@ button{font:inherit;color:inherit;cursor:pointer}
 .screen.encendiendo .linea{position:absolute;left:0;right:0;top:50%;height:2px;background:#fff;z-index:8;box-shadow:0 0 18px #fff;animation:linea .55s ease-out forwards}
 @keyframes linea{0%{transform:scaleX(0);opacity:1}45%{transform:scaleX(1);height:2px;opacity:1}100%{transform:scaleX(1) scaleY(200);opacity:0}}
 .screen .msg{position:absolute;inset:0;z-index:3;display:grid;place-items:center;text-align:center;padding:24px;color:#cfd;font:24px/1.2 var(--vt)}
-.tv:fullscreen{background:#000;display:grid;place-items:center}
-.tv:fullscreen .screen{width:min(100vw,133vh)!important;height:auto;border-radius:0!important;border:0!important;margin:0!important}
-.tv:fullscreen > :not(.screen-wrap){display:none!important}
-.tv:fullscreen .screen-wrap{all:unset;display:block}
+.tv:fullscreen,.tv.pseudo-fs{background:#000!important;display:grid!important;place-items:center;width:100vw!important;height:100vh;padding:0!important;border-radius:0!important;box-shadow:none!important;margin:0!important;transform:none!important}
+.tv.pseudo-fs{position:fixed!important;inset:0;z-index:1000}
+.tv:fullscreen .screen,.tv.pseudo-fs .screen{width:min(100vw,133.3vh)!important;height:auto;border-radius:0!important;border:0!important;margin:0!important}
+.tv:fullscreen > :not(.screen-wrap),.tv.pseudo-fs > :not(.screen-wrap){display:none!important}
+.tv:fullscreen .screen-wrap,.tv.pseudo-fs .screen-wrap{all:unset;display:block}
+.salir-fs{display:none;position:fixed;top:14px;right:14px;z-index:1001;background:#000a;color:#fff;border:1px solid #fff5;border-radius:8px;padding:8px 12px;font:14px var(--sans)}
+body.con-pseudo-fs .salir-fs{display:block}
+body.con-pseudo-fs{overflow:hidden}
+body.con-pseudo-fs .top,body.con-pseudo-fs #ahora,body.con-pseudo-fs #guia,body.con-pseudo-fs .mando,body.con-pseudo-fs .video90{display:none!important}
+body.con-pseudo-fs .room,body.con-pseudo-fs .room > *,body.con-pseudo-fs .tv90wrap{z-index:auto!important;position:static!important;overflow:visible!important}
+.ctrl .fs{border-color:var(--sol);color:var(--sol)}
 
 /* ===== tele de los 80: mueble de madera ===== */
 .tv80{width:min(860px,96vw);padding:28px 26px 30px 28px;border-radius:26px;display:grid;grid-template-columns:1fr 150px;gap:24px;
@@ -89,6 +96,7 @@ button{font:inherit;color:inherit;cursor:pointer}
 .antena::before,.antena::after{content:"";position:absolute;bottom:0;width:3px;height:130px;background:linear-gradient(#ccc,#777);transform-origin:bottom}
 .antena::before{transform:rotate(-28deg)}.antena::after{transform:rotate(24deg)}
 .antena i{position:absolute;bottom:-14px;left:-26px;width:52px;height:18px;border-radius:26px 26px 4px 4px;background:#222}
+.osd-pausa{top:8%;left:50%;transform:translateX(-50%);font:700 clamp(18px,3vw,30px)/1 Georgia,serif;letter-spacing:6px;color:#fff6d6;text-shadow:2px 2px 0 #000,0 0 8px #000}
 .osd80{left:5%;bottom:7%;font:600 clamp(14px,2.2vw,22px)/1.2 Georgia,serif;color:#fff6d6;text-shadow:2px 2px 0 #000,0 0 6px #000;max-width:85%}
 .osd80 small{display:block;font:500 .7em var(--sans);color:#ffd970;letter-spacing:1px;text-transform:uppercase}
 
@@ -204,13 +212,37 @@ button{font:inherit;color:inherit;cursor:pointer}
 .screen .fx.bn{display:none;background:#808080;mix-blend-mode:saturation;z-index:3}
 .tv.bn .screen .fx.bn{display:block!important}
 
+
+/* ===== tele de los 2000: LCD plana 16:9 + DVD ===== */
+.room.r100{background:radial-gradient(60% 50% at 20% 20%,#bfe9ff 0,transparent 60%),radial-gradient(50% 40% at 85% 30%,#c8f7d4 0,transparent 60%),radial-gradient(40% 40% at 60% 85%,#9fd8ff55 0,transparent 70%),linear-gradient(160deg,#5fb4e6,#2b6fa8 55%,#1d4f7d)}
+.room.r100::before{opacity:.35;background:radial-gradient(circle at 30% 30%,#fff9 0 6px,transparent 7px) 0 0/120px 120px,radial-gradient(circle at 70% 60%,#fff6 0 10px,transparent 11px) 0 0/180px 180px}
+.tv90.tv00{width:min(980px,96vw);padding:14px 14px 10px;border-radius:10px;background:linear-gradient(180deg,#26282c,#0e0f11);box-shadow:inset 0 1px 0 #6a6e76,0 26px 40px -12px #000a}
+.tv00 .screen-wrap{padding:0;background:#000;border-radius:2px}
+.tv00 .screen{aspect-ratio:16/9;border-radius:0}
+.tv00 .screen .fx.scan,.tv00 .screen .fx.vineta,.tv00 .screen .roll,.tv00 .screen .fx.calido,.tv00 .screen .fx.parpadeo,.tv00 .screen .fx.salto{display:none!important}
+.tv00 .screen .fx.glass{background:linear-gradient(160deg,#ffffff14,transparent 35%)}
+.tv00 .franja{background:linear-gradient(#bfc5cc,#8f969e);margin-top:10px}
+.tv00 .marca{color:#222}.tv00 .marca b{color:#1d6fd1}
+.video90.dvd{height:46px;background:linear-gradient(#d7dbe0,#9aa1a9);box-shadow:inset 0 1px 0 #fff,0 12px 18px -8px #0008}
+.video90.dvd .boca{height:6px;flex-basis:240px}
+.video90.dvd .vfd{color:#7fb8ff;text-shadow:0 0 6px #3f8fff;background:#05101f;font-size:24px}
+.video90.dvd .marca{color:#444}
+.guia00{width:min(980px,96vw);background:linear-gradient(#0b3d78,#062347);color:#eaf4ff;font:15px/1.3 var(--sans);border:1px solid #6fb2ff55;border-radius:10px;overflow:hidden;box-shadow:0 10px 24px #0006}
+.guia00 .cab{display:flex;justify-content:space-between;padding:10px 14px;background:linear-gradient(#2f86e0,#1557a8);letter-spacing:1px}
+.guia00 .prog{display:flex;gap:14px;padding:8px 14px;border-top:1px solid #ffffff14;cursor:pointer}
+.guia00 .prog:hover,.guia00 .prog.on{background:linear-gradient(90deg,#f7b733,#fc4a1a);color:#1b0d00}
+.guia00 .prog b{min-width:38px;color:#9fd0ff}.guia00 .prog.on b,.guia00 .prog:hover b{color:#1b0d00}
+.guia00 .prog em{margin-left:auto;font-style:normal;opacity:.8;font-size:13px}
+.guia00 .pie{display:flex;gap:18px;padding:8px 14px;background:#041a35;font-size:12.5px;color:#9fc8f5}
+
 /* ===== efecto CRT (se puede apagar) ===== */
 .screen .roll{display:none}
 .tv80 .screen .roll{display:block;position:absolute;left:0;right:0;height:28%;top:-30%;z-index:4;pointer-events:none;
   background:linear-gradient(#fff0,#fff1 45%,#ffffff22 50%,#fff1 55%,#fff0);animation:rodar 8s linear infinite}
 @keyframes rodar{0%{top:-30%}100%{top:105%}}
 .tv80 .screen .fx.parpadeo{background:#000;animation:parpadeo80 .12s steps(2) infinite}
-@keyframes parpadeo80{0%{opacity:0}50%{opacity:.08}}
+@keyframes parpadeo80{0%{opacity:0}50%{opacity:.025}}
+.tv.sin-parpadeo .screen .fx.parpadeo{display:none!important}
 .tv80 .screen .fx.salto{background:linear-gradient(transparent 0 38%,#ffffff26 38% 40%,#0000 40% 62%,#00000059 62% 64%,transparent 64%);opacity:0;animation:salto80 9s infinite}
 @keyframes salto80{0%,94%,100%{opacity:0;transform:none}95%{opacity:1;transform:translateY(-6%)}96%{opacity:.7;transform:translateY(8%)}97%{opacity:0}}
 .tv80 .screen .fx.vineta{background:radial-gradient(ellipse at center,transparent 55%,#2a1606aa 100%);mix-blend-mode:multiply}
@@ -240,12 +272,15 @@ button{font:inherit;color:inherit;cursor:pointer}
     <a href="#70" data-era="70">📺 La tele de los 70</a>
     <a href="#80" data-era="80">📺 La tele de los 80</a>
     <a href="#90" data-era="90">📺 La tele de los 90</a>
+    <a href="#2000" data-era="2000">📺 La tele de los 2000</a>
     <a href="#videoclub" data-era="videoclub">📼 Videoclub</a>
     <a href="#videoclub/cine" data-era="videoclub/cine">🎬 Cine en VHS</a>
     <a href="#videoclub/trailers" data-era="videoclub/trailers">🎞️ Tráilers</a>
+    <a href="#tv/1" data-era="tv">📡 Televisión</a>
   </nav>
 </div>
 <main id="app"></main>
+<button class="salir-fs" onclick="salirPseudo()">✕ Salir de pantalla completa</button>
 
 <script src="catalogo.js"></script>
 <script src="cine.js"></script>
@@ -261,17 +296,24 @@ const CINE = window.CINE || {pelis: [], trailers: []};
 const decadaCine = y => { y = y || 1985; return y < 1980 ? 70 : (Math.floor(y / 10) * 10) % 100; };
 const CINE_SERIES = CINE.pelis.map(p => ({
   id: "cine-" + p.id, titulo: p.titulo, emision: p.anyo, anyo: p.anyo, genero: p.genero, origen: p.origen,
-  portada: p.caratula || iaImg(p.id), caratula: p.caratula,
-  fuentes: [{nombre: p.origen, idioma: [p.idioma], soporte: /Emisión/.test(p.origen) ? "TV" : "VHS", tipo: "archive", ids: [p.id], minMB: 0}]
+  portada: p.caratula || (p.yt ? `https://i.ytimg.com/vi/${p.yt}/hqdefault.jpg` : iaImg(p.id)), caratula: p.caratula,
+  fuentes: [p.yt ? {nombre: p.origen, idioma: [p.idioma], soporte: "Web", tipo: "youtube-videos", ids: [p.yt], titulos: [p.titulo]}
+                 : {nombre: p.origen, idioma: [p.idioma], soporte: /Emisión/.test(p.origen) ? "TV" : "VHS", tipo: "archive", ids: [p.id], minMB: 0}]
 }));
-const TRAILERS = CINE.trailers.map(t => ({id: "tr-" + t.id, titulo: t.titulo, emision: 1990, n: t.n,
-  fuentes: [{nombre: t.titulo, idioma: [t.idioma], soporte: "VHS", calidad: t.n + " tráilers", tipo: "youtube-lista", id: t.id}]}));
-function hashDe(n) { return T.modo === "cine" ? `#cine${T.era}/${n}` : T.modo === "trailers" ? `#trailers/${n}` : `#${T.era}/${n}`; }
+const TRAILERS = CINE.trailers.map(t => ({id: "tr-" + t.id, titulo: t.titulo, emision: 1990, n: t.n, portada: t.portada,
+  fuentes: [t.videos
+    ? {nombre: t.titulo, idioma: [t.idioma], soporte: "VHS", calidad: t.n + " vídeos", tipo: "youtube-videos", ids: t.videos.map(v => v.id), titulos: t.videos.map(v => v.titulo)}
+    : {nombre: t.titulo, idioma: [t.idioma], soporte: "VHS", calidad: t.n + " tráilers", tipo: "youtube-lista", id: t.id}]}));
+const TELE = CINE.tele || [];
+function hashDe(n) { return T.modo === "cine" ? `#cine${T.era}/${n}` : T.modo === "trailers" ? `#trailers/${n}` : T.modo === "tv" ? `#tv/${n}` : `#${nombreDecada(T.era)}/${n}`; }
+const azar = n => Math.floor(Math.random() * n);
+const esDial = e => e === 70 || e === 80;
 
 /* ---------- canales de una década ---------- */
 function canales(era, modo = "dibujos") {
   if (modo === "cine") return CINE_SERIES.filter(s => decadaCine(s.anyo) === era).sort((a, b) => nat(a.titulo, b.titulo));
   if (modo === "trailers") return TRAILERS;
+  if (modo === "tv") return TELE;
   return CAT.filter(s => sintonizable(s) && decadaDe(s) === era)
     .sort((a, b) => (a.emision || a.anyo || 0) - (b.emision || b.anyo || 0) || nat(a.titulo, b.titulo));
 }
@@ -328,9 +370,11 @@ function pantallaHTML() {
     </div>`;
 }
 function vistaTele(era, canalInicial, modo = "dibujos") {
+  window.scrollTo(0, 0);
   const lista = canales(era, modo);
   const kc = "dda:tele:canal" + era + (modo === "dibujos" ? "" : modo);
-  const es80 = era !== 90;   // teles de dial: 70 y 80
+  const es80 = esDial(era);   // teles de dial: 70 y 80
+  const es00 = era === 100;
   const bn = era === 70 && store.get("dda:tele:bn", true);
   T = {era, modo, kc, lista, canal: Math.min(Math.max(canalInicial || store.get(kc, 1), 1), Math.max(lista.length, 1)), on: false, vol: store.get("dda:tele:vol", 0.9), token: 0};
   app.innerHTML = `<section class="room r${era}">
@@ -345,19 +389,19 @@ function vistaTele(era, canalInicial, modo = "dibujos") {
           <div class="rotulo">Canal</div>
           <div class="perilla-vol" id="pvol" title="Volumen"></div>
           <div class="rotulo">Volumen</div>
-          <div class="botones"><button id="b-pwr" title="Encender / apagar">I/O</button>${era === 70 ? `<button id="b-bn" title="Blanco y negro / color">${bn ? "B/N" : "COLOR"}</button>` : ""}<button id="b-fs" title="Pantalla completa">⛶</button></div>
+          <div class="botones"><button id="b-pwr" title="Encender / apagar">I/O</button><button id="b-pp" title="Pausa">⏯</button>${era === 70 ? `<button id="b-bn" title="Blanco y negro / color">${bn ? "B/N" : "COLOR"}</button>` : ""}<button id="b-fs" title="Pantalla completa">⛶</button></div>
           <div class="rejilla"></div>
         </div>
         ${era === 70 ? "" : `<div class="patas"><i></i><i></i></div>`}
       </div>` : `
       <div class="tv90wrap">
-        <div class="tv tv90" id="tv">
+        <div class="tv tv90 ${es00 ? "tv00" : ""}" id="tv">
           <div class="screen-wrap">${pantallaHTML()}</div>
-          <div class="franja"><span class="marca">NOVA<b>TRON</b></span><span class="sp"></span>
-            <button id="b-chm">CH −</button><button id="b-chp">CH +</button><button id="b-vm">VOL −</button><button id="b-vp">VOL +</button><button id="b-fs">⛶</button>
+          <div class="franja"><span class="marca">${es00 ? "NOVA<b>VISION</b> · LCD" : "NOVA<b>TRON</b>"}</span><span class="sp"></span>
+            <button id="b-chm">CH −</button><button id="b-chp">CH +</button><button id="b-vm">VOL −</button><button id="b-vp">VOL +</button><button id="b-pp">⏯</button><button id="b-fs">⛶</button>
             <span class="led"></span><button id="b-pwr">POWER</button></div>
         </div>
-        <div class="video90" id="vcr"><div class="boca"><div class="cinta"></div></div><div class="vfd" id="vfd">-- : --</div><span class="marca">VHS · HQ</span></div>
+        <div class="video90 ${es00 ? "dvd" : ""}" id="vcr"><div class="boca"><div class="cinta"></div></div><div class="vfd" id="vfd">-- : --</div><span class="marca">${es00 ? "DVD · VIDEO" : "VHS · HQ"}</span></div>
       </div>
       <div class="mando" id="mando">
         <span class="ir"></span><button class="pwr" data-k="pwr">⏻</button>
@@ -366,7 +410,7 @@ function vistaTele(era, canalInicial, modo = "dibujos") {
         <button class="ancho" data-k="chp">CH ▲</button><button class="ancho" data-k="chm">CH ▼</button>
         <button data-k="vm">−</button><button data-k="mute">🔇</button><button data-k="vp">+</button>
         <button data-k="sig" title="Capítulo siguiente">⏭</button><button data-k="pp">⏯</button><button data-k="fs">⛶</button>
-        <span class="lbl">NOVATRON</span>
+        <span class="lbl">${es00 ? "NOVAVISION" : "NOVATRON"}</span>
       </div>`}
     </div>
     <div class="ahora" id="ahora"></div>
@@ -376,8 +420,10 @@ function vistaTele(era, canalInicial, modo = "dibujos") {
   aplicarCRT();
   $("#btn-on").onclick = encender;
   $("#msg").onclick = () => { if (T.on) { setMsg(""); pausa(); } };
+  $("#screen").ondblclick = e => { e.preventDefault(); pantallaCompleta(); };
   $("#b-pwr").onclick = () => T.on ? apagar() : encender();
   $("#b-fs").onclick = pantallaCompleta;
+  if ($("#b-pp")) $("#b-pp").onclick = pausa;
   if (es80) {
     $("#perilla").onclick = () => cambiar(+1);
     $("#perilla").oncontextmenu = e => { e.preventDefault(); cambiar(-1); };
@@ -404,14 +450,21 @@ function vistaTele(era, canalInicial, modo = "dibujos") {
 
 function pintarGuia() {
   const g = $("#guia"); if (!g) return;
-  const es80 = T.era !== 90;
+  const es80 = esDial(T.era);
   const fecha = new Date();
+  if (T.era === 100) {
+    g.innerHTML = `<div class="guia00"><div class="cab"><b>GUÍA DE PROGRAMACIÓN</b><span>${fecha.toLocaleDateString("es", {weekday: "short", day: "numeric", month: "short"})} · ${fecha.toLocaleTimeString("es", {hour: "2-digit", minute: "2-digit"})}</span></div>
+      ${T.lista.map((s, i) => `<div class="prog ${i + 1 === T.canal ? "on" : ""}" data-c="${i + 1}"><b>${String(i + 1).padStart(3, "0")}</b><span>${esc(s.titulo)}</span><em>${esc(idiomasDe(s).map(l => IDIOMAS[l] || l).join(" / "))}</em></div>`).join("")}
+      <div class="pie"><span>▲▼ Canal</span><span>OK Ver</span><span>⏯ Pausa</span></div></div>`;
+    g.querySelectorAll("[data-c]").forEach(el => el.onclick = () => { if (!T.on) { T.canal = +el.dataset.c; encender(); } else sintonizar(+el.dataset.c); });
+    return;
+  }
   if (es80) {
-    g.innerHTML = `<div class="guia80"><h3>PROGRAMACIÓN <small>${T.modo === "cine" ? "Cartelera de cine" : T.modo === "trailers" ? "Tráilers" : "Los dibujos"} de los años ${T.era} · ${fecha.toLocaleDateString("es", {weekday: "long", day: "numeric", month: "long"})}</small></h3>
+    g.innerHTML = `<div class="guia80"><h3>PROGRAMACIÓN <small>${T.modo === "cine" ? "Cartelera de cine" : T.modo === "trailers" ? "Tráilers" : T.modo === "tv" ? "La tele" : "Los dibujos"} de los años ${nombreDecada(T.era)} · ${fecha.toLocaleDateString("es", {weekday: "long", day: "numeric", month: "long"})}</small></h3>
       <div class="cols">${T.lista.map((s, i) => `<div class="prog ${i + 1 === T.canal ? "on" : ""}" data-c="${i + 1}"><b>${i + 1}</b><span>${esc(s.titulo)}<i>${[s.emision || s.anyo, (idiomasDe(s).map(l => IDIOMAS[l] || l).join(", "))].filter(Boolean).map(esc).join(" · ")}</i></span></div>`).join("")}</div></div>`;
   } else {
     g.innerHTML = `<div class="guia90"><div class="cab"><span>P100</span><span>TELETEXTO</span><span>${fecha.toLocaleTimeString("es", {hour: "2-digit", minute: "2-digit"})}</span></div>
-      <div class="tit">${T.modo === "cine" ? "CINE" : T.modo === "trailers" ? "TRÁILERS" : "DIBUJOS ANIMADOS"} · AÑOS 90</div>
+      <div class="tit">${T.modo === "cine" ? "CINE · AÑOS 90" : T.modo === "trailers" ? "TRÁILERS" : T.modo === "tv" ? "TELEVISIÓN 1980–2000" : "DIBUJOS ANIMADOS · AÑOS 90"}</div>
       ${T.lista.map((s, i) => `<div class="prog ${i + 1 === T.canal ? "on" : ""}" data-c="${i + 1}"><b>${String(i + 1).padStart(2, "0")}</b><span>${esc(s.titulo.toUpperCase())}</span><em>${esc(idiomasDe(s).map(l => l.toUpperCase()).join("/"))}</em></div>`).join("")}
       <div class="pie"><span style="background:#ff3b3b">CANAL −</span><span style="background:#39ff39">CANAL +</span><span style="background:#ffff3b">CATÁLOGO</span><span style="background:#00ffff">VIDEOCLUB</span></div></div>`;
     const [r, v, a, c] = g.querySelectorAll(".pie span");
@@ -456,9 +509,10 @@ function girarDial() {
 async function sintonizar(n, epForzado) {
   const tok = ++T.token;
   T.canal = n; store.set(T.kc, n);
+  irALaTele();
   history.replaceState(null, "", hashDe(n));
   const s = T.lista[n - 1];
-  if (T.era !== 90) girarDial(); else osd90("CH " + String(n).padStart(2, "0"));
+  if (esDial(T.era)) girarDial(); else osd90("CH " + String(n).padStart(2, "0"));
   pintarGuia();
   $("#medio").innerHTML = ""; setMsg("");
   ruido(true);
@@ -471,15 +525,18 @@ async function sintonizar(n, epForzado) {
   ruido(false);
   T.serie = s; T.fi = fi; T.datos = datos;
   if (datos.tipo === "ytlista") {
+    T.ytPausado = false;
     const idx = store.get("dda:tele:ytidx", {})[s.id] || 1;
     T.ytIdx = idx;
-    $("#medio").innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/videoseries?list=${encodeURIComponent(datos.lista)}&index=${idx - 1}&autoplay=1&rel=0&modestbranding=1" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>`;
+    $("#medio").innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/videoseries?list=${encodeURIComponent(datos.lista)}&index=${idx - 1}&autoplay=1&rel=0&modestbranding=1&enablejsapi=1" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>`;
+    escucharYT();
     titular(s, "Capítulo " + idx);
     ahora(); return;
   }
   if (!datos.eps.length) { setMsg("SIN SEÑAL"); ahora(); return; }
   // qué capítulo toca: el que se estaba viendo o el siguiente al último terminado
   let i = epForzado;
+  if (i == null && s.zapping && datos.eps.length) i = azar(datos.eps.length);
   if (i == null && T.irA) { const k = datos.eps.findIndex(e => e.item === T.irA); if (k >= 0) i = k; T.irA = null; }
   if (i == null) {
     const p = progreso(); let best = null;
@@ -489,10 +546,12 @@ async function sintonizar(n, epForzado) {
   ponerCap(i);
 }
 function ponerCap(i) {
+  T.ytPausado = false;
   const {datos, serie: s} = T; const ep = datos.eps[i]; if (!ep) return;
   T.epIdx = i;
   if (ep.yt) {
-    $("#medio").innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${encodeURIComponent(ep.yt)}?autoplay=1&rel=0" allow="autoplay; encrypted-media; fullscreen" allowfullscreen></iframe>`;
+    $("#medio").innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${encodeURIComponent(ep.yt)}?autoplay=1&rel=0&enablejsapi=1" allow="autoplay; encrypted-media; fullscreen" allowfullscreen></iframe>`;
+    escucharYT();
     titular(s, ep.titulo); ahora(); return;
   }
   const cands = candidatosDe(ep, store.get("dda:tele:calidad", "ligera"));
@@ -502,13 +561,15 @@ function ponerCap(i) {
   const probar = () => { if (k >= cands.length) { setMsg("FORMATO NO COMPATIBLE"); return; } v.src = cands[k].url; };
   v.onerror = () => { k++; probar(); };
   const prev = progreso()[ep.key];
-  v.addEventListener("loadedmetadata", () => { if (prev && prev.t > 15 && prev.d && prev.t / prev.d < 0.95) v.currentTime = prev.t; v.play().catch(() => { setMsg("Toca la pantalla para empezar"); }); }, {once: true});
+  v.addEventListener("loadedmetadata", () => { if (T.serie && T.serie.zapping && v.duration > 300) v.currentTime = Math.random() * (v.duration - 240); else if (prev && prev.t > 15 && prev.d && prev.t / prev.d < 0.95) v.currentTime = prev.t; v.play().catch(() => { setMsg("Toca la pantalla para empezar"); }); }, {once: true});
   v.onplaying = () => { setMsg(""); };
   let ult = 0;
   const ctx = {serie: s, fi: T.fi};
-  v.ontimeupdate = () => { if (Date.now() - ult > 4000 && v.duration) { ult = Date.now(); guardarProg(ep, v.currentTime, v.duration, ctx); } if (T.era === 90) vfdTiempo(v.currentTime); };
+  v.ontimeupdate = () => { if (Date.now() - ult > 4000 && v.duration) { ult = Date.now(); guardarProg(ep, v.currentTime, v.duration, ctx); } if (T.era >= 90) vfdTiempo(v.currentTime); };
   v.onended = () => { guardarProg(ep, v.duration, v.duration, ctx); siguienteCap(); };
   v.onclick = pausa;
+  v.onpause = () => { if (v.duration && v.currentTime < v.duration - 0.5) marcarPausa(); };
+  v.addEventListener("play", marcarPausa);
   probar();
   if ($("#vcr")) { $("#vcr").classList.add("carga"); }
   titular(s, ep.titulo); ahora();
@@ -520,7 +581,7 @@ function siguienteCap() {
     return sintonizar(T.canal);
   }
   ruido(true);
-  setTimeout(() => { ruido(false); ponerCap((T.epIdx + 1) % T.datos.eps.length); }, 400);
+  setTimeout(() => { ruido(false); ponerCap(T.serie && T.serie.zapping ? azar(T.datos.eps.length) : (T.epIdx + 1) % T.datos.eps.length); }, 400);
 }
 function capAnterior() {
   if (!T.on || !T.datos) return;
@@ -530,21 +591,66 @@ function capAnterior() {
   }
   ponerCap((T.epIdx - 1 + T.datos.eps.length) % T.datos.eps.length);
 }
-function pausa() { const v = $("#medio video"); if (v) v.paused ? v.play() : v.pause(); }
+function estaPausado() { const v = $("#medio video"); return v ? v.paused : !!T.ytPausado; }
+function pausa() {
+  if (!T || !T.on) return;
+  const v = $("#medio video");
+  if (v) { v.paused ? v.play() : v.pause(); return; }   // los eventos play/pause actualizan el botón
+  const f = $("#medio iframe");
+  if (f) {
+    T.ytPausado = !T.ytPausado;
+    f.contentWindow.postMessage(JSON.stringify({event: "command", func: T.ytPausado ? "pauseVideo" : "playVideo", args: []}), "*");
+    marcarPausa();
+  }
+}
+function marcarPausa() {
+  const p = estaPausado();
+  const b = $("#a-pausa"); if (b) b.textContent = p ? "▶ Seguir" : "⏸ Pausa";
+  const o = $("#osd");
+  if (!o) return;
+  if (p) { o.className = "osd on " + (T.era >= 90 ? "osd90" : "osd-pausa"); o.textContent = T.era >= 90 ? "▮▮ PAUSE" : "PAUSA"; clearTimeout(tOsd); }
+  else if (/PAUS/.test(o.textContent)) o.classList.remove("on");
+}
 function volumen(x) {
   T.vol = Math.max(0, Math.min(1, Math.round(x * 100) / 100)); store.set("dda:tele:vol", T.vol);
   const v = $("#medio video"); if (v) v.volume = T.vol;
-  if (T.era === 90) osd90("VOL " + "▮".repeat(Math.round(T.vol * 10)).padEnd(10, "▯"));
+  if (T.era >= 90) osd90("VOL " + "▮".repeat(Math.round(T.vol * 10)).padEnd(10, "▯"));
   const pv = $("#pvol"); if (pv) pv.style.transform = `rotate(${T.vol * 270 - 135}deg)`;
 }
 function pantallaCompleta() {
-  const tv = $("#tv");
-  if (document.fullscreenElement) document.exitFullscreen(); else tv.requestFullscreen?.().catch(() => {});
+  const tv = $("#tv"); if (!tv) return;
+  const fsEl = document.fullscreenElement || document.webkitFullscreenElement;
+  if (fsEl) { (document.exitFullscreen || document.webkitExitFullscreen).call(document); return; }
+  if (tv.classList.contains("pseudo-fs")) { salirPseudo(); return; }
+  if (!T.on) encender();
+  const req = tv.requestFullscreen || tv.webkitRequestFullscreen;
+  const pseudo = () => { tv.classList.add("pseudo-fs"); document.body.classList.add("con-pseudo-fs"); };
+  if (req) { try { const r = req.call(tv); if (r && r.catch) r.catch(pseudo); } catch { pseudo(); } } else pseudo();
 }
+function salirPseudo() { const tv = $("#tv"); if (tv) tv.classList.remove("pseudo-fs"); document.body.classList.remove("con-pseudo-fs"); }
+function irALaTele() { const tv = $("#tv"); if (tv && !document.fullscreenElement && !tv.classList.contains("pseudo-fs")) tv.scrollIntoView({behavior: "smooth", block: "center"}); }
+
+/* ---------- reproductor de YouTube: saber cuándo acaba o se pausa ---------- */
+function escucharYT() {
+  const f = $("#medio iframe"); if (!f) return;
+  f.addEventListener("load", () => { try { f.contentWindow.postMessage(JSON.stringify({event: "listening", id: 1, channel: "widget"}), "*"); } catch {} });
+}
+window.addEventListener("message", e => {
+  if (!/youtube(-nocookie)?\.com$/.test(new URL(e.origin).hostname)) return;
+  let d; try { d = typeof e.data === "string" ? JSON.parse(e.data) : e.data; } catch { return; }
+  const st = d && d.info && typeof d.info === "object" ? d.info.playerState : (d && d.event === "onStateChange" ? d.info : undefined);
+  if (st === undefined || !T || !T.on) return;
+  if (st === 0 && T.datos && T.datos.tipo === "yt") siguienteCap();          // vídeo suelto terminado: siguiente
+  else if (st === 2 && !T.ytPausado) { T.ytPausado = true; marcarPausa(); }
+  else if (st === 1 && T.ytPausado) { T.ytPausado = false; marcarPausa(); }
+});
 
 /* ---------- efecto CRT ---------- */
 const crtOn = () => store.get("dda:crt:tele", true);
-function aplicarCRT() { const tv = $("#tv"); if (tv) tv.classList.toggle("sin-crt", !crtOn()); }
+const parpadeoOn = () => store.get("dda:tele:parpadeo", false);
+function aplicarCRT() { const tv = $("#tv"); if (tv) { tv.classList.toggle("sin-crt", !crtOn()); tv.classList.toggle("sin-parpadeo", !parpadeoOn()); } }
+function botonParpadeo() { return T && esDial(T.era) ? `<button id="a-parp" title="Parpadeo de la imagen">Parpadeo: ${parpadeoOn() ? "sí" : "no"}</button>` : ""; }
+function enlazarParpadeo() { const b = $("#a-parp"); if (b) b.onclick = () => { store.set("dda:tele:parpadeo", !parpadeoOn()); aplicarCRT(); ahora(); }; }
 
 /* ---------- textos en pantalla ---------- */
 let tOsd = 0, tOsd2 = 0;
@@ -555,7 +661,7 @@ function osd90(txt) {
 }
 function titular(s, cap) {
   const o = $("#osd2"); if (!o) return;
-  if (T.era !== 90) { o.className = "osd osd80 on"; o.innerHTML = `<small>Canal ${T.canal}</small>${esc(s.titulo)}${cap ? `<br><span style="font-size:.72em">${esc(cap)}</span>` : ""}`; }
+  if (esDial(T.era)) { o.className = "osd osd80 on"; o.innerHTML = `<small>Canal ${T.canal}</small>${esc(s.titulo)}${cap ? `<br><span style="font-size:.72em">${esc(cap)}</span>` : ""}`; }
   else { o.className = "osd osd90b on"; o.innerHTML = `${esc(s.titulo.toUpperCase())}${cap ? "<br>" + esc(cap) : ""}`; }
   clearTimeout(tOsd2); tOsd2 = setTimeout(() => o.classList.remove("on"), 5000);
   if ($("#vfd")) vfd(s.titulo.toUpperCase().slice(0, 14));
@@ -567,21 +673,28 @@ function reloj() { clearInterval(tReloj); tReloj = setInterval(() => { if (!$("#
 function vfdTiempo(t) { const h = Math.floor(t / 3600), m = Math.floor(t / 60) % 60, s = Math.floor(t) % 60; vfd(`▶ ${h}:${String(m).padStart(2, "0")}:${String(s).padStart(2, "0")}`); }
 function ahora() {
   const a = $("#ahora"); if (!a) return;
-  if (!T.on || !T.lista.length) { a.innerHTML = `<span>${T.lista.length} canales · pulsa encender o elige un programa en la ${T.era !== 90 ? "programación" : "página de teletexto"}.</span><span class="ctrl"><button id="a-crt">Efecto CRT: ${crtOn() ? "sí" : "no"}</button></span>`; $("#a-crt").onclick = () => { store.set("dda:crt:tele", !crtOn()); aplicarCRT(); ahora(); }; return; }
+  if (!T.on || !T.lista.length) { a.innerHTML = `<span>${T.lista.length} canales · pulsa encender o elige un programa en la ${esDial(T.era) ? "programación" : "página de teletexto"}.</span><span class="ctrl"><button id="a-fs" class="fs">⛶ Pantalla completa</button><button id="a-crt">Efecto CRT: ${crtOn() ? "sí" : "no"}</button>${botonParpadeo()}</span>`; $("#a-fs").onclick = pantallaCompleta; enlazarParpadeo(); $("#a-crt").onclick = () => { store.set("dda:crt:tele", !crtOn()); aplicarCRT(); ahora(); }; return; }
   const s = T.lista[T.canal - 1];
   const f = s.fuentes[T.fi ?? fuenteDe(s)] || {};
   const otras = s.fuentes.map((x, i) => ({x, i})).filter(o => o.x.tipo !== "youtube-busqueda");
   const ep = T.datos && T.datos.eps && T.datos.eps[T.epIdx];
   a.innerHTML = `<span>Canal ${T.canal} · <b>${esc(s.titulo)}</b>${ep ? " · " + esc(ep.titulo) : ""} <span style="opacity:.75">(${esc((f.idioma || []).map(l => IDIOMAS[l] || l).join("/"))}${f.soporte ? " · " + esc(f.soporte) : ""})</span></span>
     <span class="ctrl">
-      <button id="a-prev">⏮ Cap.</button><button id="a-next">Cap. ⏭</button>
+      <button id="a-pausa" class="fs">${estaPausado() ? "▶ Seguir" : "⏸ Pausa"}</button>
+      ${s.zapping ? `<button id="a-zap" class="fs" title="Otra cinta, en otro momento">🔀 Zapping</button>` : `<button id="a-prev">⏮ Cap.</button><button id="a-next">Cap. ⏭</button>`}
       ${otras.length > 1 ? `<button id="a-ver" title="Cambiar de idioma o de copia">Otra versión</button>` : ""}
       ${T.datos && T.datos.tipo === "archive" ? `<button id="a-cal">Calidad: ${store.get("dda:tele:calidad", "ligera") === "alta" ? "original" : "ligera"}</button>` : ""}
+      <button id="a-fs" class="fs" title="Pantalla completa (tecla F o doble clic en la pantalla)">⛶ Pantalla completa</button>
       <button id="a-crt" title="Efecto de tele de tubo">Efecto CRT: ${crtOn() ? "sí" : "no"}</button>
+      ${botonParpadeo()}
       <a href="index.html#/serie/${esc(s.id)}/${T.fi ?? 0}">Lista de capítulos</a>
     </span>`;
-  $("#a-prev").onclick = capAnterior; $("#a-next").onclick = siguienteCap;
+  $("#a-pausa").onclick = pausa;
+  if ($("#a-zap")) $("#a-zap").onclick = siguienteCap;
+  if ($("#a-prev")) $("#a-prev").onclick = capAnterior; if ($("#a-next")) $("#a-next").onclick = siguienteCap;
   $("#a-crt").onclick = () => { store.set("dda:crt:tele", !crtOn()); aplicarCRT(); ahora(); };
+  $("#a-fs").onclick = pantallaCompleta;
+  enlazarParpadeo();
   if ($("#a-ver")) $("#a-ver").onclick = () => {
     const pos = otras.findIndex(o => o.i === T.fi); const sig = otras[(pos + 1) % otras.length].i;
     const m = store.get("dda:tele:fuente", {}); m[s.id] = sig; store.set("dda:tele:fuente", m); sintonizar(T.canal);
@@ -618,9 +731,9 @@ function vistaVideoclub(sala = "dibujos") {
     cuerpo = `<div class="estante"><h3>Canales de tráilers</h3><p>Uno detrás de otro, como antes de la película del videoclub.</p>
       <div class="balda">${TRAILERS.map((t, i) => cintaHTML(t, `trailers/${i + 1}/play`, i, t.n + "<br>tráilers")).join("")}</div></div>`;
   } else {
-    const eras = [...new Set(CAT.filter(sintonizable).map(decadaDe))].sort();
-    cuerpo = eras.map(e => `<div class="estante"><h3>Años ${e}</h3><p>Coge una cinta y se pone en la tele de los ${e}.</p>
-      <div class="balda">${canales(e).map((s, i) => cintaHTML(s, `${e}/${i + 1}/play`, i)).join("")}</div></div>`).join("")
+    const eras = [...new Set(CAT.filter(sintonizable).map(decadaDe))].sort((a, b) => a - b);
+    cuerpo = eras.map(e => `<div class="estante"><h3>Años ${nombreDecada(e)}</h3><p>Coge una cinta y se pone en la tele de los ${nombreDecada(e)}.</p>
+      <div class="balda">${canales(e).map((s, i) => cintaHTML(s, `${nombreDecada(e)}/${i + 1}/play`, i)).join("")}</div></div>`).join("")
       + `<p class="mostrador">Las cintas son las series del catálogo con vídeo que se puede ver aquí. Para ponerle a una su carátula de verdad, guarda el escaneo como <code>caratulas/ID-de-la-serie.jpg</code> (ver <code>caratulas/LEEME.txt</code>).</p>`;
   }
   app.innerHTML = `<section class="room club"><div class="neon">VIDEOCLUB<small>${sala === "cine" ? "Cine en VHS" : sala === "trailers" ? "Próximamente en este videoclub" : "Dibujos de antes"}</small></div>${pest}${cuerpo}</section>`;
@@ -630,19 +743,22 @@ function vistaVideoclub(sala = "dibujos") {
 /* ---------- rutas y teclado ---------- */
 function ruta() {
   const [a, b, c, d] = location.hash.replace(/^#/, "").split("/");
-  const tab = a === "videoclub" && b ? "videoclub/" + b : /^cine\d\d$/.test(a || "") ? "videoclub/cine" : a === "trailers" ? "videoclub/trailers" : (a || "80");
+  const tab = a === "videoclub" && b ? "videoclub/" + b : /^cine\d\d$/.test(a || "") ? "videoclub/cine" : a === "trailers" ? "videoclub/trailers" : a === "tv" ? "tv" : (a || "80");
   document.querySelectorAll(".eras a").forEach(x => x.classList.toggle("on", x.dataset.era === tab));
+  salirPseudo();
   if (T && T.on) apagar();
   if (a === "videoclub") return vistaVideoclub(b || "dibujos");
   const mc = /^cine(70|80|90)$/.exec(a || "");
   if (mc) { vistaTele(+mc[1], b ? +b : null, "cine"); if (c === "play") encender(); return; }
   if (a === "trailers") { vistaTele(80, b ? +b : 1, "trailers"); if (c === "play") encender(); return; }
-  const era = a === "90" ? 90 : a === "70" ? 70 : 80;
+  if (a === "tv") { vistaTele(90, b ? +b : 1, "tv"); if (c === "play") encender(); return; }
+  const era = a === "90" ? 90 : a === "70" ? 70 : a === "2000" ? 100 : 80;
   vistaTele(era, b ? +b : null);
   if (c === "play") encender();
 }
 window.addEventListener("hashchange", () => { if (T && T.on && T.era && location.hash === hashDe(T.canal)) return; ruta(); });
 document.addEventListener("keydown", e => {
+  if (e.key === "Escape" && document.body.classList.contains("con-pseudo-fs")) { salirPseudo(); return; }
   if (!T || !T.era) return;
   const k = e.key;
   if (k === "ArrowUp" || k === "PageUp") { e.preventDefault(); cambiar(+1); }
