@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow, noarchive">
-<meta name="referrer" content="no-referrer-when-downgrade">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Dibujos de Antes</title>
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect x='6' y='14' width='52' height='38' rx='9' fill='%23f2b134'/><rect x='12' y='20' width='34' height='26' rx='5' fill='%23251a14'/><circle cx='52' cy='26' r='2.5' fill='%23251a14'/><circle cx='52' cy='34' r='2.5' fill='%23251a14'/><path d='M22 14 14 4M42 14l8-10' stroke='%23f2b134' stroke-width='3'/></svg>">
 <style>
@@ -113,17 +113,33 @@ dialog::backdrop{background:#000a}
 dialog textarea{width:100%;min-height:260px;background:#120d0a;color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:10px;font:13px/1.45 ui-monospace,Menlo,Consolas,monospace}
 
 
-/* ===== fondo: carátulas reales de VHS y Beta en movimiento ===== */
-#fondo{position:fixed;inset:-12vh -12vw;z-index:-2;overflow:hidden;transform:rotate(-7deg);display:flex;flex-direction:column;gap:14px;justify-content:center;pointer-events:none}
-#fondo .fila{display:flex;gap:14px;width:max-content;animation:desliza var(--dur,160s) linear infinite}
-#fondo .fila.rev{animation-direction:reverse}
-#fondo img{height:24vh;min-height:150px;width:auto;border-radius:4px;box-shadow:0 6px 16px #0007;background:#3a2b20;opacity:0;transition:opacity 1.2s}
+/* ===== fondo: estantería de videoclub con carátulas reales, con un acercamiento lento ===== */
+#fondo{position:fixed;inset:0;z-index:-2;overflow:hidden;pointer-events:none;background:#2a1c13}
+#fondo .estanteria{position:absolute;inset:-6vh -6vw;display:flex;flex-direction:column;justify-content:center;gap:0;
+  transform-origin:50% 45%;animation:acerca 70s ease-in-out infinite alternate;
+  background:linear-gradient(90deg,#1d130c 0,#3a2618 3%,#2c1d13 3.6%,#0000 4%,#0000 96%,#2c1d13 96.4%,#3a2618 97%,#1d130c 100%)}
+@keyframes acerca{from{transform:scale(1) translate(0,0)}to{transform:scale(1.14) translate(-1.5%,-1%)}}
+#fondo .balda{position:relative;display:flex;justify-content:center;align-items:flex-end;gap:6px;padding:16px 5vw 0;height:27vh;min-height:170px;
+  background:linear-gradient(180deg,#0b0705 0,#1e140d 40%,#2a1c13 100%)}
+#fondo .balda::after{content:"";position:absolute;left:0;right:0;bottom:-14px;height:18px;z-index:2;
+  background:linear-gradient(180deg,#8a5a35 0,#6b4427 35%,#4a2e1a 70%,#24160c 100%);box-shadow:0 8px 14px #000a}
+#fondo img{height:calc(100% - 4px);width:auto;max-width:15vh;object-fit:cover;border-radius:2px;box-shadow:-3px 0 6px #0008,inset 0 0 0 1px #0003;
+  background:#3a2b20;opacity:0;transition:opacity 1.5s;filter:saturate(.9)}
 #fondo img.ok{opacity:1}
-@keyframes desliza{from{transform:translateX(0)}to{transform:translateX(-50%)}}
-#velo{position:fixed;inset:0;z-index:-1;pointer-events:none;background:linear-gradient(180deg,rgba(48,32,22,.62) 0,rgba(48,32,22,.38) 30%,rgba(40,27,19,.5) 100%)}
-body.fondo-quieto #fondo .fila{animation-play-state:paused}
+#fondo .cartel{position:absolute;top:2vh;left:50%;transform:translateX(-50%);z-index:3;font:700 clamp(14px,2.2vw,26px)/1 Georgia,serif;letter-spacing:.3em;
+  color:#ffd27a;text-shadow:0 0 6px #ff9f2a,0 0 18px #ff7a1a;opacity:.55}
+/* textura: color cálido con grano de papel y viñeta */
+#fondo.textura{background:
+  radial-gradient(ellipse at 50% 35%,#0000 0,#0000 45%,#0008 100%),
+  url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .25 0 0 0 0 .16 0 0 0 0 .08 0 0 0 .55 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"),
+  repeating-linear-gradient(90deg,#0000 0 3px,#ffffff05 3px 4px),
+  linear-gradient(160deg,#6b4428 0,#4c2f1d 55%,#3a2416 100%)}
+#fondo.textura .estanteria{display:none}
+#velo{position:fixed;inset:0;z-index:-1;pointer-events:none;background:linear-gradient(180deg,rgba(40,27,19,.55) 0,rgba(40,27,19,.35) 30%,rgba(34,23,16,.5) 100%)}
+#fondo.textura + #velo{background:none}
+body.fondo-quieto #fondo .estanteria{animation:none}
 body.sin-fondo #fondo,body.sin-fondo #velo{display:none}
-@media (prefers-reduced-motion:reduce){#fondo .fila{animation:none}}
+@media (prefers-reduced-motion:reduce){#fondo .estanteria{animation:none}}
 .card,.lista,.mas,.ri{background:rgba(38,27,20,.9);backdrop-filter:blur(8px)}
 .grid{gap:22px}
 header.top,.filters,h2.sec{text-shadow:0 1px 3px #000c}
@@ -137,7 +153,7 @@ footer{color:var(--dim);font-size:13px;padding:40px 0 30px;border-top:1px solid 
 .pantalla .crt{position:absolute;inset:0;pointer-events:none;display:none;z-index:2}
 .pantalla.crt-on .crt{display:block}
 .pantalla.crt-on{border-radius:28px/24px}
-.pantalla .crt.s{background:repeating-linear-gradient(0deg,#0000 0 2px,#0006 2px 3px);mix-blend-mode:multiply}
+.pantalla .crt.s{background:repeating-linear-gradient(0deg,#0000 0 2px,rgba(0,0,0,.22) 2px 3px)}
 .pantalla .crt.g{background:radial-gradient(120% 90% at 30% 20%,#ffffff1c,transparent 45%),radial-gradient(130% 120% at 50% 50%,transparent 55%,#000c 100%)}
 .pantalla .crt.p{display:none!important}
 @keyframes parpadeo{0%{opacity:0}50%{opacity:.07}}
@@ -164,6 +180,7 @@ footer{color:var(--dim);font-size:13px;padding:40px 0 30px;border-top:1px solid 
       <a href="tele.html">📺 La tele</a>
       <a href="tele.html#videoclub">📼 Videoclub</a>
       <a href="tele.html#tv/1">📡 Televisión</a>
+      <a href="tele.html#navidad/1">🎄 Navidad</a>
       <a href="#/buscar" data-tab="buscar">Buscar en archive.org</a>
     </nav>
   </header>
@@ -313,7 +330,7 @@ async function cargarFuente(epKey) {
   const {fuente: f, serie: s} = CTX;
   const sala = $("#sala");
   if (f.tipo === "youtube-lista") {
-    sala.innerHTML = `<div class="pantalla"><iframe src="https://www.youtube-nocookie.com/embed/videoseries?list=${encodeURIComponent(f.id)}" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></div>
+    sala.innerHTML = `<div class="pantalla"><iframe src="https://www.youtube-nocookie.com/embed/videoseries?list=${encodeURIComponent(f.id)}" referrerpolicy="strict-origin-when-cross-origin" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></div>
       <div class="controles"><a class="btn" target="_blank" rel="noopener" href="https://www.youtube.com/playlist?list=${encodeURIComponent(f.id)}">Abrir la lista en YouTube ↗</a>
       <span class="s" style="color:var(--dim);font-size:13px">Usa el icono de lista del reproductor para elegir el capítulo.</span></div>`;
     return;
@@ -423,7 +440,7 @@ function reproducir(i, auto) {
     pintarControles(ep, null); return;
   }
   if (ep.yt) {
-    pant.innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${encodeURIComponent(ep.yt)}?autoplay=${auto ? 1 : 0}&rel=0" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>`;
+    pant.innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${encodeURIComponent(ep.yt)}?autoplay=${auto ? 1 : 0}&rel=0" referrerpolicy="strict-origin-when-cross-origin" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>`;
     pintarControles(ep, null); return;
   }
   const cands = candidatos(ep);
@@ -595,28 +612,31 @@ function mostrar(t, p, txt) {
   dlg.showModal();
 }
 
-/* ---------- fondo de carátulas ---------- */
+/* ---------- fondo: estantería de videoclub ---------- */
 function montarFondo() {
   const F = window.FONDOS; const caja = $("#fondo"); if (!F || !caja) return;
   const lista = [...F.archivos].sort(() => Math.random() - 0.5);
-  const filas = Math.max(3, Math.ceil(window.innerHeight / 210)), porFila = 12;
-  let html = "";
-  for (let r = 0; r < filas; r++) {
-    const trozo = lista.slice(r * porFila, (r + 1) * porFila);
-    const imgs = trozo.map(n => `<img alt="" decoding="async" src="${F.base}${encodeURIComponent(n)}${F.tam}" onload="this.classList.add('ok')" onerror="this.remove()">`).join("");
-    html += `<div class="fila ${r % 2 ? "rev" : ""}" style="--dur:${150 + r * 25}s">${imgs}${imgs}</div>`;
+  const baldas = Math.max(4, Math.ceil(window.innerHeight * 1.15 / 190));
+  const porBalda = Math.ceil(window.innerWidth * 1.15 / 95);
+  let html = `<div class="estanteria"><div class="cartel">VIDEOCLUB</div>`;
+  for (let r = 0; r < baldas; r++) {
+    const trozo = lista.slice(r * porBalda, (r + 1) * porBalda);
+    html += `<div class="balda">${trozo.map(n => `<img alt="" decoding="async" loading="lazy" src="${F.base}${encodeURIComponent(n)}${F.tam}" onload="this.classList.add('ok')" onerror="this.remove()">`).join("")}</div>`;
   }
-  caja.innerHTML = html;
+  caja.innerHTML = html + `</div>`;
 }
-const MODOS_FONDO = [["mueve", "🎞️ Fondo en movimiento"], ["quieto", "🖼️ Fondo quieto"], ["no", "⬛ Sin fondo"]];
+const MODOS_FONDO = [["mueve", "📼 Estantería de videoclub"], ["quieto", "📼 Estantería quieta"], ["textura", "🟫 Color con textura"], ["no", "⬛ Sin fondo"]];
+const ES_TV = /SMART-TV|SmartTV|Tizen|Web0S|webOS|NetCast|HbbTV|BRAVIA|AFT[A-Z]|CrKey|Android ?TV|GoogleTV|Roku|PhilipsTV|VIDAA|Hisense|Viera|Opera TV/i.test(navigator.userAgent);
 function aplicarFondo() {
-  const m = store.get("dda:fondo", "mueve");
+  let m = store.get("dda:fondo", ES_TV ? "quieto" : "mueve");
+  if (!MODOS_FONDO.some(x => x[0] === m)) m = "mueve";
   document.body.classList.toggle("fondo-quieto", m === "quieto");
   document.body.classList.toggle("sin-fondo", m === "no");
+  const f = $("#fondo"); if (f) f.classList.toggle("textura", m === "textura");
   const c = $("#ctl-fondo"); if (!c) return;
   const i = MODOS_FONDO.findIndex(x => x[0] === m);
   c.innerHTML = `<a href="#" style="color:var(--mut)">${MODOS_FONDO[i][1]} · cambiar</a>`;
-  c.firstChild.onclick = e => { e.preventDefault(); store.set("dda:fondo", MODOS_FONDO[(i + 1) % 3][0]); aplicarFondo(); };
+  c.firstChild.onclick = e => { e.preventDefault(); store.set("dda:fondo", MODOS_FONDO[(i + 1) % MODOS_FONDO.length][0]); aplicarFondo(); };
 }
 montarFondo(); aplicarFondo();
 

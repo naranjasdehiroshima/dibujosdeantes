@@ -2843,5 +2843,526 @@ window.CINE = {
     }
    ]
   }
+ ],
+ "navidad": [
+  {
+   "id": "navidad-sueltos",
+   "titulo": "Cortos y especiales de Navidad",
+   "idioma": [
+    "es",
+    "es-419"
+   ],
+   "portada": "https://i.ytimg.com/vi/E29SK0tmyRY/hqdefault.jpg",
+   "videos": [
+    {
+     "id": "w4nUllD8Fyg",
+     "titulo": "El taller de Santa Claus (Disney, 1932)"
+    },
+    {
+     "id": "SUxvAZoaXCs",
+     "titulo": "La Navidad está aquí otra vez (1936)"
+    },
+    {
+     "id": "tL4vKMGmXc0",
+     "titulo": "Los juguetes olvidados"
+    },
+    {
+     "id": "dq9QLUytvZs",
+     "titulo": "Un cuento de Navidad"
+    },
+    {
+     "id": "YtGpgkAp1a8",
+     "titulo": "El árbol de Navidad"
+    },
+    {
+     "id": "GSjcMOVosFY",
+     "titulo": "Tom y Jerry: Sintiendo el espíritu navideño"
+    },
+    {
+     "id": "E29SK0tmyRY",
+     "titulo": "La Navidad de los Picapiedra (1977)"
+    },
+    {
+     "id": "DO_vTQfcxJ0",
+     "titulo": "Pequeño / The Small One (Disney, 1978)"
+    },
+    {
+     "id": "qgKGgSh2C9A",
+     "titulo": "Tom y Jerry: clásicos navideños"
+    },
+    {
+     "id": "DO31K7EJivc",
+     "titulo": "Mickey celebra la Navidad"
+    },
+    {
+     "id": "vGeJI2qzi6s",
+     "titulo": "El príncipe y el mendigo (Disney, 1990)"
+    },
+    {
+     "id": "n-6KlH47tYY",
+     "titulo": "Cuento de Navidad (José María Candel, 1993)"
+    },
+    {
+     "id": "_yAuSuYgFtk",
+     "titulo": "Los 9 perritos de la Navidad"
+    },
+    {
+     "id": "yaOSZwVvzMM",
+     "titulo": "Los tres Reyes Magos"
+    }
+   ],
+   "n": 14
+  },
+  {
+   "id": "PLzZTBzSFKjE59oCGtYXaApgXHiatYo7uD",
+   "titulo": "Especiales clásicos de Navidad",
+   "idioma": [
+    "es",
+    "es-419"
+   ],
+   "portada": "https://i.ytimg.com/vi/QoaXjKsHSPA/hqdefault.jpg",
+   "videos": [
+    {
+     "id": "QoaXjKsHSPA",
+     "titulo": "El Conejo de Pascua Llega a la Ciudad (1977) Rankin Bass"
+    },
+    {
+     "id": "VeIPiiiGOu4",
+     "titulo": "THE CHRISTMAS TREE (Family Classics Festival)"
+    },
+    {
+     "id": "19TY1cFZL-4",
+     "titulo": "Doce Pequeños Cuentos Navideños (Español Latino ) Cartoon Network 90's"
+    },
+    {
+     "id": "ozFPSbDlNvA",
+     "titulo": "THE EMPEROR'S NEW CLOTHES RANKIN BASS TVE"
+    },
+    {
+     "id": "-VpyoQ-gJlc",
+     "titulo": "Miguel the visitor"
+    },
+    {
+     "id": "-B-5LimuwX0",
+     "titulo": "Un Cuento de Navidad (1997) A Christmas Carol"
+    },
+    {
+     "id": "ka4RYYnYzEw",
+     "titulo": "Un Borrico en Navidad (1978) Disney"
+    },
+    {
+     "id": "xv71Sm47DrE",
+     "titulo": "El Inspector Gadget salva la Navidad (1992) DIC. Especial Navidad"
+    },
+    {
+     "id": "VQz2fLD-bDQ",
+     "titulo": "Navidades con Garfield (1987) A Garfield Christmas Special"
+    },
+    {
+     "id": "7Gsxnl581-s",
+     "titulo": "Cuento de Navidad de Charles Dickens (2001) Christmas Carol"
+    },
+    {
+     "id": "PQ_7U9O3jGE",
+     "titulo": "Los Juguetes Olvidados. Un Cuento de Navidad (1995) The Forgotten Toys"
+    },
+    {
+     "id": "_nbqiTA_Dx8",
+     "titulo": "Barrio Sésamo. Elmo salva la Navidad (1996)"
+    },
+    {
+     "id": "B-rvdQjAbZE",
+     "titulo": "The Muppets Christmas (2002) The Muppets"
+    },
+    {
+     "id": "ewCCHmkeRDA",
+     "titulo": "La Primera Navidad de Bebé Pitufo. Especial de Navidad"
+    },
+    {
+     "id": "VKvrydgho3o",
+     "titulo": "Los Pitufos celebran la Navidad. Especial de Navidad"
+    },
+    {
+     "id": "mJCbhQu8n48",
+     "titulo": "Babar y el Padre de la Navidad (1986) Especial Navidad. Babar and Father Christmas"
+    },
+    {
+     "id": "fgtlYJMG6vI",
+     "titulo": "Jack Frost Christmas Classic Song"
+    },
+    {
+     "id": "aYVYgOoll_U",
+     "titulo": "The First Christmas, The Story of the First Christmas Snow, Christmas snow is magic/White christmas"
+    },
+    {
+     "id": "EZngyA8iz_Y",
+     "titulo": "Jack Frost (1979) Opening"
+    },
+    {
+     "id": "wFMbbSJkk2s",
+     "titulo": "Kubla Kraus Theme in Jack Frost (1979)"
+    },
+    {
+     "id": "pROJxFuELQU",
+     "titulo": "Rankin Bass - Jack Frost (1979) - Just What I Always Wanted"
+    },
+    {
+     "id": "XcVtMzgUqKk",
+     "titulo": "Jack Frost: One of a Kind"
+    },
+    {
+     "id": "kLJHjsuI63A",
+     "titulo": "EL BURRITO PARDO(LATINO)(DOBLAJE CHILENO)"
+    },
+    {
+     "id": "U0-_c6Ekomw",
+     "titulo": "Nestor, el burrito de las orejas largas (Audio latino)"
+    },
+    {
+     "id": "xOozw8IgRVg",
+     "titulo": "One, two, three: Christmas gastronomy | RTVE Archive"
+    }
+   ],
+   "n": 25
+  },
+  {
+   "id": "PLeV003nW5063OLo3CNnBvmqcVYFEKlBbi",
+   "titulo": "Especiales navideños de dibujos",
+   "idioma": [
+    "es-419",
+    "es"
+   ],
+   "portada": "https://i.ytimg.com/vi/LurphiCm7XQ/hqdefault.jpg",
+   "videos": [
+    {
+     "id": "GxAuIcXRsuY",
+     "titulo": "La Navidad De Garfield ^-^"
+    },
+    {
+     "id": "nchm_1KiNcc",
+     "titulo": "Cortos Animados de Disney - La Noche antes de Navidad"
+    },
+    {
+     "id": "tL4vKMGmXc0",
+     "titulo": "LOS JUGUETES OLVIDADOS, Un Cuento de Navidad (Español)"
+    },
+    {
+     "id": "uASBt0IRqb0",
+     "titulo": "Feliz Navidad! | Bob Esponja en Español"
+    },
+    {
+     "id": "1KieCklQHJY",
+     "titulo": "Especial de Navidad • Los Pitufos"
+    },
+    {
+     "id": "19TY1cFZL-4",
+     "titulo": "Doce Pequeños Cuentos Navideños (Español Latino ) Cartoon Network 90's"
+    },
+    {
+     "id": "WrIoX5-pYos",
+     "titulo": "Especial de Navidad  🎄She Ra en Español Latino ❄️Dibujos Animados de Navidad"
+    },
+    {
+     "id": "oH_y75_X6gs",
+     "titulo": "Especial de Navidad • Los Pitufos"
+    },
+    {
+     "id": "Gk4Im7ietdE",
+     "titulo": "Patrulla de cachorros | Santa Claus está en aprietos | Nick Jr."
+    },
+    {
+     "id": "fbk-UZ83MGo",
+     "titulo": "Chip y Dale -Toy Tinkers (Audio Latino)"
+    },
+    {
+     "id": "S9Ls7vgDlt4",
+     "titulo": "LOONEY TUNES | caricaturas animadas de ayer y hoy Cuentos de Navidad de Bugs Bunny  Español Latino"
+    },
+    {
+     "id": "t6421WIn7dk",
+     "titulo": "Franklin - 12 - El Regalo De Navidad De Franklin / La Abuelita De Franklin"
+    },
+    {
+     "id": "upbM61cYvM0",
+     "titulo": "The Little Match Girl (Classic Tales)"
+    },
+    {
+     "id": "YtGpgkAp1a8",
+     "titulo": "The Christmas Tree"
+    },
+    {
+     "id": "jW5FzaA5OOs",
+     "titulo": "The Snowman"
+    },
+    {
+     "id": "c0CeQ7NTIKI",
+     "titulo": "Especial de navidad de jonny bravo"
+    },
+    {
+     "id": "bcgOpiYomaA",
+     "titulo": "Cuento Navideño  La Primera Navidad de Santa Claus"
+    },
+    {
+     "id": "Nw2CVwtXukc",
+     "titulo": "La primera Navidad - Dibujos animados - para niños -"
+    },
+    {
+     "id": "BLktQ_x3Vqs",
+     "titulo": "Los Cuentos de Hans Christian Andersen \"El Soldadito de Plomo\""
+    },
+    {
+     "id": "vLigTKQ1kto",
+     "titulo": "Snoopy y Sus Amigos - Especial de Año Nuevo 2017 y Navidad 2016"
+    },
+    {
+     "id": "IIZpdOdpaAc",
+     "titulo": "Snoopy y sus amigos - La nieve (episodio)"
+    },
+    {
+     "id": "KRYegnEfc2Q",
+     "titulo": "Pucca - Christmas Revenge - Latin American Spanish"
+    },
+    {
+     "id": "Yrobda2oRXA",
+     "titulo": "La pantera rosa  feliz navidad (vídeo. Grasioso )"
+    },
+    {
+     "id": "aluZxAh1ook",
+     "titulo": "Masha y el Oso – Navidad de Masha! Invierno episodios compilación nueva 2016"
+    },
+    {
+     "id": "l98k85578a0",
+     "titulo": "Un Cuento de Navidad (1971)"
+    },
+    {
+     "id": "rdqmhkKNPyE",
+     "titulo": "Un Cuento de Navidad (Christmas Carol) de Charles Dickens - Dibujos animados en Español"
+    },
+    {
+     "id": "WikcpX4u-SI",
+     "titulo": "La Oveja Shaun - Feliz Navidad"
+    },
+    {
+     "id": "j6akLHfQPTY",
+     "titulo": "Deseos de una Navidad beeestial - La Oveja Shaun HD"
+    },
+    {
+     "id": "JYsFbPe4K0A",
+     "titulo": "Pingu's Family Celebrate Christmas 🎄 Pingu | Cartoons for Kids"
+    },
+    {
+     "id": "KWBTH7nR2JE",
+     "titulo": "Pingu on Holiday 🐧| Pingu - Official Channel | Cartoons For Kids"
+    },
+    {
+     "id": "cS0XNPwnPXU",
+     "titulo": "Mejores Canciones de Navidad | Tiburón Bebé | Villancicos | +Recopilación | Baby Shark en Español"
+    },
+    {
+     "id": "s50Fdzd337Y",
+     "titulo": "🎄 Un Cuento de Navidad | A Través del Tiempo | Cuentos Infantiles Navideños | Baby Shark en español"
+    },
+    {
+     "id": "WmNpDKxhz78",
+     "titulo": "Cuentos de Navidad de Bugs Bunny - El miedo antes de Navidad [Bugs Bunny, Taz] 1979 - Doblaje Latino"
+    },
+    {
+     "id": "gCT2ZhKeM9A",
+     "titulo": "Looney Tunes - El Miedo Antes de Navidad | 1979 | Español Latino"
+    },
+    {
+     "id": "n-6KlH47tYY",
+     "titulo": "Cuento de Navidad (José María Candel, 1993)"
+    },
+    {
+     "id": "8YWypj6iwXc",
+     "titulo": "Cuento de navidad - disney 1/3"
+    },
+    {
+     "id": "kGVvLZ_X4ho",
+     "titulo": "Cuento de navidad - disney 2/3"
+    },
+    {
+     "id": "uj_aoX4ocQs",
+     "titulo": "Cuento de navidad - disney 3/3"
+    },
+    {
+     "id": "VeIPiiiGOu4",
+     "titulo": "THE CHRISTMAS TREE (Family Classics Festival)"
+    },
+    {
+     "id": "CfsV3VzUjW0",
+     "titulo": "Snoopy & Woodstock | Severe Weather | BRAND NEW Peanuts Animation | Compilation"
+    },
+    {
+     "id": "fIlRBeg_Rko",
+     "titulo": "Pinky y Cerebro Especial de Navidad"
+    },
+    {
+     "id": "H-oZ3NoLgrk",
+     "titulo": "caricaturas para navidad"
+    },
+    {
+     "id": "46YZQ5XR9DE",
+     "titulo": "la pantera rosa \"navidades rosas \""
+    },
+    {
+     "id": "3G1eF2gU4fk",
+     "titulo": "LA PANTERA ROSA (1993) ♦ Sueño con una Navidad Rosa ♦ Audio Español Latino"
+    },
+    {
+     "id": "lwHHboq9qXI",
+     "titulo": "Fuse and Bubbles SEE SANTA!! 😱🎅 | Oddbods Cartoons | Funny Cartoons For Kids"
+    }
+   ],
+   "n": 45
+  },
+  {
+   "id": "PLO0gyiQ6c_O4kn6tXmKSxPe4t6x5nc7FZ",
+   "titulo": "Películas de Navidad",
+   "idioma": [
+    "es"
+   ],
+   "portada": "https://i.ytimg.com/vi/ka4RYYnYzEw/hqdefault.jpg",
+   "videos": [
+    {
+     "id": "2sVO9euS4Tw",
+     "titulo": "La Noche antes de Navidad (1933) Walt Disney"
+    },
+    {
+     "id": "-B-5LimuwX0",
+     "titulo": "Un Cuento de Navidad (1997) A Christmas Carol"
+    },
+    {
+     "id": "ka4RYYnYzEw",
+     "titulo": "Un Borrico en Navidad (1978) Disney"
+    },
+    {
+     "id": "HaVcRJspzYE",
+     "titulo": "¡Scooby Doo!  Navidades Siniestras (2012) Warner Bros y Hanna Barbera"
+    },
+    {
+     "id": "OXN3-2RkfAA",
+     "titulo": "10+2: La Noche Mágica - Cuento de Navidad (1998) Accio"
+    },
+    {
+     "id": "xv71Sm47DrE",
+     "titulo": "El Inspector Gadget salva la Navidad (1992) DIC. Especial Navidad"
+    },
+    {
+     "id": "-UCQxjTj59g",
+     "titulo": "Scruff en Cuento De Navidad (2009) Rovelló"
+    },
+    {
+     "id": "tKsnTTinAN0",
+     "titulo": "SHIN CHAN - What is the Nursery School Christmas Party?"
+    },
+    {
+     "id": "VQz2fLD-bDQ",
+     "titulo": "Navidades con Garfield (1987) A Garfield Christmas Special"
+    },
+    {
+     "id": "P-uSoFY2OTE",
+     "titulo": "Abril y El Hombre del Sueño. Un cuento de Navidad (1998) April and The Sandman"
+    },
+    {
+     "id": "7Gsxnl581-s",
+     "titulo": "Cuento de Navidad de Charles Dickens (2001) Christmas Carol"
+    },
+    {
+     "id": "VrNgpbmnl8Y",
+     "titulo": "El Regalo Navideño de Gasparin (1980) Casper. Hanna-Barbera"
+    },
+    {
+     "id": "gwaC_ZKI2rk",
+     "titulo": "Charlie's Christmas (1998) The Bellringers' Child"
+    },
+    {
+     "id": "hZP5waNxFKU",
+     "titulo": "Los Juguetes de Navidad (1996) La Freccia Azzurra"
+    },
+    {
+     "id": "l8l2iq2Femw",
+     "titulo": "The Berenstain Bears: The Christmas Tree (1979)"
+    },
+    {
+     "id": "PQ_7U9O3jGE",
+     "titulo": "Los Juguetes Olvidados. Un Cuento de Navidad (1995) The Forgotten Toys"
+    },
+    {
+     "id": "tltED4fT-2Y",
+     "titulo": "Navidad en New York (2005) Christmas in New York. Mondo TV"
+    },
+    {
+     "id": "_nbqiTA_Dx8",
+     "titulo": "Barrio Sésamo. Elmo salva la Navidad (1996)"
+    },
+    {
+     "id": "B-rvdQjAbZE",
+     "titulo": "The Muppets Christmas (2002) The Muppets"
+    },
+    {
+     "id": "BmlOTxnzQm8",
+     "titulo": "Una Navidad con los Muppets (1987) Los Teleñecos celebran la Navidad"
+    },
+    {
+     "id": "XcUfUDFH9tU",
+     "titulo": "The Muppets: A Christmas Toy (1986)"
+    },
+    {
+     "id": "ewCCHmkeRDA",
+     "titulo": "La Primera Navidad de Bebé Pitufo. Especial de Navidad"
+    },
+    {
+     "id": "9q7jza4mAIk",
+     "titulo": "Los Pitufos. El Costal Magico de Santa Claus (1987) Especial de Navidad"
+    },
+    {
+     "id": "VKvrydgho3o",
+     "titulo": "Los Pitufos celebran la Navidad. Especial de Navidad"
+    },
+    {
+     "id": "9HvD_lCOhgs",
+     "titulo": "Navidades con Goofy y su Tropa (1992) Disney"
+    },
+    {
+     "id": "gnLLtpwtFLI",
+     "titulo": "Sonic. Explosion Sonica Navideña (1996) Sonic Christmas Blast. DIC, SEGA"
+    },
+    {
+     "id": "mJCbhQu8n48",
+     "titulo": "Babar y el Padre de la Navidad (1986) Especial Navidad. Babar and Father Christmas"
+    },
+    {
+     "id": "95D-2LdAhXk",
+     "titulo": "Una Navidad Cosmica (1977) Especial Navidad. A Cosmic Christmas"
+    },
+    {
+     "id": "1jqwRBQl9Ow",
+     "titulo": "Los Niños del Huerto de la Col. La Primera Navidad (1984). Los Muñecos Pimpollos"
+    },
+    {
+     "id": "rlD6fwQ3VUs",
+     "titulo": "El Oso Paddington. Problemas de Navidad (1989) Hanna Barbera"
+    },
+    {
+     "id": "EkV2TnrmbK8",
+     "titulo": "La Navidad de los 9 Perritos (2002) JRS Properties. Nine Dog Christmas"
+    },
+    {
+     "id": "Q6Ln29ch2G8",
+     "titulo": "Madeline y Santa"
+    },
+    {
+     "id": "eCBQDpd3JUU",
+     "titulo": "Blancanieves Christmas (1980) La Navidad de Blancanieves. Filmation"
+    },
+    {
+     "id": "4_ghvevKkbo",
+     "titulo": "Un Grillito muy Feliz (1973) A Very Merry Cricket"
+    }
+   ],
+   "n": 34
+  }
  ]
 };
