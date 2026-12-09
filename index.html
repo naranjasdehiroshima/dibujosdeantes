@@ -191,9 +191,9 @@ footer{color:var(--dim);font-size:13px;padding:40px 0 30px;border-top:1px solid 
   <div class="controles"><button class="btn pri" id="dlg-copy">Copiar</button><button class="btn" onclick="dlg.close()">Cerrar</button></div>
 </dialog>
 
-<script src="catalogo.js?v=20261209b"></script>
-<script src="cine.js?v=20261209b"></script>
-<script src="nucleo.js?v=20261209b"></script>
+<script src="catalogo.js?v=20261209d"></script>
+<script src="cine.js?v=20261209d"></script>
+<script src="nucleo.js?v=20261209d"></script>
 <script>
 "use strict";
 const app = $("#app");
@@ -336,6 +336,10 @@ async function cargarFuente(epKey) {
     CTX.eps = (f.ids || []).map((id, i) => ({key: "ok:" + id, ok: id, titulo: (f.titulos && f.titulos[i]) || "Vídeo " + (i + 1), item: "ok.ru"}));
     montarSala(); elegirInicial(epKey); return;
   }
+  if (f.tipo === "dailymotion-videos") {
+    CTX.eps = (f.ids || []).map((id, i) => ({key: "dm:" + id, dm: id, titulo: (f.titulos && f.titulos[i]) || "Vídeo " + (i + 1), item: "Dailymotion"}));
+    montarSala(); elegirInicial(epKey); return;
+  }
   if (f.tipo === "youtube-videos") {
     CTX.eps = (f.ids || []).map((id, i) => ({key: "yt:" + id, yt: id, titulo: (f.titulos && f.titulos[i]) || "Vídeo " + (i + 1), item: "YouTube"}));
     montarSala(); elegirInicial(epKey); return;
@@ -394,10 +398,10 @@ function montarSala() {
 function epHTML(ep, i, n, p) {
   const pr = p[ep.key];
   const visto = pr && pr.d && pr.t / pr.d > 0.92;
-  const sin = !ep.yt && !ep.ok && !ep.jugables.length;
+  const sin = !ep.yt && !ep.ok && !ep.dm && !ep.jugables.length;
   const peso = ep.original && ep.original.size ? ` · ${(ep.original.size / 1048576 / 1024 >= 1 ? (ep.original.size / 1073741824).toFixed(1) + " GB" : Math.round(ep.original.size / 1048576) + " MB")}` : "";
   return `<div class="ep" data-i="${i}" id="ep-${i}"><span class="n">${n}</span><span class="x">${esc(ep.titulo)}
-    <small>${ep.yt ? "YouTube" : ep.ok ? "ok.ru" : esc((ep.original.name.split(".").pop() || "").toUpperCase()) + peso}${sin ? " · solo descarga" : ""}${pr && !visto && pr.t > 30 ? ` · ${Math.round(pr.t / 60)} min vistos` : ""}</small></span>${visto ? '<span class="ok">✓</span>' : ""}</div>`;
+    <small>${ep.yt ? "YouTube" : ep.ok ? "ok.ru" : ep.dm ? "Dailymotion" : esc((ep.original.name.split(".").pop() || "").toUpperCase()) + peso}${sin ? " · solo descarga" : ""}${pr && !visto && pr.t > 30 ? ` · ${Math.round(pr.t / 60)} min vistos` : ""}</small></span>${visto ? '<span class="ok">✓</span>' : ""}</div>`;
 }
 function elegirInicial(epKey) {
   if (!CTX.eps.length) return;
@@ -426,6 +430,10 @@ function reproducir(i, auto) {
   const pant = $("#pantalla");
   const item = CTX.items && CTX.items.find(it => it.id === ep.item);
   $("#ahora").innerHTML = `${esc(ep.titulo)}<small>${esc(item && CTX.items.length > 1 ? item.titulo : (CTX.fuente.nombre || ""))}</small>`;
+  if (ep.dm) {
+    pant.innerHTML = `<iframe src="https://geo.dailymotion.com/player.html?video=${encodeURIComponent(ep.dm)}&autoplay=${auto ? 1 : 0}" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>`;
+    pintarControles(ep, null); return;
+  }
   if (ep.ok) {
     pant.innerHTML = `<iframe src="https://ok.ru/videoembed/${encodeURIComponent(ep.ok)}?autoplay=${auto ? 1 : 0}" allow="autoplay; fullscreen" allowfullscreen></iframe>`;
     pintarControles(ep, null); return;
@@ -478,6 +486,7 @@ function pintarControles(ep, actual) {
     ${ep.original ? `<a class="btn" href="${esc(ep.original.url)}" target="_blank" rel="noopener">Descargar original</a>` : ""}
     ${ep.item && ep.item !== "YouTube" && ep.item !== "ok.ru" ? `<a class="btn" href="https://archive.org/details/${encodeURIComponent(ep.item)}" target="_blank" rel="noopener">archive.org ↗</a>` : ""}
     ${ep.yt ? `<a class="btn" href="https://www.youtube.com/watch?v=${encodeURIComponent(ep.yt)}" target="_blank" rel="noopener">YouTube ↗</a>` : ""}
+    ${ep.dm ? `<a class="btn" href="https://www.dailymotion.com/video/${encodeURIComponent(ep.dm)}" target="_blank" rel="noopener">Dailymotion ↗</a>` : ""}
     ${ep.ok ? `<a class="btn" href="https://ok.ru/video/${encodeURIComponent(ep.ok)}" target="_blank" rel="noopener">ok.ru ↗</a>` : ""}`;
   $("#c-prev").onclick = () => reproducir(i - 1, true);
   $("#c-next").onclick = () => reproducir(i + 1, true);

@@ -2003,6 +2003,15 @@ window.CINE = {
    "caratula": null
   },
   {
+   "id": "gigi-policias-y-ratones-1986-latino-toky-video",
+   "titulo": "Policías y ratones (Basil, el ratón superdetective)",
+   "anyo": 1986,
+   "idioma": "es-419",
+   "origen": "Web",
+   "genero": "Animación",
+   "caratula": null
+  },
+  {
    "id": "poseidos-1998-fullscreen-espanol-latino-dvd-rip",
    "titulo": "Poseídos",
    "anyo": 1998,
@@ -2298,6 +2307,15 @@ window.CINE = {
    "idioma": "es",
    "origen": "VHS",
    "genero": "Terror",
+   "caratula": null
+  },
+  {
+   "id": "great-mouse-detective-original",
+   "titulo": "The Great Mouse Detective (versión original de 1986)",
+   "anyo": 1986,
+   "idioma": "en",
+   "origen": "VHS",
+   "genero": "Animación",
    "caratula": null
   },
   {
