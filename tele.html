@@ -297,7 +297,8 @@ const decadaCine = y => { y = y || 1985; return y >= 2000 ? 100 : y < 1980 ? 70 
 const CINE_SERIES = CINE.pelis.map(p => ({
   id: "cine-" + p.id, titulo: p.titulo, emision: p.anyo, anyo: p.anyo, genero: p.genero, origen: p.origen,
   portada: p.caratula || (p.yt ? `https://i.ytimg.com/vi/${p.yt}/hqdefault.jpg` : iaImg(p.id)), caratula: p.caratula,
-  fuentes: [p.yt ? {nombre: p.origen, idioma: [p.idioma], soporte: "Web", tipo: "youtube-videos", ids: [p.yt], titulos: [p.titulo]}
+  fuentes: [p.okru ? {nombre: p.origen, idioma: [p.idioma], soporte: "Web", tipo: "okru-videos", ids: [p.okru], titulos: [p.titulo]}
+          : p.yt ? {nombre: p.origen, idioma: [p.idioma], soporte: "Web", tipo: "youtube-videos", ids: [p.yt], titulos: [p.titulo]}
                  : {nombre: p.origen, idioma: [p.idioma], soporte: /Emisión/.test(p.origen) ? "TV" : "VHS", tipo: "archive", ids: [p.id], minMB: 0}]
 }));
 const TRAILERS = CINE.trailers.map(t => ({id: "tr-" + t.id, titulo: t.titulo, emision: 1990, n: t.n, portada: t.portada,
@@ -550,6 +551,11 @@ function ponerCap(i) {
   T.ytPausado = false;
   const {datos, serie: s} = T; const ep = datos.eps[i]; if (!ep) return;
   T.epIdx = i;
+  if (ep.ok) {
+    $("#medio").innerHTML = `<iframe src="https://ok.ru/videoembed/${encodeURIComponent(ep.ok)}?autoplay=1" allow="autoplay; fullscreen" allowfullscreen></iframe>`;
+    ruido(false); setMsg("");
+    titular(s, ep.titulo); ahora(); return;
+  }
   if (ep.yt) {
     $("#medio").innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${encodeURIComponent(ep.yt)}?autoplay=1&rel=0&enablejsapi=1" allow="autoplay; encrypted-media; fullscreen" allowfullscreen></iframe>`;
     escucharYT();

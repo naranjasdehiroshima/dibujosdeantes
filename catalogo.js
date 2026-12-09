@@ -1782,6 +1782,7 @@ window.CATALOGO = [
   },
   {
     "id": "inspector-gadget",
+    "caratula": "https://iiif.archive.org/image/iiif/3/coleccion-de-caratula-de-vhs-beta%2FINSPECTOR_GADGET_VHS.JPG/full/420,/0/default.jpg",
     "portada": "https://i.ytimg.com/vi/RNG0f8t7VB0/hqdefault.jpg",
     "emision": 1985,
     "titulo": "Inspector Gadget",
@@ -1848,6 +1849,7 @@ window.CATALOGO = [
   },
   {
     "id": "pantera-rosa",
+    "caratula": "https://iiif.archive.org/image/iiif/3/coleccion-de-caratula-de-vhs-beta%2FLA_PANTERA_ROSA_VHS.JPG/full/420,/0/default.jpg",
     "emision": 1985,
     "titulo": "La pantera rosa",
     "original": "The Pink Panther",

@@ -144,7 +144,7 @@ window.CINE = {
    "idioma": "es-419",
    "origen": "VHS",
    "genero": "Acción",
-   "caratula": null
+   "caratula": "https://iiif.archive.org/image/iiif/3/coleccion-de-caratula-de-vhs-beta%2FALERTA_MAXIMA.JPG/full/420,/0/default.jpg"
   },
   {
    "id": "analizame-1999-espanol-latino-dvd-fullscreen",
@@ -261,7 +261,7 @@ window.CINE = {
    "idioma": "es",
    "origen": "VHS",
    "genero": "Comedia",
-   "caratula": null
+   "caratula": "https://iiif.archive.org/image/iiif/3/coleccion-de-caratula-de-vhs-beta%2FATERRIZA_COMO_PUEDAS_BETA.jpg/full/420,/0/default.jpg"
   },
   {
    "id": "atraccion-diabolica-videoclub-1988-50fps-2000kps",
@@ -405,7 +405,7 @@ window.CINE = {
    "idioma": "es",
    "origen": "VHS",
    "genero": "Terror",
-   "caratula": null
+   "caratula": "https://iiif.archive.org/image/iiif/3/coleccion-de-caratula-de-vhs-beta%2FCHRISTINE.JPG/full/420,/0/default.jpg"
   },
   {
    "id": "clase-sangrienta-videoclub-25fps-2500kps",
@@ -612,7 +612,7 @@ window.CINE = {
    "idioma": "es",
    "origen": "VHS de videoclub",
    "genero": "Acción",
-   "caratula": null
+   "caratula": "https://iiif.archive.org/image/iiif/3/coleccion-de-caratula-de-vhs-beta%2FDEPREDADOR_VHS.jpg/full/420,/0/default.jpg"
   },
   {
    "id": "depredador-1987-espanol-latino-dvd-fullscreen",
@@ -621,7 +621,7 @@ window.CINE = {
    "idioma": "es-419",
    "origen": "VHS",
    "genero": "Acción",
-   "caratula": null
+   "caratula": "https://iiif.archive.org/image/iiif/3/coleccion-de-caratula-de-vhs-beta%2FDEPREDADOR_VHS.jpg/full/420,/0/default.jpg"
   },
   {
    "id": "depredador-2-1990-espanol-latino-tv-rip-fullscreen",
@@ -630,7 +630,7 @@ window.CINE = {
    "idioma": "es-419",
    "origen": "VHS",
    "genero": "Acción",
-   "caratula": null
+   "caratula": "https://iiif.archive.org/image/iiif/3/coleccion-de-caratula-de-vhs-beta%2FDEPREDADOR_VHS.jpg/full/420,/0/default.jpg"
   },
   {
    "id": "desafio-total-tele-5-navidad-1993",
@@ -639,7 +639,7 @@ window.CINE = {
    "idioma": "es",
    "origen": "Emisión Tele 5",
    "genero": "Ciencia ficción",
-   "caratula": null
+   "caratula": "https://iiif.archive.org/image/iiif/3/coleccion-de-caratula-de-vhs-beta%2FDESAFIO_TOTAL.JPG/full/420,/0/default.jpg"
   },
   {
    "id": "desafio-total-1990",
@@ -648,7 +648,7 @@ window.CINE = {
    "idioma": "es",
    "origen": "VHS",
    "genero": "Ciencia ficción",
-   "caratula": null
+   "caratula": "https://iiif.archive.org/image/iiif/3/coleccion-de-caratula-de-vhs-beta%2FDESAFIO_TOTAL.JPG/full/420,/0/default.jpg"
   },
   {
    "id": "desaparecido-en-combate",
@@ -792,7 +792,7 @@ window.CINE = {
    "idioma": "es",
    "origen": "VHS de videoclub",
    "genero": "Ciencia ficción",
-   "caratula": null
+   "caratula": "https://iiif.archive.org/image/iiif/3/coleccion-de-caratula-de-vhs-beta%2FEL_EXPERIMENTO_FILADELFIA_2.JPG/full/420,/0/default.jpg"
   },
   {
    "id": "el-fugitivo-1993-espanol-latino-vhs-rip-fullscreen",
@@ -801,7 +801,17 @@ window.CINE = {
    "idioma": "es-419",
    "origen": "VHS",
    "genero": "Acción",
-   "caratula": null
+   "caratula": "https://iiif.archive.org/image/iiif/3/coleccion-de-caratula-de-vhs-beta%2FEL_FUGITIVO.JPG/full/420,/0/default.jpg"
+  },
+  {
+   "id": "okru-el-gato-que-vino-del-espacio",
+   "okru": "94488758865",
+   "titulo": "El gato que vino del espacio",
+   "anyo": 1978,
+   "idioma": "es",
+   "origen": "ok.ru",
+   "genero": "Comedia",
+   "caratula": "https://iiif.archive.org/image/iiif/3/el-gato-que-vino-del-espacio-caratula_doblaje%2FEL_GATO_QUE_VINO_DEL_ESPACIO.JPG/full/420,/0/default.jpg"
   },
   {
    "id": "el-gran-halcon-vhs-videoclub-pequeno-defecto-en-el-minuto-15",
@@ -810,7 +820,7 @@ window.CINE = {
    "idioma": "es",
    "origen": "VHS de videoclub",
    "genero": "Acción",
-   "caratula": null
+   "caratula": "https://iiif.archive.org/image/iiif/3/coleccion-de-caratula-de-vhs-beta%2FEL_GRAN_HALCON.JPG/full/420,/0/default.jpg"
   },
   {
    "id": "el-gran-restaurante",
@@ -819,7 +829,7 @@ window.CINE = {
    "idioma": "es",
    "origen": "VHS",
    "genero": "Comedia",
-   "caratula": null
+   "caratula": "https://iiif.archive.org/image/iiif/3/coleccion-de-caratula-de-vhs-beta%2FEL_GRAN_RESTAURANTE.JPG/full/420,/0/default.jpg"
   },
   {
    "id": "el-guerrero-americano-videoclub-1985-60fps-3000kps",
@@ -873,7 +883,7 @@ window.CINE = {
    "idioma": "es-419",
    "origen": "VHS",
    "genero": "Acción",
-   "caratula": null
+   "caratula": "https://iiif.archive.org/image/iiif/3/coleccion-de-caratula-de-vhs-beta%2FEL_INVENCIBLE_VHS.jpg/full/420,/0/default.jpg"
   },
   {
    "id": "el-muneco-diabolico_202402",
@@ -1107,7 +1117,7 @@ window.CINE = {
    "idioma": "es",
    "origen": "VHS",
    "genero": "Aventuras",
-   "caratula": null
+   "caratula": "https://iiif.archive.org/image/iiif/3/coleccion-de-caratula-de-vhs-beta%2FEXPLORADORES_VHS.jpg/full/420,/0/default.jpg"
   },
   {
    "id": "festival-de-los-robots-super-magnetron-1977",
@@ -1350,7 +1360,7 @@ window.CINE = {
    "idioma": "es",
    "origen": "VHS de venta",
    "genero": "Animación",
-   "caratula": null
+   "caratula": "https://iiif.archive.org/image/iiif/3/coleccion-de-caratula-de-vhs-beta%2FLA_CENICIENTA_VHS%20%281%29.jpg/full/420,/0/default.jpg"
   },
   {
    "id": "la-colonia-1997-espanol-latino-dvd-fullscreen",
@@ -1404,7 +1414,7 @@ window.CINE = {
    "idioma": "es",
    "origen": "VHS",
    "genero": "Acción",
-   "caratula": null
+   "caratula": "https://iiif.archive.org/image/iiif/3/coleccion-de-caratula-de-vhs-beta%2FLA_FURIA_DE_ORIENTE_VHS.jpg/full/420,/0/default.jpg"
   },
   {
    "id": "la-historia-interminable-tele-5",
@@ -1467,7 +1477,7 @@ window.CINE = {
    "idioma": "es-419",
    "origen": "VHS",
    "genero": "Acción",
-   "caratula": null
+   "caratula": "https://iiif.archive.org/image/iiif/3/coleccion-de-caratula-de-vhs-beta%2FLA_MASCARA_DEL_ZORRO.JPG/full/420,/0/default.jpg"
   },
   {
    "id": "la-noche-de-los-muertos-vivientes-videoclub-1990-25fps-2500kps",
@@ -1503,7 +1513,7 @@ window.CINE = {
    "idioma": "es",
    "origen": "VHS de videoclub",
    "genero": "Terror",
-   "caratula": null
+   "caratula": "https://iiif.archive.org/image/iiif/3/coleccion-de-caratula-de-vhs-beta%2FLA_POSESION_BETA.jpg/full/420,/0/default.jpg"
   },
   {
    "id": "lambada-el-baile-prohibido-videoclub-1990-50fps-2500kps",
@@ -2016,7 +2026,7 @@ window.CINE = {
    "idioma": "es",
    "origen": "VHS",
    "genero": "Comedia",
-   "caratula": null
+   "caratula": "https://iiif.archive.org/image/iiif/3/coleccion-de-caratula-de-vhs-beta%2FQUIEN_ENGA%C3%91O_A_ROGER_RABBIT_VHS.jpg/full/420,/0/default.jpg"
   },
   {
    "id": "ransom-el-rescate-1996-espanol-latino-vhs-rip-fullscreen",
@@ -2034,7 +2044,7 @@ window.CINE = {
    "idioma": "es",
    "origen": "VHS",
    "genero": "Comedia",
-   "caratula": null
+   "caratula": "https://iiif.archive.org/image/iiif/3/coleccion-de-caratula-de-vhs-beta%2FRECLUTAS_CON_TRAMPA_BETA.jpg/full/420,/0/default.jpg"
   },
   {
    "id": "regreso-al-futuro-2-videoclub-1989-25fps-3000-kps",
@@ -2323,7 +2333,7 @@ window.CINE = {
    "idioma": "es",
    "origen": "VHS de videoclub",
    "genero": "Ciencia ficción",
-   "caratula": null
+   "caratula": "https://iiif.archive.org/image/iiif/3/coleccion-de-caratula-de-vhs-beta%2FTRON_VHS.jpg/full/420,/0/default.jpg"
   },
   {
    "id": "un-hombre-entre-sombras-1996-fullscreen-espanol-latino-vhs-rip",
@@ -2386,7 +2396,7 @@ window.CINE = {
    "idioma": "es",
    "origen": "VHS",
    "genero": "Comedia",
-   "caratula": "https://archive.org/download/caratula-una-mentira_caratula-dvd-full-vhsrip/CARATULA_UNA_MENTIRA_COCHINA_VHS.jpg"
+   "caratula": "https://iiif.archive.org/image/iiif/3/coleccion-de-caratula-de-vhs-beta%2FUNA_MENTIRA_COCHINA_VHS.jpg/full/420,/0/default.jpg"
   },
   {
    "id": "una-pandilla-alucinante-videoclub-1987-60fps-3000kps",

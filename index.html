@@ -17,10 +17,9 @@
   --sans: system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
 }
 *{box-sizing:border-box}
-html,body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 var(--sans)}
-body{background:
-  radial-gradient(1200px 500px at 85% -10%, #3a2414 0%, transparent 60%),
-  radial-gradient(900px 400px at -10% 0%, #2b1e15 0%, transparent 55%), var(--bg);
+html{background:#3b2a1e}
+html,body{margin:0;color:var(--ink);font:16px/1.5 var(--sans)}
+body{background:transparent;
   min-height:100vh}
 a{color:var(--sol)}
 button,select,input{font:inherit;color:inherit}
@@ -113,6 +112,26 @@ dialog{background:var(--panel);color:var(--ink);border:1px solid var(--line);bor
 dialog::backdrop{background:#000a}
 dialog textarea{width:100%;min-height:260px;background:#120d0a;color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:10px;font:13px/1.45 ui-monospace,Menlo,Consolas,monospace}
 
+
+/* ===== fondo: carátulas reales de VHS y Beta en movimiento ===== */
+#fondo{position:fixed;inset:-12vh -12vw;z-index:-2;overflow:hidden;transform:rotate(-7deg);display:flex;flex-direction:column;gap:14px;justify-content:center;pointer-events:none}
+#fondo .fila{display:flex;gap:14px;width:max-content;animation:desliza var(--dur,160s) linear infinite}
+#fondo .fila.rev{animation-direction:reverse}
+#fondo img{height:24vh;min-height:150px;width:auto;border-radius:4px;box-shadow:0 6px 16px #0007;background:#3a2b20;opacity:0;transition:opacity 1.2s}
+#fondo img.ok{opacity:1}
+@keyframes desliza{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+#velo{position:fixed;inset:0;z-index:-1;pointer-events:none;background:linear-gradient(180deg,rgba(48,32,22,.62) 0,rgba(48,32,22,.38) 30%,rgba(40,27,19,.5) 100%)}
+body.fondo-quieto #fondo .fila{animation-play-state:paused}
+body.sin-fondo #fondo,body.sin-fondo #velo{display:none}
+@media (prefers-reduced-motion:reduce){#fondo .fila{animation:none}}
+.card,.lista,.mas,.ri{background:rgba(38,27,20,.9);backdrop-filter:blur(8px)}
+.grid{gap:22px}
+header.top,.filters,h2.sec{text-shadow:0 1px 3px #000c}
+header.top{background:rgba(36,25,18,.78);backdrop-filter:blur(10px);border-radius:16px;padding:14px 18px;margin-top:14px;box-shadow:0 8px 24px #0006}
+h2.sec{display:inline-block;background:rgba(36,25,18,.72);backdrop-filter:blur(8px);padding:6px 12px;border-radius:10px}
+.filters{background:rgba(36,25,18,.6);backdrop-filter:blur(8px);padding:10px;border-radius:14px}
+footer{background:rgba(36,25,18,.8);border-radius:14px 14px 0 0;padding:20px}
+.filters select,.filters input,.buscador input,.buscador select,.chip{background:rgba(33,24,18,.85)}
 footer{color:var(--dim);font-size:13px;padding:40px 0 30px;border-top:1px solid var(--line);margin-top:50px}
 
 .pantalla .crt{position:absolute;inset:0;pointer-events:none;display:none;z-index:2}
@@ -132,6 +151,7 @@ footer{color:var(--dim);font-size:13px;padding:40px 0 30px;border-top:1px solid 
 </style>
 </head>
 <body>
+<div id="fondo" aria-hidden="true"></div><div id="velo"></div>
 <div class="wrap">
   <header class="top">
     <a class="logo" href="#/">
@@ -149,7 +169,7 @@ footer{color:var(--dim);font-size:13px;padding:40px 0 30px;border-top:1px solid 
   </header>
   <main id="app"></main>
   <footer>
-    Uso privado y familiar, sin ánimo de lucro. Esta web no aloja ningún vídeo: solo enlaza y reproduce material público de
+    <span id="ctl-fondo" style="float:right"></span>Uso privado y familiar, sin ánimo de lucro. Esta web no aloja ningún vídeo: solo enlaza y reproduce material público de
     <a href="https://archive.org" target="_blank" rel="noopener">Internet Archive</a> y YouTube, que sigue en su sitio original.
     Si eres titular de derechos y quieres que se quite un enlace, escribe a <a href="mailto:kinoluiggi@gmail.com">kinoluiggi@gmail.com</a>.
   </footer>
@@ -164,6 +184,7 @@ footer{color:var(--dim);font-size:13px;padding:40px 0 30px;border-top:1px solid 
 
 <script src="catalogo.js"></script>
 <script src="cine.js"></script>
+<script src="fondos.js"></script>
 <script src="nucleo.js"></script>
 <script>
 "use strict";
@@ -225,7 +246,8 @@ const decadaPeli = y => { y = y || 1985; return y >= 2000 ? 100 : y < 1980 ? 70 
 const PELIS = ((window.CINE && window.CINE.pelis) || []).map(p => ({
   id: "cine-" + p.id, peli: true, titulo: p.titulo, anyo: p.anyo, genero: p.genero || "Otras", origen: p.origen,
   portada: p.caratula || (p.yt ? `https://i.ytimg.com/vi/${p.yt}/hqdefault.jpg` : iaImg(p.id)), pais: "", sinopsis: "",
-  fuentes: [p.yt ? {nombre: p.origen, idioma: [p.idioma], soporte: "Web", tipo: "youtube-videos", ids: [p.yt], titulos: [p.titulo]}
+  fuentes: [p.okru ? {nombre: p.origen, idioma: [p.idioma], soporte: "Web", tipo: "okru-videos", ids: [p.okru], titulos: [p.titulo]}
+          : p.yt ? {nombre: p.origen, idioma: [p.idioma], soporte: "Web", tipo: "youtube-videos", ids: [p.yt], titulos: [p.titulo]}
                  : {nombre: p.origen, idioma: [p.idioma], soporte: /Emisión/.test(p.origen) ? "TV" : "VHS", tipo: "archive", ids: [p.id], minMB: 0}]
 }));
 function enlaceTele(s) {   // mismo orden que en tele.html: por década y título
@@ -302,6 +324,10 @@ async function cargarFuente(epKey) {
       <br><br><small>Cuando des con la lista buena, copia su ID (lo que va después de <code>list=</code>) en <code>catalogo.js</code> con <code>tipo: "youtube-lista"</code>.</small></div></div>`;
     return;
   }
+  if (f.tipo === "okru-videos") {
+    CTX.eps = (f.ids || []).map((id, i) => ({key: "ok:" + id, ok: id, titulo: (f.titulos && f.titulos[i]) || "Vídeo " + (i + 1), item: "ok.ru"}));
+    montarSala(); elegirInicial(epKey); return;
+  }
   if (f.tipo === "youtube-videos") {
     CTX.eps = (f.ids || []).map((id, i) => ({key: "yt:" + id, yt: id, titulo: (f.titulos && f.titulos[i]) || "Vídeo " + (i + 1), item: "YouTube"}));
     montarSala(); elegirInicial(epKey); return;
@@ -360,10 +386,10 @@ function montarSala() {
 function epHTML(ep, i, n, p) {
   const pr = p[ep.key];
   const visto = pr && pr.d && pr.t / pr.d > 0.92;
-  const sin = !ep.yt && !ep.jugables.length;
+  const sin = !ep.yt && !ep.ok && !ep.jugables.length;
   const peso = ep.original && ep.original.size ? ` · ${(ep.original.size / 1048576 / 1024 >= 1 ? (ep.original.size / 1073741824).toFixed(1) + " GB" : Math.round(ep.original.size / 1048576) + " MB")}` : "";
   return `<div class="ep" data-i="${i}" id="ep-${i}"><span class="n">${n}</span><span class="x">${esc(ep.titulo)}
-    <small>${ep.yt ? "YouTube" : esc((ep.original.name.split(".").pop() || "").toUpperCase()) + peso}${sin ? " · solo descarga" : ""}${pr && !visto && pr.t > 30 ? ` · ${Math.round(pr.t / 60)} min vistos` : ""}</small></span>${visto ? '<span class="ok">✓</span>' : ""}</div>`;
+    <small>${ep.yt ? "YouTube" : ep.ok ? "ok.ru" : esc((ep.original.name.split(".").pop() || "").toUpperCase()) + peso}${sin ? " · solo descarga" : ""}${pr && !visto && pr.t > 30 ? ` · ${Math.round(pr.t / 60)} min vistos` : ""}</small></span>${visto ? '<span class="ok">✓</span>' : ""}</div>`;
 }
 function elegirInicial(epKey) {
   if (!CTX.eps.length) return;
@@ -392,6 +418,10 @@ function reproducir(i, auto) {
   const pant = $("#pantalla");
   const item = CTX.items && CTX.items.find(it => it.id === ep.item);
   $("#ahora").innerHTML = `${esc(ep.titulo)}<small>${esc(item && CTX.items.length > 1 ? item.titulo : (CTX.fuente.nombre || ""))}</small>`;
+  if (ep.ok) {
+    pant.innerHTML = `<iframe src="https://ok.ru/videoembed/${encodeURIComponent(ep.ok)}?autoplay=${auto ? 1 : 0}" allow="autoplay; fullscreen" allowfullscreen></iframe>`;
+    pintarControles(ep, null); return;
+  }
   if (ep.yt) {
     pant.innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${encodeURIComponent(ep.yt)}?autoplay=${auto ? 1 : 0}&rel=0" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>`;
     pintarControles(ep, null); return;
@@ -438,8 +468,9 @@ function pintarControles(ep, actual) {
     ${actual ? `<span style="color:var(--dim);font-size:13px">${esc(actual.fmt || actual.name.split(".").pop())} · ${actual.size >= 1073741824 ? (actual.size / 1073741824).toFixed(1) + " GB" : Math.round(actual.size / 1048576) + " MB"}</span>` : ""}
     <span style="flex:1"></span>
     ${ep.original ? `<a class="btn" href="${esc(ep.original.url)}" target="_blank" rel="noopener">Descargar original</a>` : ""}
-    ${ep.item && ep.item !== "YouTube" ? `<a class="btn" href="https://archive.org/details/${encodeURIComponent(ep.item)}" target="_blank" rel="noopener">archive.org ↗</a>` : ""}
-    ${ep.yt ? `<a class="btn" href="https://www.youtube.com/watch?v=${encodeURIComponent(ep.yt)}" target="_blank" rel="noopener">YouTube ↗</a>` : ""}`;
+    ${ep.item && ep.item !== "YouTube" && ep.item !== "ok.ru" ? `<a class="btn" href="https://archive.org/details/${encodeURIComponent(ep.item)}" target="_blank" rel="noopener">archive.org ↗</a>` : ""}
+    ${ep.yt ? `<a class="btn" href="https://www.youtube.com/watch?v=${encodeURIComponent(ep.yt)}" target="_blank" rel="noopener">YouTube ↗</a>` : ""}
+    ${ep.ok ? `<a class="btn" href="https://ok.ru/video/${encodeURIComponent(ep.ok)}" target="_blank" rel="noopener">ok.ru ↗</a>` : ""}`;
   $("#c-prev").onclick = () => reproducir(i - 1, true);
   $("#c-next").onclick = () => reproducir(i + 1, true);
   $("#c-seg").onclick = () => { store.set("dda:seguido", !seguido); pintarControles(ep, actual); };
@@ -563,6 +594,31 @@ function mostrar(t, p, txt) {
   };
   dlg.showModal();
 }
+
+/* ---------- fondo de carátulas ---------- */
+function montarFondo() {
+  const F = window.FONDOS; const caja = $("#fondo"); if (!F || !caja) return;
+  const lista = [...F.archivos].sort(() => Math.random() - 0.5);
+  const filas = Math.max(3, Math.ceil(window.innerHeight / 210)), porFila = 12;
+  let html = "";
+  for (let r = 0; r < filas; r++) {
+    const trozo = lista.slice(r * porFila, (r + 1) * porFila);
+    const imgs = trozo.map(n => `<img alt="" decoding="async" src="${F.base}${encodeURIComponent(n)}${F.tam}" onload="this.classList.add('ok')" onerror="this.remove()">`).join("");
+    html += `<div class="fila ${r % 2 ? "rev" : ""}" style="--dur:${150 + r * 25}s">${imgs}${imgs}</div>`;
+  }
+  caja.innerHTML = html;
+}
+const MODOS_FONDO = [["mueve", "🎞️ Fondo en movimiento"], ["quieto", "🖼️ Fondo quieto"], ["no", "⬛ Sin fondo"]];
+function aplicarFondo() {
+  const m = store.get("dda:fondo", "mueve");
+  document.body.classList.toggle("fondo-quieto", m === "quieto");
+  document.body.classList.toggle("sin-fondo", m === "no");
+  const c = $("#ctl-fondo"); if (!c) return;
+  const i = MODOS_FONDO.findIndex(x => x[0] === m);
+  c.innerHTML = `<a href="#" style="color:var(--mut)">${MODOS_FONDO[i][1]} · cambiar</a>`;
+  c.firstChild.onclick = e => { e.preventDefault(); store.set("dda:fondo", MODOS_FONDO[(i + 1) % 3][0]); aplicarFondo(); };
+}
+montarFondo(); aplicarFondo();
 
 /* ---------- rutas ---------- */
 function ruta() {

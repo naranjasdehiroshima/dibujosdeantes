@@ -133,6 +133,7 @@ function badges(langs, sops) {
 async function cargarEpisodios(serie, fi) {
   const f = serie.fuentes[fi];
   if (f.tipo === "youtube-lista") return {tipo: "ytlista", lista: f.id, eps: []};
+  if (f.tipo === "okru-videos") return {tipo: "ok", eps: (f.ids || []).map((id, i) => ({key: "ok:" + id, ok: id, titulo: (f.titulos && f.titulos[i]) || "Vídeo " + (i + 1), item: "ok.ru"}))};
   if (f.tipo === "youtube-videos") return {tipo: "yt", eps: (f.ids || []).map((id, i) => ({key: "yt:" + id, yt: id, titulo: (f.titulos && f.titulos[i]) || "Vídeo " + (i + 1), item: "YouTube"}))};
   if (f.tipo === "youtube-busqueda") return {tipo: "nada", eps: []};
   let ids = f.tipo === "archive-busqueda" ? (await iaSearch(f.q, 500)).map(d => d.identifier).sort(nat) : [...(f.ids || [])];
