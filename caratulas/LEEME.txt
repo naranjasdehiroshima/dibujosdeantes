@@ -1,0 +1,60 @@
+CARÁTULAS DEL VIDEOCLUB
+=======================
+
+Pon aquí escaneos de carátulas de VHS, Beta o LaserDisc, en vertical, con el nombre exacto del ID de la serie y en .jpg.
+Ejemplo: ruy-el-pequeno-cid.jpg
+Basta con unos 400 px de ancho. Si una serie no tiene carátula, el videoclub usa un fotograma.
+También vale poner en catalogo.js:  caratula: "https://..."  con el enlace a una imagen.
+
+IDs de las series que salen en el videoclub:
+
+ruy-el-pequeno-cid          Ruy, el pequeño Cid
+bola-de-drac-z              Bola de Drac Z
+bola-de-drac                Bola de Drac
+bola-de-drac-gt             Bola de Drac GT
+willy-fog                   La vuelta al mundo de Willy Fog
+tintin                      Les aventures de Tintín
+cobi-troupe                 La Troupe d'en Cobi
+david-el-gnomo              David el gnomo
+erase-una-vez-la-vida       Érase una vez… la vida
+galaxy-rangers              Els Guardians de la Galàxia
+aldea-del-arce              La aldea del arce
+donkey-kong-country         El país de Donkey Kong
+droids                      Star Wars: Droids
+planeta-imaginario          Planeta Imaginario
+bola-de-cristal             La Bola de Cristal
+musculman                   Musculman
+dr-slump                    Doctor Slump
+bola-de-dan                 Bola de Dan
+chicho-terremoto            Chicho Terremoto
+heidi                       Heidi
+banner-y-flappy             Banner y Flappy
+vicky-el-vikingo            Vicky el vikingo
+bosque-de-tallac            El bosque de Tallac
+sherlock-holmes             Sherlock Holmes
+ulises-31                   Ulises 31
+capitan-harlock             Capitán Harlock
+mazinger-z                  Mazinger Z
+caballeros-del-zodiaco      Los Caballeros del Zodiaco
+campeones                   Campeones (Oliver y Benji)
+ranma                       Ranma ½
+sailor-moon                 Sailor Moon
+gatos-samurai               Los gatos samurái
+trotamusicos                Los Trotamúsicos
+aurones                     Los Aurones
+erase-hombre                Érase una vez... el hombre
+pantera-rosa                La pantera rosa
+cazafantasmas               Los verdaderos Cazafantasmas
+she-ra                      She-Ra, la princesa del poder
+thundercats                 Thundercats
+tortugas-ninja              Las tortugas Ninja
+supernenas                  Las Supernenas
+sandybell                   Hola! Sandybell
+doraemon                    Doraemon
+misha-ossa                  Misha, el petit ós
+conan-futur                 Conan, el noi del futur
+trito-del-mar               El tritó del mar
+lamu                        Lamu
+lucky-luke                  Lucky Luke
+ninja-hattori               Ninja Hattori
+historia-catalunya          Història de Catalunya
