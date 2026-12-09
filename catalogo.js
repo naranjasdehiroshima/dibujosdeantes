@@ -652,6 +652,208 @@ window.CATALOGO = [
     ]
   },
   {
+    "id": "rescue-rangers",
+    "emision": 1990,
+    "portada": "https://archive.org/services/img/618AS",
+    "titulo": "Chip y Chop: Guardianes Rescatadores",
+    "original": "Chip 'n Dale Rescue Rangers",
+    "anyo": 1989,
+    "pais": "Estados Unidos",
+    "estudio": "Walt Disney Television Animation",
+    "sinopsis": "Chip, Chop y sus amigos montan una agencia de detectives para resolver los casos demasiado pequeños para la policía.",
+    "fuentes": [
+      {
+        "nombre": "LaserDisc americano",
+        "idioma": [
+          "en"
+        ],
+        "soporte": "LaserDisc",
+        "calidad": "2 discos",
+        "nota": "Edición americana en LaserDisc (inglés). Cada archivo es un disco entero, con 2 o 3 capítulos seguidos.",
+        "tipo": "archive",
+        "ids": [
+          "618AS",
+          "1541AS"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "darkwing-duck",
+    "emision": 1992,
+    "portada": "https://archive.org/services/img/1633AS",
+    "titulo": "Pato Darkwing",
+    "original": "Darkwing Duck",
+    "anyo": 1991,
+    "pais": "Estados Unidos",
+    "estudio": "Walt Disney Television Animation",
+    "sinopsis": "El superhéroe más presumido de San Canario, con su ayudante Zumbakuak y su hija Gosalyn.",
+    "fuentes": [
+      {
+        "nombre": "LaserDisc americano",
+        "idioma": [
+          "en"
+        ],
+        "soporte": "LaserDisc",
+        "calidad": "2 discos",
+        "nota": "Edición americana en LaserDisc (inglés). Cada archivo es un disco entero, con 2 o 3 capítulos seguidos.",
+        "tipo": "archive",
+        "ids": [
+          "1633AS",
+          "1634AS"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "talespin",
+    "emision": 1991,
+    "portada": "https://archive.org/services/img/1302AS",
+    "titulo": "TaleSpin",
+    "original": "TaleSpin",
+    "anyo": 1990,
+    "pais": "Estados Unidos",
+    "estudio": "Walt Disney Television Animation",
+    "sinopsis": "Baloo, de El libro de la selva, convertido en piloto de carga de hidroavión en la ciudad de Cape Suzette.",
+    "fuentes": [
+      {
+        "nombre": "LaserDisc americano",
+        "idioma": [
+          "en"
+        ],
+        "soporte": "LaserDisc",
+        "calidad": "2 discos",
+        "nota": "Edición americana en LaserDisc (inglés). Cada archivo es un disco entero, con 2 o 3 capítulos seguidos.",
+        "tipo": "archive",
+        "ids": [
+          "1302AS",
+          "1340AS"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "winnie-pooh-88",
+    "emision": 1990,
+    "portada": "https://archive.org/services/img/617AS",
+    "titulo": "Las nuevas aventuras de Winnie the Pooh",
+    "original": "The New Adventures of Winnie the Pooh",
+    "anyo": 1988,
+    "pais": "Estados Unidos",
+    "estudio": "Walt Disney Television Animation",
+    "sinopsis": "Pooh, Tigger, Piglet, Ígor y Christopher Robin en el Bosque de los Cien Acres.",
+    "fuentes": [
+      {
+        "nombre": "LaserDisc americano",
+        "idioma": [
+          "en"
+        ],
+        "soporte": "LaserDisc",
+        "calidad": "2 discos",
+        "nota": "Edición americana en LaserDisc (inglés). Cada archivo es un disco entero, con 2 o 3 capítulos seguidos.",
+        "tipo": "archive",
+        "ids": [
+          "617AS",
+          "1341AS"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "la-sirenita-serie",
+    "emision": 1993,
+    "portada": "https://archive.org/services/img/1697AS",
+    "titulo": "La Sirenita (la serie)",
+    "original": "Disney's The Little Mermaid",
+    "anyo": 1992,
+    "pais": "Estados Unidos",
+    "estudio": "Walt Disney Television Animation",
+    "sinopsis": "Las aventuras de Ariel bajo el mar antes de la película, con Sebastián y Flounder.",
+    "fuentes": [
+      {
+        "nombre": "LaserDisc americano",
+        "idioma": [
+          "en"
+        ],
+        "soporte": "LaserDisc",
+        "calidad": "1 disco",
+        "nota": "Edición americana en LaserDisc (inglés). Cada archivo es un disco entero, con 2 o 3 capítulos seguidos.",
+        "tipo": "archive",
+        "ids": [
+          "1697AS"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "disney-cortos",
+    "emision": 1975,
+    "portada": "https://archive.org/services/img/395AS",
+    "titulo": "Cortos clásicos de Disney",
+    "original": "Walt Disney Cartoon Classics",
+    "anyo": 1935,
+    "pais": "Estados Unidos",
+    "estudio": "Walt Disney Productions",
+    "sinopsis": "Mickey, Donald, Goofy y Pluto en los cortos de los años 30 a 50, recopilados en LaserDisc.",
+    "fuentes": [
+      {
+        "nombre": "Cartoon Classics en LaserDisc",
+        "idioma": [
+          "en"
+        ],
+        "soporte": "LaserDisc",
+        "calidad": "6 discos",
+        "nota": "Edición americana en LaserDisc (inglés). Cada archivo es un disco entero, con 2 o 3 capítulos seguidos.",
+        "tipo": "archive",
+        "ids": [
+          "395AS",
+          "396AS",
+          "868AS",
+          "1540AS",
+          "670AS",
+          "798AS"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "visionarios",
+    "emision": 1989,
+    "portada": "https://archive.org/services/img/visionaries-kotml-1440x1080p",
+    "titulo": "Visionarios",
+    "original": "Visionaries: Knights of the Magical Light",
+    "anyo": 1987,
+    "pais": "Estados Unidos",
+    "estudio": "Sunbow / Marvel Productions",
+    "sinopsis": "En el planeta Prysmos, la magia sustituye a la tecnología, y los Caballeros Espectrales luchan contra los Señores Oscuros con sus tótems holográficos.",
+    "fuentes": [
+      {
+        "nombre": "Serie en 1080p (remasterizada)",
+        "idioma": [
+          "en"
+        ],
+        "soporte": "Web",
+        "calidad": "1440×1080",
+        "tipo": "archive",
+        "ids": [
+          "visionaries-kotml-1440x1080p"
+        ]
+      },
+      {
+        "nombre": "LaserDisc PAL",
+        "idioma": [
+          "en"
+        ],
+        "soporte": "LaserDisc",
+        "calidad": "disco PAL",
+        "tipo": "archive",
+        "ids": [
+          "visionaries-disc-1"
+        ]
+      }
+    ]
+  },
+  {
     id: "musculman",
     portada: "https://i.ytimg.com/vi/G4tyZLo06Zw/hqdefault.jpg",
     emision: 1991,
