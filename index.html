@@ -114,6 +114,15 @@ dialog::backdrop{background:#000a}
 dialog textarea{width:100%;min-height:260px;background:#120d0a;color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:10px;font:13px/1.45 ui-monospace,Menlo,Consolas,monospace}
 
 footer{color:var(--dim);font-size:13px;padding:40px 0 30px;border-top:1px solid var(--line);margin-top:50px}
+
+.pantalla .crt{position:absolute;inset:0;pointer-events:none;display:none;z-index:2}
+.pantalla.crt-on .crt{display:block}
+.pantalla.crt-on{border-radius:28px/24px}
+.pantalla .crt.s{background:repeating-linear-gradient(0deg,#0000 0 2px,#0006 2px 3px);mix-blend-mode:multiply}
+.pantalla .crt.g{background:radial-gradient(120% 90% at 30% 20%,#ffffff1c,transparent 45%),radial-gradient(130% 120% at 50% 50%,transparent 55%,#000c 100%)}
+.pantalla .crt.p{background:#000;animation:parpadeo .12s steps(2) infinite}
+@keyframes parpadeo{0%{opacity:0}50%{opacity:.07}}
+@media (prefers-reduced-motion:reduce){.pantalla .crt.p{animation:none}}
 @media (max-width:900px){
   .sala{grid-template-columns:1fr}
   .serie-head{grid-template-columns:1fr}
@@ -293,7 +302,7 @@ function montarSala() {
   }
   $("#sala").innerHTML = `<div class="sala">
     <div>
-      <div class="pantalla" id="pantalla"><div class="vacia">Elige un capítulo</div></div>
+      <div class="pantalla ${store.get("dda:crt:cat", false) ? "crt-on" : ""}" id="pantalla"><div class="vacia">Elige un capítulo</div></div>
       <div class="ahora" id="ahora"></div>
       <div class="controles" id="controles"></div>
     </div>
@@ -367,6 +376,9 @@ function reproducir(i, auto) {
 }
 function marcarVisto(i) { const li = $("#ep-" + i); if (li && !$(".ok", li)) li.insertAdjacentHTML("beforeend", '<span class="ok">✓</span>'); }
 function pintarControles(ep, actual) {
+  const pant = $("#pantalla");
+  if (pant && !$(".crt", pant)) pant.insertAdjacentHTML("beforeend", '<div class="crt p"></div><div class="crt s"></div><div class="crt g"></div>');
+  const crt = store.get("dda:crt:cat", false);
   const c = $("#controles"); const i = CTX.idx;
   const seguido = store.get("dda:seguido", true);
   const variasCal = ep.jugables && ep.jugables.length > 1;
@@ -375,6 +387,7 @@ function pintarControles(ep, actual) {
     <button class="btn" id="c-next" ${i >= CTX.eps.length - 1 ? "disabled" : ""}>Siguiente ⏭</button>
     ${variasCal ? `<button class="btn" id="c-cal" title="Cambiar entre el archivo original y la copia ligera de archive.org">Calidad: ${CTX.calidad === "alta" ? "original" : "ligera"}</button>` : ""}
     <button class="btn" id="c-seg">${seguido ? "▶︎ Seguido: sí" : "▶︎ Seguido: no"}</button>
+    <button class="btn" id="c-crt" title="Efecto de tele de tubo">📺 CRT: ${crt ? "sí" : "no"}</button>
     ${actual ? `<span style="color:var(--dim);font-size:13px">${esc(actual.fmt || actual.name.split(".").pop())} · ${actual.size >= 1073741824 ? (actual.size / 1073741824).toFixed(1) + " GB" : Math.round(actual.size / 1048576) + " MB"}</span>` : ""}
     <span style="flex:1"></span>
     ${ep.original ? `<a class="btn" href="${esc(ep.original.url)}" target="_blank" rel="noopener">Descargar original</a>` : ""}
@@ -383,6 +396,7 @@ function pintarControles(ep, actual) {
   $("#c-prev").onclick = () => reproducir(i - 1, true);
   $("#c-next").onclick = () => reproducir(i + 1, true);
   $("#c-seg").onclick = () => { store.set("dda:seguido", !seguido); pintarControles(ep, actual); };
+  $("#c-crt").onclick = () => { store.set("dda:crt:cat", !crt); $("#pantalla").classList.toggle("crt-on", !crt); pintarControles(ep, actual); };
   if (variasCal) $("#c-cal").onclick = () => { CTX.calidad = CTX.calidad === "alta" ? "ligera" : "alta"; store.set("dda:calidad", CTX.calidad); reproducir(i, true); };
 }
 

@@ -6,6 +6,7 @@ Una web privada y familiar para ver juntas, en un solo sitio, las series de dibu
 
 - **index.html**: el catálogo, con filtros por idioma y soporte, la ficha de cada serie con sus versiones (idioma o copia) y la lista de capítulos. Recuerda por dónde ibas, pasa solo al capítulo siguiente y deja elegir entre la calidad original y la ligera.
 - **tele.html**:
+  - *La tele de los 70*: un televisor naranja *space age* sobre pie cromado, en blanco y negro por defecto (el botón B/N lo pasa a color).
   - *La tele de los 80*: un mueble de madera con dial de canales y la programación en papel de periódico.
   - *La tele de los 90*: una tele negra con vídeo VHS, mando a distancia y la guía en teletexto.
   - *Videoclub*: las series como cintas en estanterías. Al pinchar una, se pone en su tele.
@@ -33,3 +34,8 @@ Si prefieres que el repositorio no esté a la vista, ten en cuenta que GitHub Pa
 - Si el original tiene varias pistas de audio (castellano, català…), el navegador solo reproduce la primera. Para tener las demás hay que descargar el original.
 - Las listas de YouTube marcadas como «encontrada automáticamente» conviene revisarlas, porque algún doblaje podría no ser el de España.
 - Las series «pendientes» todavía no tienen vídeo localizado: solo un botón que busca en YouTube.
+
+## Efecto CRT y carátulas
+
+- **Efecto CRT:** el botón «Efecto CRT» de la tele (o la tecla C) lo quita o lo pone. La tele de los 80 parpadea, tiene una franja de luz que va bajando y de vez en cuando la imagen da un salto. La de los 90 tiene, de vez en cuando, las rayas de tracking del vídeo. El reproductor del catálogo tiene su propio botón «📺 CRT». Si el sistema tiene activado «reducir movimiento», las animaciones se apagan.
+- **Carátulas del videoclub:** guarda escaneos de VHS o Beta en `caratulas/` con el ID de la serie (por ejemplo `caratulas/heidi.jpg`), o pon `caratula: "https://…"` en `catalogo.js`. En `caratulas/LEEME.txt` está la lista de IDs.

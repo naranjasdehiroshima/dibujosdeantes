@@ -44,6 +44,7 @@ button{font:inherit;color:inherit;cursor:pointer}
 .screen{position:relative;overflow:hidden;background:#050505;aspect-ratio:4/3}
 .screen video,.screen iframe{position:absolute;inset:0;width:100%;height:100%;border:0;object-fit:contain;background:#000}
 .screen .fx{position:absolute;inset:0;pointer-events:none;z-index:4}
+.tv90 .screen .fx.calido,.tv90 .screen .fx.parpadeo,.tv90 .screen .fx.salto{display:none}
 .screen .scan{background:repeating-linear-gradient(0deg,#0000 0 2px,#0006 2px 3px);mix-blend-mode:multiply}
 .screen .glass{background:radial-gradient(120% 90% at 30% 20%,#ffffff1f,transparent 45%),radial-gradient(130% 120% at 50% 50%,transparent 55%,#000c 100%)}
 .screen canvas.ruido{position:absolute;inset:0;width:100%;height:100%;z-index:5;opacity:0;transition:opacity .15s;image-rendering:pixelated}
@@ -65,8 +66,8 @@ button{font:inherit;color:inherit;cursor:pointer}
   background:repeating-linear-gradient(92deg,#5a3418 0 6px,#6a3e1d 6px 9px,#4f2d14 9px 17px,#704321 17px 19px),#5a3418;
   box-shadow:inset 0 2px 0 #a8703f,inset 0 -6px 12px #0008,0 30px 40px -10px #000c, 0 0 0 6px #3a200d}
 .tv80 .screen-wrap{background:linear-gradient(145deg,#c9c3b5,#8e887b);padding:16px;border-radius:30px;box-shadow:inset 0 0 0 3px #6d685d,inset 0 8px 20px #0007}
-.tv80 .screen{border-radius:34px/30px;box-shadow:inset 0 0 50px #000;filter:saturate(1.15) sepia(.12)}
-.tv80 .screen video,.tv80 .screen iframe{filter:contrast(1.05) blur(.25px)}
+.tv80 .screen{border-radius:34px/30px;box-shadow:inset 0 0 50px #000}
+.tv80 .screen .fx.calido{background:#ffb35a;mix-blend-mode:soft-light;opacity:.35}
 .tv80 .panel{display:flex;flex-direction:column;align-items:center;gap:16px;padding:8px 0}
 .tv80 .marca{font:700 15px/1 Georgia,serif;letter-spacing:3px;color:#e9c98a;text-shadow:0 1px 0 #2a160a}
 .dial{width:118px;height:118px;border-radius:50%;position:relative;background:radial-gradient(circle,#d7d1c4 0 36%,#2a2622 37% 40%,#c8c1b2 41%);box-shadow:0 4px 8px #0009,inset 0 -3px 6px #0005}
@@ -171,7 +172,52 @@ button{font:inherit;color:inherit;cursor:pointer}
 .cinta .pegatina{position:absolute;right:-4px;top:30px;background:#ffd23f;color:#3a1c00;font:800 9.5px/1.05 var(--sans);padding:4px 7px;transform:rotate(8deg);box-shadow:1px 1px 3px #0008;text-transform:uppercase;text-align:center}
 .cinta .idi{position:absolute;left:6px;top:24px;display:flex;gap:3px}
 .cinta .idi span{background:#000b;color:#fff;font:700 9.5px var(--sans);padding:1px 4px;border-radius:3px}
+.cinta img.car{position:absolute;inset:18px 0 0;width:100%;height:calc(100% - 18px);object-fit:cover;z-index:0}
+.cinta.con-caratula .banda,.cinta.con-caratula .ph{display:none}
+.cinta .tope,.cinta .pegatina,.cinta .idi,.cinta .banda{z-index:1}
 .mostrador{color:var(--mut);font-size:13.5px;text-align:center;max-width:640px}
+
+
+
+/* ===== tele de los 70: plástico naranja space age, sobre pie cromado ===== */
+.room.r70{padding-top:60px;background:
+  radial-gradient(circle at 50px 50px,#f0a23c 0 22px,#c9601a 23px 30px,#7a3a12 31px 36px,transparent 37px) 0 0/100px 100px,
+  radial-gradient(circle at 0 0,#e8c37a 0 14px,transparent 15px) 0 0/100px 100px,#8a4a1a}
+.tv80.tv70{width:min(820px,96vw);border-radius:70px 70px 90px 90px;padding:34px 30px 40px 34px;
+  background:radial-gradient(120% 140% at 30% 20%,#ff9a3c,#e2610e 55%,#a8420a);
+  box-shadow:inset 0 3px 0 #ffd0a0,inset 0 -10px 20px #6a2a0466,0 34px 40px -12px #000c,0 0 0 4px #7a3a12}
+.tv70 .screen-wrap{background:radial-gradient(#f4efe6,#d9d2c4);border-radius:60px;padding:20px;box-shadow:inset 0 0 0 3px #b9b0a0,inset 0 10px 22px #0006}
+.tv70 .screen{border-radius:60px/52px}
+.tv70 .marca{color:#fff3e0;text-shadow:0 1px 0 #7a3a12;font:800 14px/1 var(--sans);letter-spacing:4px}
+.tv70 .rotulo{color:#fff3e0}
+.tv70 .dial{background:radial-gradient(circle,#f4efe6 0 36%,#2a2622 37% 40%,#f4efe6 41%)}
+.tv70 .rejilla{border-radius:40px;background:repeating-radial-gradient(circle,#7a3a12 0 2px,#e2610e 2px 6px);box-shadow:inset 0 0 0 2px #7a3a12}
+.tv70 .botones button{background:linear-gradient(#fff,#d9d2c4);width:auto;min-width:34px;padding:0 6px}
+.room.r70 .mueble{margin-bottom:125px}
+.pie70{position:absolute;left:50%;bottom:-130px;width:220px;height:130px;margin-left:-110px;z-index:-1}
+.pie70::before{content:"";position:absolute;left:50%;top:0;width:26px;height:110px;margin-left:-13px;background:linear-gradient(90deg,#8a8f96,#f4f6f8 45%,#6a6f76)}
+.pie70 i{position:absolute;left:0;right:0;bottom:0;height:26px;border-radius:50%;background:radial-gradient(ellipse at 50% 30%,#f4f6f8,#8a8f96 60%,#4a4f56);box-shadow:0 8px 14px #0008}
+.screen .fx.bn{display:none;background:#808080;mix-blend-mode:saturation;z-index:3}
+.tv.bn .screen .fx.bn{display:block!important}
+
+/* ===== efecto CRT (se puede apagar) ===== */
+.screen .roll{display:none}
+.tv80 .screen .roll{display:block;position:absolute;left:0;right:0;height:28%;top:-30%;z-index:4;pointer-events:none;
+  background:linear-gradient(#fff0,#fff1 45%,#ffffff22 50%,#fff1 55%,#fff0);animation:rodar 8s linear infinite}
+@keyframes rodar{0%{top:-30%}100%{top:105%}}
+.tv80 .screen .fx.parpadeo{background:#000;animation:parpadeo80 .12s steps(2) infinite}
+@keyframes parpadeo80{0%{opacity:0}50%{opacity:.08}}
+.tv80 .screen .fx.salto{background:linear-gradient(transparent 0 38%,#ffffff26 38% 40%,#0000 40% 62%,#00000059 62% 64%,transparent 64%);opacity:0;animation:salto80 9s infinite}
+@keyframes salto80{0%,94%,100%{opacity:0;transform:none}95%{opacity:1;transform:translateY(-6%)}96%{opacity:.7;transform:translateY(8%)}97%{opacity:0}}
+.tv80 .screen .fx.vineta{background:radial-gradient(ellipse at center,transparent 55%,#2a1606aa 100%);mix-blend-mode:multiply}
+.tv90 .screen .roll{display:block;position:absolute;left:0;right:0;bottom:0;height:9%;z-index:4;pointer-events:none;opacity:0;
+  background:repeating-linear-gradient(90deg,#fff0 0 3px,#ffffff55 3px 5px,#fff0 5px 11px),linear-gradient(#fff0,#ffffff30,#fff0);
+  filter:blur(.6px);animation:tracking 13s infinite}
+@keyframes tracking{0%,86%,100%{opacity:0;transform:translateY(0)}88%{opacity:.9;transform:translateY(-10%)}90%{opacity:.5;transform:translateY(-60%)}92%{opacity:.8;transform:translateY(-20%)}94%{opacity:0}}
+
+.tv.sin-crt .screen .fx,.tv.sin-crt .screen .roll{display:none!important}
+.tv.sin-crt .screen{border-radius:8px!important}
+@media (prefers-reduced-motion:reduce){.screen .fx,.screen .roll{animation:none!important}}
 
 @media (max-width:760px){
   .tv80{grid-template-columns:1fr;padding:18px}
@@ -187,6 +233,7 @@ button{font:inherit;color:inherit;cursor:pointer}
 <div class="top">
   <a class="vol" href="index.html">← Catálogo</a>
   <nav class="eras">
+    <a href="#70" data-era="70">📺 La tele de los 70</a>
     <a href="#80" data-era="80">📺 La tele de los 80</a>
     <a href="#90" data-era="90">📺 La tele de los 90</a>
     <a href="#videoclub" data-era="videoclub">📼 Videoclub</a>
@@ -253,31 +300,33 @@ function pantallaHTML() {
       <div class="msg" id="msg"></div>
       <div id="medio"></div>
       <canvas class="ruido"></canvas>
-      <div class="fx scan"></div><div class="fx glass"></div>
+      <div class="roll"></div>
+      <div class="fx bn"></div><div class="fx calido"></div><div class="fx parpadeo"></div><div class="fx salto"></div><div class="fx scan"></div><div class="fx vineta"></div><div class="fx glass"></div>
       <div class="osd" id="osd"></div><div class="osd" id="osd2"></div>
       <div class="apagada" id="apagada"><button id="btn-on">⏻ ENCENDER</button></div>
     </div>`;
 }
 function vistaTele(era, canalInicial) {
   const lista = canales(era);
-  const es80 = era === 80;
+  const es80 = era !== 90;   // teles de dial: 70 y 80
+  const bn = era === 70 && store.get("dda:tele:bn", true);
   T = {era, lista, canal: Math.min(Math.max(canalInicial || store.get("dda:tele:canal" + era, 1), 1), Math.max(lista.length, 1)), on: false, vol: store.get("dda:tele:vol", 0.9), token: 0};
-  app.innerHTML = `<section class="room ${es80 ? "r80" : "r90"}">
+  app.innerHTML = `<section class="room r${era}">
     <div class="mueble">
       ${es80 ? `
-      <div class="tv tv80" id="tv">
-        <div class="antena"><i></i></div><div class="tapete"></div>
+      <div class="tv tv80 ${era === 70 ? "tv70" : ""} ${bn ? "bn" : ""}" id="tv">
+        ${era === 70 ? `<div class="pie70"><i></i></div>` : `<div class="antena"><i></i></div><div class="tapete"></div>`}
         <div class="screen-wrap">${pantallaHTML()}</div>
         <div class="panel">
-          <div class="marca">IBERVISIÓN</div>
+          <div class="marca">${era === 70 ? "ÓRBITA·70" : "IBERVISIÓN"}</div>
           <div class="dial" id="dial">${lista.map((_, i) => { const a = (i / Math.max(lista.length, 1)) * 2 * Math.PI - Math.PI / 2; return `<span class="num" style="transform:translate(${Math.cos(a) * 46 - 4}px,${Math.sin(a) * 46 - 6}px)">${i + 1}</span>`; }).join("")}<div class="perilla" id="perilla" title="Cambiar de canal"></div></div>
           <div class="rotulo">Canal</div>
           <div class="perilla-vol" id="pvol" title="Volumen"></div>
           <div class="rotulo">Volumen</div>
-          <div class="botones"><button id="b-pwr" title="Encender / apagar">I/O</button><button id="b-fs" title="Pantalla completa">⛶</button></div>
+          <div class="botones"><button id="b-pwr" title="Encender / apagar">I/O</button>${era === 70 ? `<button id="b-bn" title="Blanco y negro / color">${bn ? "B/N" : "COLOR"}</button>` : ""}<button id="b-fs" title="Pantalla completa">⛶</button></div>
           <div class="rejilla"></div>
         </div>
-        <div class="patas"><i></i><i></i></div>
+        ${era === 70 ? "" : `<div class="patas"><i></i><i></i></div>`}
       </div>` : `
       <div class="tv90wrap">
         <div class="tv tv90" id="tv">
@@ -302,6 +351,7 @@ function vistaTele(era, canalInicial) {
     <div id="guia"></div>
   </section>`;
   pintarGuia();
+  aplicarCRT();
   $("#btn-on").onclick = encender;
   $("#msg").onclick = () => { if (T.on) { $("#msg").textContent = ""; pausa(); } };
   $("#b-pwr").onclick = () => T.on ? apagar() : encender();
@@ -310,6 +360,7 @@ function vistaTele(era, canalInicial) {
     $("#perilla").onclick = () => cambiar(+1);
     $("#perilla").oncontextmenu = e => { e.preventDefault(); cambiar(-1); };
     $("#pvol").onclick = () => volumen(T.vol >= 1 ? 0.1 : T.vol + 0.15);
+    if ($("#b-bn")) $("#b-bn").onclick = () => { const v = !store.get("dda:tele:bn", true); store.set("dda:tele:bn", v); $("#tv").classList.toggle("bn", v); $("#b-bn").textContent = v ? "B/N" : "COLOR"; };
     girarDial();
   } else {
     $("#b-chp").onclick = () => cambiar(+1); $("#b-chm").onclick = () => cambiar(-1);
@@ -331,10 +382,10 @@ function vistaTele(era, canalInicial) {
 
 function pintarGuia() {
   const g = $("#guia"); if (!g) return;
-  const es80 = T.era === 80;
+  const es80 = T.era !== 90;
   const fecha = new Date();
   if (es80) {
-    g.innerHTML = `<div class="guia80"><h3>PROGRAMACIÓN <small>Los dibujos de los años 80 · ${fecha.toLocaleDateString("es", {weekday: "long", day: "numeric", month: "long"})}</small></h3>
+    g.innerHTML = `<div class="guia80"><h3>PROGRAMACIÓN <small>Los dibujos de los años ${T.era} · ${fecha.toLocaleDateString("es", {weekday: "long", day: "numeric", month: "long"})}</small></h3>
       <div class="cols">${T.lista.map((s, i) => `<div class="prog ${i + 1 === T.canal ? "on" : ""}" data-c="${i + 1}"><b>${i + 1}</b><span>${esc(s.titulo)}<i>${[s.emision || s.anyo, (idiomasDe(s).map(l => IDIOMAS[l] || l).join(", "))].filter(Boolean).map(esc).join(" · ")}</i></span></div>`).join("")}</div></div>`;
   } else {
     g.innerHTML = `<div class="guia90"><div class="cab"><span>P100</span><span>TELETEXTO</span><span>${fecha.toLocaleTimeString("es", {hour: "2-digit", minute: "2-digit"})}</span></div>
@@ -385,7 +436,7 @@ async function sintonizar(n, epForzado) {
   T.canal = n; store.set("dda:tele:canal" + T.era, n);
   history.replaceState(null, "", `#${T.era}/${n}`);
   const s = T.lista[n - 1];
-  if (T.era === 80) girarDial(); else osd90("CH " + String(n).padStart(2, "0"));
+  if (T.era !== 90) girarDial(); else osd90("CH " + String(n).padStart(2, "0"));
   pintarGuia();
   $("#medio").innerHTML = ""; $("#msg").textContent = "";
   ruido(true);
@@ -468,6 +519,10 @@ function pantallaCompleta() {
   if (document.fullscreenElement) document.exitFullscreen(); else tv.requestFullscreen?.().catch(() => {});
 }
 
+/* ---------- efecto CRT ---------- */
+const crtOn = () => store.get("dda:crt:tele", true);
+function aplicarCRT() { const tv = $("#tv"); if (tv) tv.classList.toggle("sin-crt", !crtOn()); }
+
 /* ---------- textos en pantalla ---------- */
 let tOsd = 0, tOsd2 = 0;
 function osd90(txt) {
@@ -477,7 +532,7 @@ function osd90(txt) {
 }
 function titular(s, cap) {
   const o = $("#osd2"); if (!o) return;
-  if (T.era === 80) { o.className = "osd osd80 on"; o.innerHTML = `<small>Canal ${T.canal}</small>${esc(s.titulo)}${cap ? `<br><span style="font-size:.72em">${esc(cap)}</span>` : ""}`; }
+  if (T.era !== 90) { o.className = "osd osd80 on"; o.innerHTML = `<small>Canal ${T.canal}</small>${esc(s.titulo)}${cap ? `<br><span style="font-size:.72em">${esc(cap)}</span>` : ""}`; }
   else { o.className = "osd osd90b on"; o.innerHTML = `${esc(s.titulo.toUpperCase())}${cap ? "<br>" + esc(cap) : ""}`; }
   clearTimeout(tOsd2); tOsd2 = setTimeout(() => o.classList.remove("on"), 5000);
   if ($("#vfd")) vfd(s.titulo.toUpperCase().slice(0, 14));
@@ -488,7 +543,7 @@ function reloj() { clearInterval(tReloj); tReloj = setInterval(() => { if (!$("#
 function vfdTiempo(t) { const h = Math.floor(t / 3600), m = Math.floor(t / 60) % 60, s = Math.floor(t) % 60; vfd(`▶ ${h}:${String(m).padStart(2, "0")}:${String(s).padStart(2, "0")}`); }
 function ahora() {
   const a = $("#ahora"); if (!a) return;
-  if (!T.on || !T.lista.length) { a.innerHTML = `<span>${T.lista.length} canales · pulsa encender o elige un programa en la ${T.era === 80 ? "programación" : "página de teletexto"}.</span>`; return; }
+  if (!T.on || !T.lista.length) { a.innerHTML = `<span>${T.lista.length} canales · pulsa encender o elige un programa en la ${T.era !== 90 ? "programación" : "página de teletexto"}.</span><span class="ctrl"><button id="a-crt">Efecto CRT: ${crtOn() ? "sí" : "no"}</button></span>`; $("#a-crt").onclick = () => { store.set("dda:crt:tele", !crtOn()); aplicarCRT(); ahora(); }; return; }
   const s = T.lista[T.canal - 1];
   const f = s.fuentes[T.fi ?? fuenteDe(s)] || {};
   const otras = s.fuentes.map((x, i) => ({x, i})).filter(o => o.x.tipo !== "youtube-busqueda");
@@ -498,9 +553,11 @@ function ahora() {
       <button id="a-prev">⏮ Cap.</button><button id="a-next">Cap. ⏭</button>
       ${otras.length > 1 ? `<button id="a-ver" title="Cambiar de idioma o de copia">Otra versión</button>` : ""}
       ${T.datos && T.datos.tipo === "archive" ? `<button id="a-cal">Calidad: ${store.get("dda:tele:calidad", "ligera") === "alta" ? "original" : "ligera"}</button>` : ""}
+      <button id="a-crt" title="Efecto de tele de tubo">Efecto CRT: ${crtOn() ? "sí" : "no"}</button>
       <a href="index.html#/serie/${esc(s.id)}/${T.fi ?? 0}">Lista de capítulos</a>
     </span>`;
   $("#a-prev").onclick = capAnterior; $("#a-next").onclick = siguienteCap;
+  $("#a-crt").onclick = () => { store.set("dda:crt:tele", !crtOn()); aplicarCRT(); ahora(); };
   if ($("#a-ver")) $("#a-ver").onclick = () => {
     const pos = otras.findIndex(o => o.i === T.fi); const sig = otras[(pos + 1) % otras.length].i;
     const m = store.get("dda:tele:fuente", {}); m[s.id] = sig; store.set("dda:tele:fuente", m); sintonizar(T.canal);
@@ -524,12 +581,13 @@ function vistaVideoclub() {
           return `<div class="cinta" data-e="${e}" data-c="${i + 1}" title="${esc(s.titulo)}" style="background-color:${color(s.titulo)}${p ? `;background-image:url('${esc(p)}')` : ""}">
             <div class="tope ${cls}"><span>${txt}</span><span>${esc(s.emision || s.anyo || "")}</span></div>
             ${p ? "" : `<div class="ph">${esc(s.titulo)}</div>`}
+            <img class="car" alt="" loading="lazy" src="${esc(s.caratula || "caratulas/" + s.id + ".jpg")}" onload="this.parentNode.classList.add('con-caratula')" onerror="this.remove()">
             <div class="idi">${idiomasDe(s).map(l => `<span>${esc(l.toUpperCase())}</span>`).join("")}</div>
             <div class="pegatina">${sticker}</div>
             <div class="banda">${esc(s.titulo)}</div></div>`;
         }).join("")}</div></div>`;
     }).join("")}
-    <p class="mostrador">Las cintas son las series del catálogo con vídeo que se puede ver aquí. Las que todavía solo tienen una búsqueda pendiente no aparecen.</p>
+    <p class="mostrador">Las cintas son las series del catálogo con vídeo que se puede ver aquí. Para ponerle a una su carátula de verdad, guarda el escaneo como <code>caratulas/ID-de-la-serie.jpg</code> (ver <code>caratulas/LEEME.txt</code>).</p>
   </section>`;
   app.querySelectorAll(".cinta").forEach(c => c.onclick = () => { location.hash = `${c.dataset.e}/${c.dataset.c}/play`; });
 }
@@ -540,7 +598,7 @@ function ruta() {
   document.querySelectorAll(".eras a").forEach(x => x.classList.toggle("on", x.dataset.era === (a || "80")));
   if (T && T.on) apagar();
   if (a === "videoclub") return vistaVideoclub();
-  const era = a === "90" ? 90 : 80;
+  const era = a === "90" ? 90 : a === "70" ? 70 : 80;
   vistaTele(era, b ? +b : null);
   if (c === "play") encender();
 }
@@ -554,6 +612,7 @@ document.addEventListener("keydown", e => {
   else if (k === "ArrowLeft") capAnterior();
   else if (k === " ") { e.preventDefault(); T.on ? pausa() : encender(); }
   else if (k === "f" || k === "F") pantallaCompleta();
+  else if (k === "c" || k === "C") { store.set("dda:crt:tele", !crtOn()); aplicarCRT(); ahora(); }
   else if (k === "+") volumen(T.vol + 0.1);
   else if (k === "-") volumen(T.vol - 0.1);
   else if (/^[1-9]$/.test(k) && T.on && +k <= T.lista.length) sintonizar(+k);

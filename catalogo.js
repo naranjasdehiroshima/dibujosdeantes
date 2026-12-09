@@ -84,6 +84,18 @@ window.CATALOGO = [
           "bola-de-drac-aventura-mistica-1988-aleitorrent",
           "bola-de-drac-z-garlick-junior-immortal-1989-aleitorrent-micro-hd-720p"
         ]
+      },
+      {
+        nombre: "Doblaje latino (por sagas)",
+        idioma: ["es-419"], soporte: "Web", calidad: "291 capítulos",
+        tipo: "archive", ids: [
+          "dragon-ball-z-los-saiyajin-del-espacio",
+          "dragon-ball-z-091-namek",
+          "dragon-ball-z-el-regreso-de-garlick-jr",
+          "dragon-ball-z-137-saga-de-los-androides",
+          "dragon-ball-z-193-saga-de-cell",
+          "dragon-ball-z-majin-buu"
+        ]
       }
     ]
   },
@@ -112,6 +124,19 @@ window.CATALOGO = [
         nombre: "DVD en català",
         idioma: ["ca"], soporte: "DVD",
         tipo: "archive", ids: ["bola_de_drac_catala_dvd"]
+      },
+      {
+        nombre: "Doblaje latino (por sagas)",
+        idioma: ["es-419"], soporte: "Web", calidad: "153 capítulos",
+        tipo: "archive", ids: [
+          "dragon-ball-saga-en-busca-de-las-7-esferas-del-dragon",
+          "dragon-ball-el-gran-torneo-de-las-artes-marciales",
+          "dragon-ball-el-ejercito-de-la-patrulla-roja",
+          "dragon-ball-saga-de-uranai-baba",
+          "dragon-ball-22-torneo-de-las-artes-marciales",
+          "dragon-ball-saga-de-piccolo-daimao",
+          "dragon-ball-23-torneo-de-las-artes-marciales"
+        ]
       }
     ]
   },
@@ -129,6 +154,7 @@ window.CATALOGO = [
   },
   {
     id: "willy-fog",
+    portada: "https://i.ytimg.com/vi/GJUnJcKjeyA/hqdefault.jpg",
     emision: 1984,
     titulo: "La vuelta al mundo de Willy Fog",
     original: "La volta al món de Willy Fog",
@@ -139,14 +165,14 @@ window.CATALOGO = [
     sinopsis: "Phileas Fog, convertido en león, apuesta que dará la vuelta al mundo en ochenta días, con Rigodón, Tico y Romy, y con Transfer siempre detrás.",
     fuentes: [
       {
+        nombre: "Castellano (serie completa)",
+        idioma: ["es"], soporte: "Web", calidad: "26 capítulos",
+        tipo: "youtube-lista", id: "PL82F9AECFA0523F53"
+      },
+      {
         nombre: "Doblatge català (Circuit Català de TVE-2, 1988)",
         idioma: ["ca"], soporte: "TV",
         tipo: "archive", ids: ["la-vuelta-al-mundo-de-willy-fog-la-volta-al-mon-de-willy-fog-catala"]
-      },
-      {
-        nombre: "Castellano — buscar en YouTube (canal oficial BRB)",
-        idioma: ["es"], soporte: "Web",
-        tipo: "youtube-busqueda", q: "La vuelta al mundo de Willy Fog capítulo completo"
       }
     ]
   },
@@ -186,6 +212,7 @@ window.CATALOGO = [
   },
   {
     id: "dartacan",
+    portada: "https://i.ytimg.com/vi/J9jaLvw6QiM/hqdefault.jpg",
     emision: 1982,
     titulo: "D'Artacán y los tres mosqueperros",
     anyo: 1981,
@@ -226,6 +253,7 @@ window.CATALOGO = [
   },
   {
     id: "erase-una-vez-la-vida",
+    portada: "https://i.ytimg.com/vi/nLDEiaAyPpA/hqdefault.jpg",
     emision: 1988,
     titulo: "Érase una vez… la vida",
     original: "Il était une fois… la vie",
@@ -235,6 +263,11 @@ window.CATALOGO = [
     episodios: 26,
     sinopsis: "El Maestro y sus glóbulos explican cómo funciona el cuerpo humano por dentro.",
     fuentes: [
+      {
+        nombre: "Serie completa en HD (YouTube)",
+        idioma: ["es"], soporte: "Web", calidad: "1080p, 26 capítulos",
+        tipo: "youtube-lista", id: "PLbBEI8QS_lSD-tTrgx5ZR7-vIaoiOCU8D"
+      },
       {
         nombre: "Imagen de DVD (ISO)",
         idioma: ["es"], soporte: "DVD",
@@ -283,7 +316,218 @@ window.CATALOGO = [
     ]
   },
   {
+    id: "donkey-kong-country",
+    emision: 1997,
+    titulo: "El país de Donkey Kong",
+    original: "Donkey Kong Country",
+    anyo: 1997,
+    pais: "Canadá · Francia",
+    estudio: "Mainframe Entertainment / Medialab",
+    sinopsis: "Una de las primeras series hechas enteras por ordenador: Donkey Kong, Diddy y compañía protegen el coco de cristal de la isla Kongo.",
+    fuentes: [
+      { nombre: "Doblaje latino (todos los episodios)", idioma: ["es-419"], soporte: "Web", calidad: "HD", tipo: "archive", ids: ["el-pais-de-donkey-kong-espanol-latino"] }
+    ]
+  },
+  {
+    id: "droids",
+    emision: 1987,
+    portada: "https://i.ytimg.com/vi/j5cXOxnAPKk/hqdefault.jpg",
+    titulo: "Star Wars: Droids",
+    original: "Star Wars: Droids – The Adventures of R2-D2 and C-3PO",
+    anyo: 1985,
+    pais: "Estados Unidos · Canadá",
+    estudio: "Nelvana / Lucasfilm",
+    sinopsis: "R2-D2 y C-3PO, antes de La guerra de las galaxias, pasando de amo en amo y de lío en lío por la galaxia.",
+    fuentes: [
+      { nombre: "Serie completa en español", idioma: ["es"], soporte: "Web", calidad: "14 capítulos", tipo: "youtube-lista", id: "PL0sMLIJ23m1qlQg1Kj8BtiSMPPjy1F0w5" }
+    ]
+  },
+  {
+    id: "planeta-imaginario",
+    emision: 1983,
+    portada: "https://i.ytimg.com/vi/jimm-MiIDVQ/hqdefault.jpg",
+    titulo: "Planeta Imaginario",
+    anyo: 1983,
+    pais: "España",
+    estudio: "TVE",
+    sinopsis: "Programa infantil de TVE: marionetas, cuentos y dibujos animados, todo en un planeta de fantasía.",
+    fuentes: [
+      { nombre: "Programas completos", idioma: ["es"], soporte: "TV", calidad: "79 programas", tipo: "youtube-lista", id: "PLaCQxemyt61FTlznc2LDf8cGwFbIP-w1z" }
+    ]
+  },
+  {
+    id: "bola-de-cristal",
+    emision: 1984,
+    portada: "https://i.ytimg.com/vi/ljuk2pL6I-s/hqdefault.jpg",
+    titulo: "La Bola de Cristal",
+    anyo: 1984,
+    pais: "España",
+    estudio: "TVE",
+    sinopsis: "El programa de los sábados por la mañana de TVE con Alaska, los Electroduendes, la Bruja Avería y los dibujos de la época.",
+    fuentes: [
+      { nombre: "Programas completos", idioma: ["es"], soporte: "TV", calidad: "62 programas", tipo: "youtube-lista", id: "PLaCQxemyt61GJYcuGx89MavkcY9JSWFkL" }
+    ]
+  },
+  {
+    "id": "popeye",
+    "emision": 1985,
+    "portada": "https://i.ytimg.com/vi/nJGkP0IR21U/hqdefault.jpg",
+    "titulo": "Popeye, el mariner",
+    "original": "Popeye the Sailor / The All New Popeye Hour",
+    "anyo": 1978,
+    "pais": "Estados Unidos",
+    "estudio": "Hanna-Barbera / King Features",
+    "sinopsis": "El mariner dels espinacs contra en Brutus, amb l'Olivia sempre al mig. Inclou també El nou show de Popeye.",
+    "fuentes": [
+      {
+        "nombre": "Doblatge TV3 (YouTube · Dibuixos animats en català)",
+        "idioma": [
+          "ca"
+        ],
+        "soporte": "TV",
+        "calidad": "27 capítols",
+        "tipo": "youtube-lista",
+        "id": "PLXWihA2RDyZ9JUE6vBxTp1qRNJocsjbxq"
+      }
+    ]
+  },
+  {
+    "id": "kidd-video",
+    "emision": 1988,
+    "portada": "https://i.ytimg.com/vi/PFq_9AFzuEM/hqdefault.jpg",
+    "titulo": "Kidd Video",
+    "original": "Kidd Video",
+    "anyo": 1984,
+    "pais": "Estados Unidos · França",
+    "estudio": "DIC / Saban",
+    "sinopsis": "Un grup de rock xaval atrapat en un món de dibuixos animats, perseguit pel Mestre del Sò.",
+    "fuentes": [
+      {
+        "nombre": "Doblatge TV3 (YouTube · Dibuixos animats en català)",
+        "idioma": [
+          "ca"
+        ],
+        "soporte": "TV",
+        "tipo": "youtube-lista",
+        "id": "PLXWihA2RDyZ_ma8ogFnBNugDvhxR4RNWU"
+      }
+    ]
+  },
+  {
+    "id": "archie-sabrina",
+    "emision": 1987,
+    "portada": "https://i.ytimg.com/vi/FhpTOfsraBM/hqdefault.jpg",
+    "titulo": "Archie i Sabrina",
+    "original": "The New Archie and Sabrina Hour",
+    "anyo": 1977,
+    "pais": "Estados Unidos",
+    "estudio": "Filmation",
+    "sinopsis": "L'Archie i la seva colla de Riverdale, i la Sabrina, l'aprenenta de bruixa.",
+    "fuentes": [
+      {
+        "nombre": "Doblatge TV3 (YouTube · Dibuixos animats en català)",
+        "idioma": [
+          "ca"
+        ],
+        "soporte": "TV",
+        "tipo": "youtube-lista",
+        "id": "PLXWihA2RDyZ-sopxFBbf9Uke8g29idpRu"
+      }
+    ]
+  },
+  {
+    "id": "bob-manetes",
+    "emision": 1999,
+    "portada": "https://i.ytimg.com/vi/657SB8Owgw4/hqdefault.jpg",
+    "titulo": "Bob, el manetes",
+    "original": "Bob the Builder",
+    "anyo": 1998,
+    "pais": "Regne Unit",
+    "estudio": "HIT Entertainment",
+    "sinopsis": "En Bob i les seves màquines, que parlen, ho arreglen tot: «Ho podem fer? Sí, sí que podem!».",
+    "fuentes": [
+      {
+        "nombre": "Doblatge TV3 (YouTube · Dibuixos animats en català)",
+        "idioma": [
+          "ca"
+        ],
+        "soporte": "TV",
+        "calidad": "5 capítols",
+        "tipo": "youtube-lista",
+        "id": "PLXWihA2RDyZ8hkABU7MOK9GtIFxElJDZS"
+      }
+    ]
+  },
+  {
+    "id": "teletubbies",
+    "emision": 1999,
+    "portada": "https://i.ytimg.com/vi/Hr6NrShnA8A/hqdefault.jpg",
+    "titulo": "Els Teletubbies",
+    "original": "Teletubbies",
+    "anyo": 1997,
+    "pais": "Regne Unit",
+    "estudio": "Ragdoll / BBC",
+    "sinopsis": "En Tinky Winky, la Dipsy, la Laa-Laa i en Po, al seu turó de gespa amb el sol que riu.",
+    "fuentes": [
+      {
+        "nombre": "Doblatge TV3 (YouTube · Dibuixos animats en català)",
+        "idioma": [
+          "ca"
+        ],
+        "soporte": "TV",
+        "calidad": "5 capítols",
+        "tipo": "youtube-lista",
+        "id": "PLXWihA2RDyZ8r-CY6piNg2jFdJrmmAVLP"
+      }
+    ]
+  },
+  {
+    id: "looney-tunes",
+    emision: 1970,
+    portada: "https://i.ytimg.com/vi/np1q0zcLfEY/hqdefault.jpg",
+    titulo: "Fantasías animadas de ayer y hoy",
+    original: "Looney Tunes / Merrie Melodies",
+    anyo: 1940,
+    pais: "Estados Unidos",
+    estudio: "Warner Bros. Cartoons",
+    sinopsis: "Los cortos clásicos de Bugs Bunny, el Pato Lucas, Porky, Silvestre y Piolín, el Coyote y el Correcaminos.",
+    fuentes: [
+      { nombre: "Cortos clásicos (doblaje mexicano de época)", idioma: ["es-419"], soporte: "TV", calidad: "261 cortos", tipo: "youtube-lista", id: "PL3361Cbq_LMymyrjnZmC0ris9tNiVhX8d" }
+    ]
+  },
+  {
+    id: "fraggle-rock",
+    emision: 1984,
+    portada: "https://i.ytimg.com/vi/9mQ_Im0MBlg/hqdefault.jpg",
+    titulo: "Fraggle Rock",
+    original: "Fraggle Rock",
+    anyo: 1983,
+    pais: "Canadá · Reino Unido · Estados Unidos",
+    estudio: "Jim Henson Company",
+    sinopsis: "Los Fraggles viven en sus cuevas cantando y jugando, entre los Curris, que no paran de construir, y los Gorgs, los gigantes de arriba. Las marionetas de Jim Henson.",
+    fuentes: [
+      { nombre: "Serie completa en castellano", idioma: ["es"], soporte: "TV", calidad: "35 capítulos", tipo: "youtube-lista", id: "PLyq8RHRc3jNgMVBPL8UMnczVVLD1d00Tl" }
+    ]
+  },
+  {
+    id: "muppet-babies",
+    emision: 1987,
+    portada: "https://i.ytimg.com/vi/A-ebuKINMPE/hqdefault.jpg",
+    titulo: "Los Pequeños Muppets",
+    original: "Jim Henson's Muppet Babies",
+    anyo: 1984,
+    pais: "Estados Unidos",
+    estudio: "Marvel Productions / Jim Henson Productions",
+    sinopsis: "Kermit, Piggy, Fozzie, Gonzo y compañía de bebés, en la habitación de juegos de la Niñera, donde cualquier cosa se convierte en aventura gracias a la imaginación.",
+    fuentes: [
+      { nombre: "Temporadas 1–8", idioma: ["es", "en"], soporte: "TV", calidad: "106 vídeos",
+        nota: "La lista mezcla capítulos en español y en inglés.",
+        tipo: "youtube-lista", id: "PL66uFhLFcmNLHZ7vkU1boFnMUi-QuB4ju" }
+    ]
+  },
+  {
     id: "musculman",
+    portada: "https://i.ytimg.com/vi/G4tyZLo06Zw/hqdefault.jpg",
     emision: 1991,
     titulo: "Musculman",
     original: "Kinnikuman",
@@ -313,6 +557,7 @@ window.CATALOGO = [
   },
   {
     id: "bola-de-dan",
+    portada: "https://i.ytimg.com/vi/keG0FeVTVaQ/hqdefault.jpg",
     emision: 1993,
     titulo: "Bola de Dan",
     original: "Honō no Tōkyūji: Dodge Danpei",
@@ -342,7 +587,8 @@ window.CATALOGO = [
   /* ---- Añadidas desde la lista (búsqueda automática revisada) ---- */
   {
     "id": "heidi",
-    "emision": 1980,
+    "portada": "https://i.ytimg.com/vi/K-_frOldgTs/hqdefault.jpg",
+    "emision": 1975,
     "titulo": "Heidi",
     "original": "Arupusu no Shōjo Haiji",
     "anyo": 1974,
@@ -381,7 +627,8 @@ window.CATALOGO = [
   },
   {
     "id": "marco",
-    "emision": 1980,
+    "portada": "https://i.ytimg.com/vi/PJW0R5Boo1E/hqdefault.jpg",
+    "emision": 1977,
     "titulo": "Marco",
     "original": "Haha wo Tazunete Sanzenri",
     "anyo": 1976,
@@ -399,6 +646,7 @@ window.CATALOGO = [
   },
   {
     "id": "candy-candy",
+    "portada": "https://i.ytimg.com/vi/XfRi_l-n838/hqdefault.jpg",
     "emision": 1984,
     "titulo": "Candy Candy",
     "anyo": 1976,
@@ -416,6 +664,7 @@ window.CATALOGO = [
   },
   {
     "id": "perro-de-flandes",
+    "portada": "https://i.ytimg.com/vi/aYO8nWV7n70/hqdefault.jpg",
     "emision": 1984,
     "titulo": "El perro de Flandes",
     "original": "Furandāsu no Inu",
@@ -465,6 +714,7 @@ window.CATALOGO = [
   },
   {
     "id": "familia-robinson",
+    "portada": "https://i.ytimg.com/vi/EmCBrpwgAiA/hqdefault.jpg",
     "emision": 1983,
     "titulo": "La familia Robinson",
     "original": "Kazoku Robinson Hyōryūki: Fushigi na Shima no Furōne",
@@ -483,7 +733,7 @@ window.CATALOGO = [
   },
   {
     "id": "vicky-el-vikingo",
-    "emision": 1980,
+    "emision": 1977,
     "titulo": "Vicky el vikingo",
     "original": "Vicky the Viking",
     "anyo": 1974,
@@ -504,6 +754,7 @@ window.CATALOGO = [
   },
   {
     "id": "bosque-de-tallac",
+    "portada": "https://i.ytimg.com/vi/Asptr3XBwb4/hqdefault.jpg",
     "emision": 1983,
     "titulo": "El bosque de Tallac",
     "original": "Seton Dōbutsuki Kuma no Ko Jacky",
@@ -522,7 +773,8 @@ window.CATALOGO = [
   },
   {
     "id": "abeja-maya",
-    "emision": 1980,
+    "portada": "https://i.ytimg.com/vi/Zaku2z-zmUc/hqdefault.jpg",
+    "emision": 1978,
     "titulo": "La abeja Maya",
     "original": "Mitsubachi Māya no Bōken",
     "anyo": 1975,
@@ -540,6 +792,7 @@ window.CATALOGO = [
   },
   {
     "id": "sherlock-holmes",
+    "portada": "https://i.ytimg.com/vi/2HDDvei0RSA/hqdefault.jpg",
     "emision": 1985,
     "titulo": "Sherlock Holmes",
     "original": "Meitantei Holmes",
@@ -559,6 +812,7 @@ window.CATALOGO = [
   },
   {
     "id": "ulises-31",
+    "portada": "https://i.ytimg.com/vi/fns5R61QhhI/hqdefault.jpg",
     "emision": 1982,
     "titulo": "Ulises 31",
     "original": "Ulysse 31",
@@ -599,7 +853,7 @@ window.CATALOGO = [
   },
   {
     "id": "mazinger-z",
-    "emision": 1980,
+    "emision": 1978,
     "titulo": "Mazinger Z",
     "anyo": 1972,
     "fuentes": [
@@ -637,6 +891,15 @@ window.CATALOGO = [
     "anyo": 1986,
     "fuentes": [
       {
+        "nombre": "Doblaje de España (YouTube · Janis Vitals)",
+        "idioma": ["es"],
+        "soporte": "Web",
+        "calidad": "37 vídeos",
+        "nota": "Lista encontrada en YouTube: comprueba que sea el doblaje de España.",
+        "tipo": "youtube-lista",
+        "id": "PLWRT-vhbC1Cxpp--NRZ3_LToVY3qqWRBm"
+      },
+      {
         "nombre": "Memorial box",
         "idioma": [
           "es"
@@ -651,6 +914,7 @@ window.CATALOGO = [
   },
   {
     "id": "campeones",
+    "portada": "https://i.ytimg.com/vi/Rd0jtrc3Ml8/hqdefault.jpg",
     "emision": 1990,
     "titulo": "Campeones (Oliver y Benji)",
     "original": "Captain Tsubasa",
@@ -758,6 +1022,7 @@ window.CATALOGO = [
   },
   {
     "id": "fly-dragon-quest",
+    "portada": "https://i.ytimg.com/vi/WzCvUhd2uMo/hqdefault.jpg",
     "emision": 1993,
     "titulo": "Fly",
     "original": "Dragon Quest: Dai no Daibōken",
@@ -776,6 +1041,7 @@ window.CATALOGO = [
   },
   {
     "id": "bateadores",
+    "portada": "https://i.ytimg.com/vi/YisLh_LQ7Cs/hqdefault.jpg",
     "emision": 1990,
     "titulo": "Bateadores",
     "original": "Touch",
@@ -794,6 +1060,7 @@ window.CATALOGO = [
   },
   {
     "id": "tom-sawyer",
+    "portada": "https://i.ytimg.com/vi/W2jTEQHMigw/hqdefault.jpg",
     "emision": 1983,
     "titulo": "Las aventuras de Tom Sawyer",
     "original": "Tom Sawyer no Bōken",
@@ -843,6 +1110,7 @@ window.CATALOGO = [
   },
   {
     "id": "llamada-de-los-gnomos",
+    "portada": "https://i.ytimg.com/vi/Pout87J3J_c/hqdefault.jpg",
     "emision": 1987,
     "titulo": "La llamada de los gnomos",
     "anyo": 1987,
@@ -860,6 +1128,7 @@ window.CATALOGO = [
   },
   {
     "id": "fruittis",
+    "portada": "https://i.ytimg.com/vi/pXz8ne_VArs/hqdefault.jpg",
     "emision": 1990,
     "titulo": "Los Fruittis",
     "anyo": 1990,
@@ -908,10 +1177,12 @@ window.CATALOGO = [
   },
   {
     "id": "mofli",
+    "portada": "https://i.ytimg.com/vi/OudbZHQgL04/hqdefault.jpg",
     "emision": 1987,
     "titulo": "Mofli, el último koala",
     "anyo": 1987,
     "fuentes": [
+      {"nombre": "Doblatge TV3 (YouTube · Dibuixos animats en català)", "idioma": ["ca"], "soporte": "TV", "tipo": "youtube-lista", "id": "PLXWihA2RDyZ-5YMxolenQVPBqEiWpBubJ"},
       {
         "nombre": "Buscar en YouTube",
         "idioma": [
@@ -945,6 +1216,7 @@ window.CATALOGO = [
   },
   {
     "id": "snorkels",
+    "portada": "https://i.ytimg.com/vi/nrFtfJF5fnU/hqdefault.jpg",
     "emision": 1986,
     "titulo": "Los Snorkels",
     "original": "Snorks",
@@ -963,6 +1235,7 @@ window.CATALOGO = [
   },
   {
     "id": "pitufos",
+    "portada": "https://i.ytimg.com/vi/ygjV8w-v3nM/hqdefault.jpg",
     "emision": 1983,
     "titulo": "Los Pitufos",
     "original": "The Smurfs",
@@ -981,11 +1254,14 @@ window.CATALOGO = [
   },
   {
     "id": "diminutos",
+    "portada": "https://i.ytimg.com/vi/lPHVQGZX54w/hqdefault.jpg",
+    "portada": "https://i.ytimg.com/vi/lPHVQGZX54w/hqdefault.jpg",
     "emision": 1985,
     "titulo": "Los diminutos",
     "original": "Les Minipouss",
     "anyo": 1983,
     "fuentes": [
+      {"nombre": "Serie completa", "idioma": ["es"], "soporte": "Web", "calidad": "29 capítulos", "tipo": "youtube-lista", "id": "PLx5yOvA8qMRWVlvCjkWrJkAuzb9J-OVts"},
       {
         "nombre": "Buscar en YouTube",
         "idioma": [
@@ -999,6 +1275,7 @@ window.CATALOGO = [
   },
   {
     "id": "inspector-gadget",
+    "portada": "https://i.ytimg.com/vi/RNG0f8t7VB0/hqdefault.jpg",
     "emision": 1985,
     "titulo": "Inspector Gadget",
     "anyo": 1983,
@@ -1016,11 +1293,19 @@ window.CATALOGO = [
   },
   {
     "id": "erase-hombre",
-    "emision": 1980,
+    "emision": 1979,
     "titulo": "Érase una vez... el hombre",
     "original": "Il était une fois... l'homme",
     "anyo": 1978,
     "fuentes": [
+      {
+        "nombre": "Serie completa (YouTube · Voltioman)",
+        "idioma": ["es"],
+        "soporte": "Web",
+        "calidad": "26 capítulos",
+        "tipo": "youtube-lista",
+        "id": "PLVj8WRimQ8BlziON27ahtj879pEl0GvJc"
+      },
       {
         "nombre": "Castellano",
         "idioma": [
@@ -1032,21 +1317,12 @@ window.CATALOGO = [
         "ids": [
           "EraseUnaVezElHombre25LosANosLocos720p"
         ]
-      },
-      {
-        "nombre": "🎬 SERIE COMPLETA 🇪🇸 │ Erase Una Vez El Hombre (castellano) (YouTube · EL RINCÓN DE LAS CURIOSIDADES)",
-        "idioma": [
-          "es"
-        ],
-        "soporte": "Web",
-        "nota": "Lista encontrada automáticamente en YouTube: comprueba que sea el doblaje que recuerdas.",
-        "tipo": "youtube-lista",
-        "id": "PLyq8RHRc3jNjLVazCX1Vdn4LPlU5jeTKq"
       }
     ]
   },
   {
     "id": "erase-espacio",
+    "portada": "https://i.ytimg.com/vi/OcFAYKxK_eI/hqdefault.jpg",
     "emision": 1983,
     "titulo": "Érase una vez... el espacio",
     "original": "Il était une fois... l'espace",
@@ -1070,6 +1346,8 @@ window.CATALOGO = [
     "original": "The Pink Panther",
     "anyo": 1969,
     "fuentes": [
+      {"nombre": "Cortos clásicos (canal oficial, casi sin diálogos)", "idioma": ["en"], "soporte": "Web", "calidad": "130 cortos", "tipo": "youtube-lista", "id": "PLtS1NoNTpe8Do7Ug93s_YAH92VXXsX5iU"},
+      {"nombre": "The Pink Panther Show (canal oficial)", "idioma": ["en"], "soporte": "Web", "calidad": "59 vídeos", "tipo": "youtube-lista", "id": "PLtS1NoNTpe8Cm_dgGZMe5hAUpPCemj1Uz"},
       {
         "nombre": "Castellano",
         "idioma": [
@@ -1095,6 +1373,7 @@ window.CATALOGO = [
   },
   {
     "id": "garfield",
+    "portada": "https://i.ytimg.com/vi/UDuqXbunCvc/hqdefault.jpg",
     "emision": 1991,
     "titulo": "Garfield y sus amigos",
     "original": "Garfield and Friends",
@@ -1146,11 +1425,13 @@ window.CATALOGO = [
   },
   {
     "id": "he-man",
+    "portada": "https://i.ytimg.com/vi/anrLcTAhX_8/hqdefault.jpg",
     "emision": 1985,
     "titulo": "He-Man y los Masters del Universo",
     "original": "He-Man and the Masters of the Universe",
     "anyo": 1983,
     "fuentes": [
+      {"nombre": "Doblatge TV3 (YouTube · Dibuixos animats en català)", "idioma": ["ca"], "soporte": "TV", "calidad": "2 capítols", "tipo": "youtube-lista", "id": "PLXWihA2RDyZ8FwjCLXGpi3gl1HgHmKOUQ"},
       {
         "nombre": "Buscar en YouTube",
         "idioma": [
@@ -1164,6 +1445,7 @@ window.CATALOGO = [
   },
   {
     "id": "she-ra",
+    "portada": "https://i.ytimg.com/vi/TUyAP5KJfa8/hqdefault.jpg",
     "emision": 1987,
     "titulo": "She-Ra, la princesa del poder",
     "original": "She-Ra: Princess of Power",
@@ -1183,6 +1465,7 @@ window.CATALOGO = [
   },
   {
     "id": "transformers",
+    "portada": "https://i.ytimg.com/vi/0-zJ8YshshE/hqdefault.jpg",
     "emision": 1986,
     "titulo": "Transformers",
     "original": "The Transformers",
@@ -1201,6 +1484,7 @@ window.CATALOGO = [
   },
   {
     "id": "gi-joe",
+    "portada": "https://i.ytimg.com/vi/Xw1NtW8BX2g/hqdefault.jpg",
     "emision": 1987,
     "titulo": "G.I. Joe",
     "original": "G.I. Joe: A Real American Hero",
@@ -1240,6 +1524,7 @@ window.CATALOGO = [
   },
   {
     "id": "motorratones",
+    "portada": "https://i.ytimg.com/vi/lFoAAStgMXo/hqdefault.jpg",
     "emision": 1994,
     "titulo": "Los motorratones de Marte",
     "original": "Biker Mice from Mars",
@@ -1278,6 +1563,7 @@ window.CATALOGO = [
   },
   {
     "id": "osos-amorosos",
+    "portada": "https://i.ytimg.com/vi/7O67y8LetCQ/hqdefault.jpg",
     "emision": 1987,
     "titulo": "Los osos amorosos",
     "original": "The Care Bears",
@@ -1296,6 +1582,7 @@ window.CATALOGO = [
   },
   {
     "id": "ewoks",
+    "portada": "https://i.ytimg.com/vi/ebEcAHGkzlI/hqdefault.jpg",
     "emision": 1987,
     "titulo": "Los Ewoks",
     "original": "Ewoks",
@@ -1314,6 +1601,7 @@ window.CATALOGO = [
   },
   {
     "id": "tiny-toons",
+    "portada": "https://i.ytimg.com/vi/fRVSJHgex5w/hqdefault.jpg",
     "emision": 1992,
     "titulo": "Tiny Toons",
     "original": "Tiny Toon Adventures",
@@ -1332,6 +1620,7 @@ window.CATALOGO = [
   },
   {
     "id": "animaniacs",
+    "portada": "https://i.ytimg.com/vi/Cat8VQcvUkw/hqdefault.jpg",
     "emision": 1995,
     "titulo": "Animaniacs",
     "anyo": 1993,
@@ -1349,6 +1638,7 @@ window.CATALOGO = [
   },
   {
     "id": "batman-tas",
+    "portada": "https://i.ytimg.com/vi/X9BO258_Vts/hqdefault.jpg",
     "emision": 1993,
     "titulo": "Batman: la serie animada",
     "original": "Batman: The Animated Series",
@@ -1367,6 +1657,7 @@ window.CATALOGO = [
   },
   {
     "id": "x-men",
+    "portada": "https://i.ytimg.com/vi/cSknusmThnA/hqdefault.jpg",
     "emision": 1994,
     "titulo": "X-Men",
     "original": "X-Men: The Animated Series",
@@ -1385,6 +1676,7 @@ window.CATALOGO = [
   },
   {
     "id": "dexter",
+    "portada": "https://i.ytimg.com/vi/9dphyrr0rBY/hqdefault.jpg",
     "emision": 1998,
     "titulo": "El laboratorio de Dexter",
     "original": "Dexter's Laboratory",
@@ -1440,6 +1732,7 @@ window.CATALOGO = [
   },
   {
     "id": "pac-man",
+    "portada": "https://i.ytimg.com/vi/2ghNtV6JOyw/hqdefault.jpg",
     "emision": 1985,
     "titulo": "Pac-Man",
     "anyo": 1982,
@@ -1478,6 +1771,7 @@ window.CATALOGO = [
   },
   {
     "id": "rei-artur",
+    "portada": "https://i.ytimg.com/vi/FmCTa-Hu_FY/hqdefault.jpg",
     "emision": 1985,
     "titulo": "El rei Artur",
     "original": "Entaku no Kishi Monogatari: Moero Arthur",
@@ -1496,6 +1790,7 @@ window.CATALOGO = [
   },
   {
     "id": "simbad",
+    "portada": "https://i.ytimg.com/vi/3T5RcakdDeQ/hqdefault.jpg",
     "emision": 1985,
     "titulo": "Simbad",
     "original": "Arabian Nights: Sinbad no Bōken",
@@ -1514,6 +1809,7 @@ window.CATALOGO = [
   },
   {
     "id": "osset-faluc",
+    "portada": "https://i.ytimg.com/vi/DLksm5Qj-gE/hqdefault.jpg",
     "emision": 1985,
     "titulo": "L'osset Faluc",
     "original": "Miś Uszatek",
@@ -1532,11 +1828,13 @@ window.CATALOGO = [
   },
   {
     "id": "bobobobs",
+    "portada": "https://i.ytimg.com/vi/hg1iZ0BMFok/hqdefault.jpg",
     "emision": 1988,
     "titulo": "Els Bobobobs",
     "original": "Bobobobs",
     "anyo": 1988,
     "fuentes": [
+      {"nombre": "Doblatge TV3 (YouTube · Dibuixos animats en català)", "idioma": ["ca"], "soporte": "TV", "calidad": "4 capítols", "tipo": "youtube-lista", "id": "PLXWihA2RDyZ86SeDn-h-tS5P6Exc8wWk7"},
       {
         "nombre": "Cercar a YouTube",
         "idioma": [
@@ -1550,6 +1848,7 @@ window.CATALOGO = [
   },
   {
     "id": "magic-brufi",
+    "portada": "https://i.ytimg.com/vi/l3M2IpceQ3s/hqdefault.jpg",
     "emision": 1986,
     "titulo": "El món màgic del màgic Brufi",
     "anyo": 1984,
@@ -1602,6 +1901,7 @@ window.CATALOGO = [
   },
   {
     "id": "memole",
+    "portada": "https://i.ytimg.com/vi/JTxf3N4_FTo/hqdefault.jpg",
     "emision": 1987,
     "titulo": "La petita Memole",
     "original": "Tongari Bōshi no Memoru",
@@ -1620,6 +1920,7 @@ window.CATALOGO = [
   },
   {
     "id": "polon",
+    "portada": "https://i.ytimg.com/vi/eVGpjo4Zgx8/hqdefault.jpg",
     "emision": 1986,
     "titulo": "La petita Polon",
     "original": "Ochamegami Monogatari: Korokoro Poron",
@@ -1655,6 +1956,7 @@ window.CATALOGO = [
   },
   {
     "id": "llibre-selva",
+    "portada": "https://i.ytimg.com/vi/ivKAgSVMvrI/hqdefault.jpg",
     "emision": 1990,
     "titulo": "El llibre de la selva",
     "original": "Janguru Bukku Shōnen Mowgli",
@@ -1673,6 +1975,7 @@ window.CATALOGO = [
   },
   {
     "id": "doraemon",
+    "portada": "https://i.ytimg.com/vi/J0hpKUZlqj8/hqdefault.jpg",
     "emision": 1994,
     "titulo": "Doraemon",
     "anyo": 1979,
@@ -1696,7 +1999,8 @@ window.CATALOGO = [
         "nota": "Lista encontrada automáticamente en YouTube: comprueba que sea el doblaje que recuerdas.",
         "tipo": "youtube-lista",
         "id": "PLhpZujA6kzEfrtn_AstRBA381QpiMl53S"
-      }
+      },
+      {"nombre": "Doblatge TV3 (YouTube · Dibuixos animats en català)", "idioma": ["ca"], "soporte": "TV", "calidad": "17 capítols", "tipo": "youtube-lista", "id": "PLXWihA2RDyZ90Wm_-4w-CU-yW7v9vqRHM"}
     ]
   },
   {
@@ -1743,6 +2047,7 @@ window.CATALOGO = [
   },
   {
     "id": "diari-escolar",
+    "portada": "https://i.ytimg.com/vi/QHNZBf4HCQA/hqdefault.jpg",
     "emision": 1991,
     "titulo": "Diari d'un escolar",
     "original": "Ai no Gakkō Cuore Monogatari",
@@ -1761,6 +2066,7 @@ window.CATALOGO = [
   },
   {
     "id": "petit-princep",
+    "portada": "https://i.ytimg.com/vi/kEDAWp-u0UM/hqdefault.jpg",
     "emision": 1991,
     "titulo": "El petit príncep",
     "original": "Hoshi no Ōjisama Puchi Purinsu",
@@ -1820,6 +2126,7 @@ window.CATALOGO = [
   },
   {
     "id": "calimero",
+    "portada": "https://i.ytimg.com/vi/mULG2NY_lH0/hqdefault.jpg",
     "emision": 1991,
     "titulo": "Calimero",
     "anyo": 1974,
@@ -1837,6 +2144,7 @@ window.CATALOGO = [
   },
   {
     "id": "tres-bessones",
+    "portada": "https://i.ytimg.com/vi/E5c--pEcGEU/hqdefault.jpg",
     "emision": 1997,
     "titulo": "Les tres bessones",
     "anyo": 1995,
@@ -1854,6 +2162,7 @@ window.CATALOGO = [
   },
   {
     "id": "lucky-luke",
+    "portada": "https://i.ytimg.com/vi/oJk3rxJ3l10/hqdefault.jpg",
     "emision": 1991,
     "titulo": "Lucky Luke",
     "anyo": 1983,
@@ -1882,6 +2191,7 @@ window.CATALOGO = [
   },
   {
     "id": "ninja-hattori",
+    "portada": "https://i.ytimg.com/vi/4Jx3boG_gKQ/hqdefault.jpg",
     "emision": 1992,
     "titulo": "Ninja Hattori",
     "original": "Ninja Hattori-kun",
@@ -1900,6 +2210,7 @@ window.CATALOGO = [
   },
   {
     "id": "massagran",
+    "portada": "https://i.ytimg.com/vi/Rrvpm8Dc_cI/hqdefault.jpg",
     "emision": 1994,
     "titulo": "Les aventures extraordinàries d'en Massagran",
     "anyo": 1994,
@@ -1946,10 +2257,12 @@ window.CATALOGO = [
   },
   {
     "id": "deu-mes-dos",
+    "portada": "https://i.ytimg.com/vi/BYx6vwO1jHk/hqdefault.jpg",
     "emision": 1990,
     "titulo": "10+2",
     "anyo": 1990,
     "fuentes": [
+      {"nombre": "Canta amb el 10+2 (YouTube)", "idioma": ["ca"], "soporte": "TV", "calidad": "9 cançons", "tipo": "youtube-lista", "id": "PLXWihA2RDyZ_-j6RSQ2m0M4VepAeKre5v"},
       {
         "nombre": "Cercar a YouTube",
         "idioma": [
@@ -1963,6 +2276,7 @@ window.CATALOGO = [
   },
   {
     "id": "misha-gata",
+    "portada": "https://i.ytimg.com/vi/VH3U7a45mnI/hqdefault.jpg",
     "emision": 1990,
     "titulo": "Misha, la gata violeta",
     "anyo": 1990,
@@ -1980,6 +2294,7 @@ window.CATALOGO = [
   },
   {
     "id": "rovello",
+    "portada": "https://i.ytimg.com/vi/Pu8h-Bcs42g/hqdefault.jpg",
     "emision": 1999,
     "titulo": "Rovelló",
     "anyo": 1999,
