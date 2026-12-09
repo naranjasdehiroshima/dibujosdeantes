@@ -164,6 +164,8 @@ footer{color:var(--dim);font-size:13px;padding:40px 0 30px;border-top:1px solid 
       <a href="tele.html#videoclub">📼 Videoclub</a>
       <a href="tele.html#tv/1">📡 Televisión</a>
       <a href="tele.html#navidad/1">🎄 Navidad</a>
+      <a href="tele.html#mtv/1">🎵 RetroMTV</a>
+      <a href="tele.html#gramola/1">🎶 Gramola</a>
       <a href="#/buscar" data-tab="buscar">Buscar en archive.org</a>
     </nav>
   </header>
@@ -182,9 +184,9 @@ footer{color:var(--dim);font-size:13px;padding:40px 0 30px;border-top:1px solid 
   <div class="controles"><button class="btn pri" id="dlg-copy">Copiar</button><button class="btn" onclick="dlg.close()">Cerrar</button></div>
 </dialog>
 
-<script src="catalogo.js?v=20261208b"></script>
-<script src="cine.js?v=20261208b"></script>
-<script src="nucleo.js?v=20261208b"></script>
+<script src="catalogo.js?v=20261208c"></script>
+<script src="cine.js?v=20261208c"></script>
+<script src="nucleo.js?v=20261208c"></script>
 <script>
 "use strict";
 const app = $("#app");
@@ -312,7 +314,7 @@ async function cargarFuente(epKey) {
   const {fuente: f, serie: s} = CTX;
   const sala = $("#sala");
   if (f.tipo === "youtube-lista") {
-    sala.innerHTML = `<div class="pantalla"><iframe src="https://www.youtube-nocookie.com/embed/videoseries?list=${encodeURIComponent(f.id)}" referrerpolicy="strict-origin-when-cross-origin" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></div>
+    sala.innerHTML = `<div class="pantalla"><iframe src="https://www.youtube-nocookie.com/embed/videoseries?list=${encodeURIComponent(f.id)}&enablejsapi=1&cc_load_policy=0&iv_load_policy=3" referrerpolicy="strict-origin-when-cross-origin" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></div>
       <div class="controles"><a class="btn" target="_blank" rel="noopener" href="https://www.youtube.com/playlist?list=${encodeURIComponent(f.id)}">Abrir la lista en YouTube ↗</a>
       <span class="s" style="color:var(--dim);font-size:13px">Usa el icono de lista del reproductor para elegir el capítulo.</span></div>`;
     return;
@@ -422,7 +424,7 @@ function reproducir(i, auto) {
     pintarControles(ep, null); return;
   }
   if (ep.yt) {
-    pant.innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${encodeURIComponent(ep.yt)}?autoplay=${auto ? 1 : 0}&rel=0" referrerpolicy="strict-origin-when-cross-origin" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>`;
+    pant.innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${encodeURIComponent(ep.yt)}?autoplay=${auto ? 1 : 0}&rel=0&enablejsapi=1&cc_load_policy=0&iv_load_policy=3" referrerpolicy="strict-origin-when-cross-origin" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>`;
     pintarControles(ep, null); return;
   }
   const cands = candidatos(ep);
@@ -607,6 +609,18 @@ function aplicarFondo() {
   c.firstChild.onclick = e => { e.preventDefault(); store.set("dda:fondo", MODOS_FONDO[(i + 1) % MODOS_FONDO.length][0]); aplicarFondo(); };
 }
 aplicarFondo();
+
+/* ---------- YouTube: subtítulos desactivados por defecto ---------- */
+document.addEventListener("load", e => {
+  const f = e.target; if (!(f instanceof HTMLIFrameElement) || !/youtube/.test(f.src)) return;
+  try { f.contentWindow.postMessage(JSON.stringify({event: "listening", id: 1, channel: "widget"}), "*"); } catch {}
+}, true);
+window.addEventListener("message", e => {
+  if (!/youtube(-nocookie)?\.com$/.test(new URL(e.origin).hostname)) return;
+  let d; try { d = typeof e.data === "string" ? JSON.parse(e.data) : e.data; } catch { return; }
+  if (d && (d.event === "onReady" || (d.info && d.info.playerState === 1)))
+    for (const m of ["captions", "cc"]) try { e.source.postMessage(JSON.stringify({event: "command", func: "unloadModule", args: [m]}), "*"); } catch {}
+});
 
 /* ---------- rutas ---------- */
 function ruta() {

@@ -3364,5 +3364,639 @@ window.CINE = {
    ],
    "n": 34
   }
+ ],
+ "musica": [
+  {
+   "id": "scopitone",
+   "sala": "gramola",
+   "titulo": "Scopitone",
+   "sub": "Francia y EE. UU., años 60 · 16 mm en color",
+   "anyo": 1964,
+   "soporte": "16 mm",
+   "ids": [
+    "scopitone-collection"
+   ]
+  },
+  {
+   "id": "scopitone-fr",
+   "sala": "gramola",
+   "titulo": "Scopitone francés",
+   "sub": "Chanson y yeyé de los 60 · recopilación de Christian Wantiez",
+   "anyo": 1965,
+   "soporte": "16 mm",
+   "videos": [
+    {
+     "id": "LSa_KEPlgTY",
+     "titulo": "Sheila - Love maestro please - scopitone"
+    },
+    {
+     "id": "eWkrtN-gZ_w",
+     "titulo": "France Gall La cloche (  1964 )"
+    },
+    {
+     "id": "KMpjfedRNTU",
+     "titulo": "Danyel Gérard  Je  ( 1963 )"
+    },
+    {
+     "id": "2FV3f7NRPkI",
+     "titulo": "Sylvie Vartan Le  Locomotion ( 1962 )"
+    },
+    {
+     "id": "B_VhitfzT10",
+     "titulo": "Claude François Marche tout droit"
+    },
+    {
+     "id": "dAlO8V-lOQ0",
+     "titulo": "Dany Logan donne tes 16 ans ( scopitone )"
+    },
+    {
+     "id": "Pb8j4OiKK1Y",
+     "titulo": "Danyel Gérard \"il pleut dans ma maison\""
+    },
+    {
+     "id": "bhoQ0IFMAjk",
+     "titulo": "Le Quartet de Lyon  C'est pas bon, c'est pas beau (Scopitone 1972 )"
+    },
+    {
+     "id": "DMv-ZEz1qUM",
+     "titulo": "Les Charlots  merci Patron ( scopitone )"
+    },
+    {
+     "id": "t-rZgdEwW9U",
+     "titulo": "Udo Jürgens Merci Chérie"
+    },
+    {
+     "id": "PWwnYljqEIE",
+     "titulo": "Danyel Gérard Le petit Gonzalès ( scopitone )"
+    },
+    {
+     "id": "DeyXE5Oj6rk",
+     "titulo": "Sheila  L'heure de la sortie  ( scopitone )"
+    },
+    {
+     "id": "2nYvBT4SkDc",
+     "titulo": "D'accord d'accord ( scopitone rare ) de  Danyel Gérard 1964"
+    },
+    {
+     "id": "V-epuVLRGkU",
+     "titulo": "Michèle Torr Only you"
+    },
+    {
+     "id": "mIoN3BAT7es",
+     "titulo": "Dalida  Plus loin que la terre ( scopitone )"
+    },
+    {
+     "id": "6dKi08m755w",
+     "titulo": "Sylvie Vartan 2'35\"\" de bonheur  ( scopitone avec Carlos )"
+    },
+    {
+     "id": "m0GYzgnJsaY",
+     "titulo": "France Gall Baby Pop ( Scopitone )"
+    },
+    {
+     "id": "SkqZ9RuGs14",
+     "titulo": "Leny Escudero Pour une amourette (scopitone)"
+    },
+    {
+     "id": "5z-7MNDtSSw",
+     "titulo": "Christophe Confession"
+    },
+    {
+     "id": "Ph0B7Y8Iq_M",
+     "titulo": "Christophe J'ai entendu la mer  ( scopitone )"
+    },
+    {
+     "id": "VZuEn5NT0dY",
+     "titulo": "Pierre Perret Tonton Christobal ( scopitone 1967 )"
+    },
+    {
+     "id": "bm2GFw7nfG0",
+     "titulo": "Christophe Les marionnettes ( scopitone 1965 )"
+    },
+    {
+     "id": "A6zBhZiMX2I",
+     "titulo": "Hervé Vilard Capri c'est fini (scopitone 1965)"
+    },
+    {
+     "id": "Y1Em8ONEnEE",
+     "titulo": "Alain Barrière  Les Guinguettes (scopitone)"
+    },
+    {
+     "id": "pmrE95F1owM",
+     "titulo": "Dalida Je n’ai jamais pu t’oublier (scopitone 1964)"
+    },
+    {
+     "id": "oKdUzdWwff4",
+     "titulo": "Dalida Le jour le plus long (scopitone 1962)"
+    },
+    {
+     "id": "FIaMOLLYezE",
+     "titulo": "Raoul de Godewarsvelde Quand la mer monte"
+    },
+    {
+     "id": "LmfrBfXNqg0",
+     "titulo": "Kessler Sisters (Sœurs Kessler) bons baisers, à bientôt \"scopitone 1960\""
+    },
+    {
+     "id": "WHQqputJa7M",
+     "titulo": "Annie Cordy Six roses (scopitone)"
+    },
+    {
+     "id": "hCAP9AyPgH0",
+     "titulo": "Toi tu voudrais  - Claude François (26 septembre 1968) - Son remasterisé"
+    },
+    {
+     "id": "4UH5UoBjyi0",
+     "titulo": "Julie Bergen L'oiseau sur la branche (scopitone)"
+    },
+    {
+     "id": "2eqv0wdBm0U",
+     "titulo": "Les Chaussettes Noires  - C'est bien mieux comme ça"
+    },
+    {
+     "id": "8-YQkgfPxgk",
+     "titulo": "Les Parisiennes - il fait trop beau pour travailler"
+    },
+    {
+     "id": "j08KlZc5UnY",
+     "titulo": "Frank Alamo   Scopitone   Allo Maillot 38 37"
+    },
+    {
+     "id": "HPP6oc-mGSI",
+     "titulo": "DALIDA – Loin de moi | Scopitone Officiel 1961 – Dalida Official Channel"
+    },
+    {
+     "id": "TilQ8BIHisw",
+     "titulo": "Gilbert Bécaud - Nathalie"
+    },
+    {
+     "id": "jZJnIt1aLM4",
+     "titulo": "The Tornados Robot (scopitone 1963)"
+    },
+    {
+     "id": "-1qOqTMPXhs",
+     "titulo": "Guy MARDEL  - N'avoue Jamais (Scopitone de 1965)"
+    },
+    {
+     "id": "itcdI-MduWA",
+     "titulo": "Juliette GRÉCO - Jolie Môme (Scopitone de 1961)"
+    },
+    {
+     "id": "7KzBcg0UpDc",
+     "titulo": "Scopitone \"Adieu jolie Candy\" - Archive INA"
+    },
+    {
+     "id": "RPYBF-rvk50",
+     "titulo": "Johnny Hallyday  Quand revient la nuit"
+    },
+    {
+     "id": "cH8TyyNEgbE",
+     "titulo": "Philippe Lavil  Avec les filles je ne sais pas"
+    },
+    {
+     "id": "bnb1VhYWbCU",
+     "titulo": "Henri Salvador  Zorro est arrivé ( scopitone )"
+    },
+    {
+     "id": "tr6442XqT_8",
+     "titulo": "Hervé Vilard Mourir ou vivre (scopitone 1966)"
+    },
+    {
+     "id": "jcgmtv1SdDA",
+     "titulo": "Johnny Hallyday  L'idole des jeunes  (Scopitone 1963)"
+    },
+    {
+     "id": "euJiYj7xjlY",
+     "titulo": "Jean Constantin Le Pacha (scopitone )"
+    },
+    {
+     "id": "dhF_4QsHr9M",
+     "titulo": "Jacques Brel Rosa (scopitone 1962)"
+    },
+    {
+     "id": "h6pPvhQQM8w",
+     "titulo": "Les Surfs Scandale dans la famille (scopitone 1965)"
+    },
+    {
+     "id": "WsoOFnrh0Ac",
+     "titulo": "Michel Sardou Les filles d'aujourd'hui (scopitone 1966)"
+    },
+    {
+     "id": "cPeMbryWS2M",
+     "titulo": "Johnny Halliday Oui j'ai (scopitone 1960)"
+    },
+    {
+     "id": "cWyhjSzIiuk",
+     "titulo": "Johnny Halliday Mes yeux sont fous (scopitone)"
+    },
+    {
+     "id": "uVLWi-7zoAI",
+     "titulo": "Sheila Papa t'es plus dans le coup ( scopitone )"
+    },
+    {
+     "id": "tHnpkn5cI64",
+     "titulo": "Stone et Charden L'avventura (scopitone)"
+    },
+    {
+     "id": "_eH3wLkChx4",
+     "titulo": "Les Charlots - Sois Erotique"
+    },
+    {
+     "id": "EHbODMey4WE",
+     "titulo": "Les Chats Sauvages - Sherry"
+    },
+    {
+     "id": "NeRafycQos0",
+     "titulo": "FRANK ALAMO-  DA DOU RON RON"
+    },
+    {
+     "id": "VVAXPY4rpuY",
+     "titulo": "Frank Alamo   File File File 1963   TV Melody"
+    },
+    {
+     "id": "WcsP6ZDGaiM",
+     "titulo": "Rika Zarai - Casatschok (1969)"
+    },
+    {
+     "id": "7aTO_PWxmuY",
+     "titulo": "Scopitone: Herb Alpert & The Tijuana Brass -  \"Tijuana Taxi\" (S-1064)"
+    },
+    {
+     "id": "j6fmo-2N1Bo",
+     "titulo": "Sylvie Vartan - Quand le film est triste"
+    },
+    {
+     "id": "VlZyGgQpBMw",
+     "titulo": "Je lapelle canelle"
+    },
+    {
+     "id": "UR3TTwQmlt8",
+     "titulo": "Sandie Shaw - Le Temps Des Fleurs Clip"
+    },
+    {
+     "id": "diWBwQ05trk",
+     "titulo": "Tais-toi petite folle - TINY YOUNG"
+    },
+    {
+     "id": "aPvRLfDM_9o",
+     "titulo": "Arielle  Allo ( scopitone )"
+    },
+    {
+     "id": "kuzIXfH2inA",
+     "titulo": "Monty Tchick Tchang ( scopitone )"
+    },
+    {
+     "id": "G9O8kTTVT3I",
+     "titulo": "Nino Ferrer Agata (scopitone)"
+    },
+    {
+     "id": "jolLIh5a16Y",
+     "titulo": "Les Parisiennes  L'argent ne fait pas le bonheur ( scopitone )"
+    },
+    {
+     "id": "TBm-XvksGLw",
+     "titulo": "Les  Surfs Si j'avais un marteau"
+    },
+    {
+     "id": "hPsOVFFFQ4k",
+     "titulo": "Nino Ferrer Oh ! Hé ! Hein ! Bon ! ( scopitone )"
+    },
+    {
+     "id": "974KjzvYzvk",
+     "titulo": "Nino Ferrer Le Téléfon  ( scopitone )"
+    },
+    {
+     "id": "bniuOT4NTEI",
+     "titulo": "Frank Alamo Sur un dernier signe de la main"
+    },
+    {
+     "id": "6kvcJMXzuHY",
+     "titulo": "Johnny Rockfeller / Jean Yanne J'aime pas le rock"
+    },
+    {
+     "id": "gbhLSe93Wro",
+     "titulo": "Alain Barrière La Marie Joconde ( scopitone )"
+    },
+    {
+     "id": "LJYuBhKy1y0",
+     "titulo": "Paul Anka  Remember Diana ( scopitone )"
+    },
+    {
+     "id": "vdZGqyzjmX4",
+     "titulo": "Dalida \" Viva la pappa \" scopitone"
+    },
+    {
+     "id": "dzBQK01bQPM",
+     "titulo": "Sheila Arlequin ( scopitone )"
+    },
+    {
+     "id": "ahE9kpGaNTg",
+     "titulo": "Enrico Macias  Dès que je me réveille  (scopitone 1968)"
+    },
+    {
+     "id": "T7e-DgCxC4U",
+     "titulo": "Gilbert Bécaud Les cerisiers sont blancs (scopitone 1968)"
+    },
+    {
+     "id": "eX9_E3mp53U",
+     "titulo": "Les Surfs Adieu marin (scopitone 1964)"
+    },
+    {
+     "id": "PbrPwKOY72w",
+     "titulo": "Michel Polnareff Love Me, Please Love Me (scopitone)"
+    },
+    {
+     "id": "hPpbDzjFjTg",
+     "titulo": "Johnny Halliday Laisse les filles ( scopitone 1960 )"
+    },
+    {
+     "id": "UWFMfGzrbs8",
+     "titulo": "Rika Zaraï Tournez manèges (scopitone de 1963)"
+    },
+    {
+     "id": "uSHf7heBhEA",
+     "titulo": "Dalida Ciao Amore Ciao ( scopitone 1967 )"
+    },
+    {
+     "id": "rgkINLpaXqY",
+     "titulo": "Georgette Plana Riquita (scopitone 1968)"
+    },
+    {
+     "id": "8Ez2JorFPM0",
+     "titulo": "Boby Lapointe Aragon et Castille (scopitone)"
+    },
+    {
+     "id": "7KcFrtx-elo",
+     "titulo": "Henri Salvador Minnie, petite souris (scopitone)"
+    },
+    {
+     "id": "mlNv7USijH0",
+     "titulo": "Claude Bolling et Les Parisiennes Il fait trop beau pour travailler (scopitone)"
+    },
+    {
+     "id": "-V0pt96_kwY",
+     "titulo": "Henri Salvador faut rigoler ( scopitone )"
+    },
+    {
+     "id": "VnfGDGUK4js",
+     "titulo": "Enrico Macias Enfants de tous pays"
+    },
+    {
+     "id": "3ZeQSfFoxOs",
+     "titulo": "Monty Vivre d'amour"
+    },
+    {
+     "id": "iL6nLIGxRtE",
+     "titulo": "Los Machucambos Pepito (scopitone 1961)"
+    },
+    {
+     "id": "feZmY7fAjeQ",
+     "titulo": "Petula Clark Elle est finie ( la belle histoire )  scopitone"
+    },
+    {
+     "id": "7gyzEOAJESg",
+     "titulo": "Sandie Shaw Le temps des fleurs (scopitone 1968)"
+    },
+    {
+     "id": "i1TfcPQJ_T0",
+     "titulo": "Antoine Ra-Ta-Ta (scopitone 1970)"
+    },
+    {
+     "id": "kQ-gEf2DtPs",
+     "titulo": "John William La chanson de Lara ( scopitone 1966 )"
+    },
+    {
+     "id": "-oPhHoxRMtw",
+     "titulo": "Henri Salvador Le Martien (scopitone 1963)"
+    },
+    {
+     "id": "VvuttRRGfeA",
+     "titulo": "Henri Salvador Le travail c'est la santé (scopitone)"
+    },
+    {
+     "id": "vQXCfjtUb7o",
+     "titulo": "Les Chaussettes Noires avec Eddy Mitchell Je t'aime trop"
+    },
+    {
+     "id": "v-33cWoLB9Y",
+     "titulo": "Les Missiles  Sacré dollar (scopitone 1963)"
+    },
+    {
+     "id": "7o3Dpkl57KE",
+     "titulo": "Sheila Petite fille de français moyen (scopitone)"
+    },
+    {
+     "id": "XINpH_13zQU",
+     "titulo": "Petula Clark Ceux qui ont un cœur (Anyone Who Had A Heart) Scopitone  1964"
+    },
+    {
+     "id": "ob4c4jjYOOE",
+     "titulo": "Mireille Mathieu Mon credo (scopitone 1966)"
+    },
+    {
+     "id": "oxY5Wu-6ZFg",
+     "titulo": "Johnny Hallyday  J'ai crié à la nuit ( scopitone )"
+    },
+    {
+     "id": "3CmozFB5iOI",
+     "titulo": "Hervé  Vilard  Sayonara (scopitone)"
+    },
+    {
+     "id": "hxXNLslp8lU",
+     "titulo": "Richard Anthony   Itsi, bitsi, petit bikini ( scopitone )"
+    },
+    {
+     "id": "00Qy8UIkQRY",
+     "titulo": "Annie Philippe Ticket de quai ( scopitone )"
+    },
+    {
+     "id": "zR0LKRpc1XU",
+     "titulo": "Michel Sardou les Bals populaires (scopitone 1970)"
+    },
+    {
+     "id": "U14jIGEgT5g",
+     "titulo": "Adamo Vivre ( scopitone 1967 )"
+    },
+    {
+     "id": "QHlEYwOwFbo",
+     "titulo": "Soeurs Kessler ( Kessler Sisters)  Quando Quando  \" scopitone \""
+    },
+    {
+     "id": "kczFIDHrLXQ",
+     "titulo": "Jean Claude Pascal Nous les amoureux"
+    },
+    {
+     "id": "5SQRZwUCXNM",
+     "titulo": "Frank Alamo Sing c'est la vie ( scopitone )"
+    },
+    {
+     "id": "3pF5QJv-R08",
+     "titulo": "Guy Marchand La Passionata  ( scopitone )"
+    }
+   ]
+  },
+  {
+   "id": "soundies",
+   "sala": "gramola",
+   "titulo": "Soundies",
+   "sub": "El Panoram de los años 40 · 16 mm",
+   "anyo": 1942,
+   "soporte": "16 mm",
+   "ids": [
+    "0751_Soundies_Black_Music_15_01_07_00",
+    "xd-38984c-official-films-african-americanand-southern-soundies-vwr",
+    "xd-45374a-african-american-soundies-2-vwr",
+    "xd-13584-drink-hearty-veto-vwr",
+    "xd-44604-african-american-soundies-vwr",
+    "LlYFgVKPS1PKacXsy4RTmTXSvqFhRw",
+    "BvlW7HtWWXOs073BXLH75Yc0vRY3SX",
+    "cab-calloway-soundies",
+    "0810_I_Dont_Want_to_Walk_Without_You_Juvenile_Jubilee_Soundies_04_01_05_00",
+    "0810_Unid_Soundie_Beyond_the_Blue_Horizon_Juvenile_Jubilee_04_19_54_00",
+    "soundie-the-fashionaires-billy-reed",
+    "55244-songs-of-hawaii",
+    "AFP-37BJ_NET_352"
+   ]
+  },
+  {
+   "id": "mtv-81-83",
+   "sala": "mtv",
+   "titulo": "MTV 1981–1983",
+   "sub": "Las primeras emisiones, con Martha Quinn, Alan Hunter, Nina Blackwood…",
+   "anyo": 1982,
+   "soporte": "VHS",
+   "zapping": true,
+   "ids": [
+    "the-very-first-two-hours-of-mtv-480p-30fps-h-264-128kbit-aac",
+    "MTV112981Restored",
+    "mtv-1981-1984-classic-mtv-vids-51-min",
+    "6-16-82",
+    "vts-01-1_20201026_2024",
+    "vts-01-1_20201026_2205",
+    "vts-01-1_20201017_2100",
+    "mtv-1982-12-21-martha-quinn",
+    "vts-01-1_20201026_2343",
+    "mtv-03-17-1983",
+    "1983.10.20_MTV_2_Hours_with_VJ_Martha_Quinn_October_20th_1983",
+    "vts-01-1_20220813_1348",
+    "mtv-uncut-broadcast-1983-15-min-alan-hunter",
+    "mtv-random-clips-1983",
+    "MTV-Clips-sept-1983-12-min",
+    "1983.00.00-mtv-3-hrs-of-random-programming-lots-of-cutouts-pausing-tape-1-part-1-of-2-1983",
+    "duran-duran-guest-vj-1983-mtv",
+    "mtv1983thrillerpremiere"
+   ]
+  },
+  {
+   "id": "mtv-84-90",
+   "sala": "mtv",
+   "titulo": "MTV 1984–1990",
+   "sub": "Top 20, VJs invitados, Club MTV",
+   "anyo": 1986,
+   "soporte": "VHS",
+   "zapping": true,
+   "ids": [
+    "eddie-murphy-vj-hour-1983",
+    "mtv-031484-pt-1",
+    "my-movie_20240427",
+    "vts-01-1_20201020",
+    "vts-01-1_20201020_0616",
+    "1984.12.25-mtv-twisted-x-mas-special-december-25th-1984",
+    "untitled-video-made-with-clipchamp_20241127",
+    "vr-movie_20240603_2321",
+    "vts-02-2_20240524_1422",
+    "vts-02-1_20240726",
+    "vts-01-3_20240704",
+    "1986.11.11_MTV_2.5_Hours_with_VJ_Alan_Hunter_The_New_Video_Hour_with_VJ_Martha_Q",
+    "vts-01-1_20201111_2159",
+    "classic-mtv-2-eps-9-12-13-89-almost-full-martha-quinn-",
+    "club-mtvfull-beloved",
+    "mtv-jan.-1990-d-1",
+    "vts-01-1_20201122"
+   ]
+  },
+  {
+   "id": "mtv-90s",
+   "sala": "mtv",
+   "titulo": "MTV y VH1 · finales de los 90",
+   "sub": "MTV Europe, MTV2 y VH1",
+   "anyo": 1999,
+   "soporte": "VHS",
+   "zapping": true,
+   "ids": [
+    "mtv-europe-1999-stylissimo-99-103",
+    "mtv-2-ato-z-that-and-start-of-the",
+    "mtv2-atoz-u",
+    "vts-01-1_202012"
+   ]
+  },
+  {
+   "id": "unplugged",
+   "sala": "directo",
+   "titulo": "MTV Unplugged",
+   "sub": "Acústicos de 1991 a 1999",
+   "anyo": 1994,
+   "soporte": "VHS",
+   "ids": [
+    "elvis-costello-mtv-unplugged-1991",
+    "19920927TheCureUnpluggedonMTVEurope",
+    "1993-midnight-oil-mtv-unplugged",
+    "NirvanaUnpluggedVHSPremiere",
+    "vts-01-1_20201102_0727",
+    "uptownmtvunpluggedpart1",
+    "the-cranberries-mtv-unplugged-1995-vhs-rip",
+    "oasis-mtv-live-unplugged-1996",
+    "alice-in-chains-mtv-unplugged-1996-hd-transfer",
+    "kiss-mtv-unplugged-vhs",
+    "mtv-unplugged",
+    "shakira-mtv-unplugged-1999",
+    "neil-young-mtv-unplugged",
+    "mariah-carey-mtv-unplugged"
+   ]
+  },
+  {
+   "id": "conciertos",
+   "sala": "directo",
+   "titulo": "Conciertos en la tele",
+   "sub": "Especiales de MTV, Live Aid, Woodstock 94",
+   "anyo": 1984,
+   "soporte": "VHS",
+   "ids": [
+    "squeeze-the-country-club-los-angeles-ca-july-6-1981",
+    "1982-mtv-concert-special-huey-lewis-and-the-news",
+    "men-at-work-ontario-canada-1982",
+    "mtv-2-12-83-judas-priest-concert-special-plus-videos",
+    "1983-mtv-concert-special-asia-in-asia-live-from-tokyo-dec-1983",
+    "mtv-1-23-84-concert-special-christine-mcvie-from-the-country-club-la-",
+    "Live-Aid-U-Matic-Incomplete-MTV-6-Hours",
+    "y-2mate.com-mtv-best-of-woodstock-94-1994-tv-special-festival-highlights-480p",
+    "primus-95"
+   ]
+  },
+  {
+   "id": "totp-60-70",
+   "sala": "directo",
+   "titulo": "Top of the Pops · 60 y 70",
+   "sub": "BBC",
+   "anyo": 1970,
+   "soporte": "TV",
+   "ids": [
+    "top-of-the-pops-1960s_202401",
+    "totp-surviving-footage-1970",
+    "top-of-the-pops-1970s_202401"
+   ]
+  },
+  {
+   "id": "totp-80-00",
+   "sala": "directo",
+   "titulo": "Top of the Pops · 80, 90 y 2000",
+   "sub": "BBC",
+   "anyo": 1988,
+   "soporte": "TV",
+   "ids": [
+    "topofthepops",
+    "tot-p-1985-big-hits"
+   ]
+  }
  ]
 };

@@ -254,6 +254,33 @@ body.es-tv .tv .screen .fx.glass{display:none!important}
   filter:blur(.6px);animation:tracking 13s infinite}
 @keyframes tracking{0%,86%,100%{opacity:0;transform:translateY(0)}88%{opacity:.9;transform:translateY(-10%)}90%{opacity:.5;transform:translateY(-60%)}92%{opacity:.8;transform:translateY(-20%)}94%{opacity:0}}
 
+/* ===== gramola Scopitone ===== */
+.tv.gramola{width:min(620px,96vw);margin:0 auto;padding:0 26px 18px;border-radius:150px 150px 22px 22px;
+  background:linear-gradient(90deg,#5a0d12,#a3121c 18%,#d8202c 50%,#a3121c 82%,#5a0d12);
+  box-shadow:0 0 0 6px #d9d9d9,0 0 0 9px #8d8d8d,0 30px 60px #000a,inset 0 2px 0 #ff8a8a}
+.gramola .g-corona{text-align:center;padding:34px 0 14px;color:#fff3d6}
+.gramola .g-neon{display:block;font:700 clamp(26px,6vw,44px)/1 Georgia,serif;letter-spacing:.18em;color:#fff6c8;text-shadow:0 0 6px #ffd23f,0 0 18px #ff9f1a,0 0 34px #ff5a1a}
+.gramola .g-corona small{font:12px/2 var(--sans);letter-spacing:.3em;text-transform:uppercase;opacity:.8}
+.gramola .screen-wrap{padding:14px;border-radius:18px;background:linear-gradient(145deg,#f4f4f4,#9a9a9a 45%,#e6e6e6 55%,#7d7d7d);box-shadow:inset 0 0 0 2px #555,0 6px 14px #0008}
+.gramola .screen{border-radius:8px}
+.gramola .g-panel{margin-top:16px;background:#f3ead3;border-radius:12px;padding:12px;box-shadow:inset 0 0 0 3px #c9b88f,0 4px 10px #0006;color:#2a1a10}
+.gramola .g-discos{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px}
+.gramola .g-discos button{flex:1 1 auto;background:#2a1a10;color:#ffe9b0;border:0;border-radius:6px;padding:8px 10px;font:600 13px var(--sans);cursor:pointer}
+.gramola .g-discos button.on{background:#d8202c;color:#fff}
+.gramola .g-titulos{display:grid;grid-template-columns:1fr 1fr;gap:5px;max-height:250px;overflow:auto;padding:2px}
+.gramola .g-titulos p{grid-column:1/-1;margin:6px;text-align:center;font:14px var(--sans);opacity:.7}
+.gramola .g-titulos button{display:flex;gap:8px;align-items:center;text-align:left;background:#fffdf6;border:1px solid #d9c9a0;border-top:4px solid #d8202c;border-radius:3px;padding:5px 8px;font:12px/1.25 var(--sans);color:#2a1a10;cursor:pointer;min-height:38px}
+.gramola .g-titulos button b{font:700 13px var(--sans);color:#d8202c;min-width:24px}
+.gramola .g-titulos button.on{background:#ffe08a;border-top-color:#2a1a10}
+.gramola .g-titulos button:focus-visible,.gramola .g-discos button:focus-visible,.gramola .g-mandos button:focus-visible{outline:3px solid #1a73e8}
+.gramola .g-mandos{display:flex;gap:6px;justify-content:center;flex-wrap:wrap;margin-top:12px}
+.gramola .g-mandos button{background:linear-gradient(#fafafa,#b9b9b9);border:1px solid #777;border-radius:20px;padding:7px 14px;font:700 13px var(--sans);color:#222;cursor:pointer}
+.gramola .g-mandos .g-pwr{background:linear-gradient(#ff6b6b,#b3121c);color:#fff}
+.gramola .g-moneda{display:flex;align-items:center;justify-content:center;gap:10px;margin-top:12px;font:11px var(--sans);letter-spacing:.2em;opacity:.75}
+.gramola .g-moneda i{width:8px;height:30px;border-radius:4px;background:#222;box-shadow:0 0 0 4px #c9c9c9}
+.gramola .g-pie{height:22px;margin:16px -10px 0;border-radius:0 0 12px 12px;background:repeating-linear-gradient(90deg,#3a0a0e 0 6px,#7a1018 6px 10px)}
+.room.r90 .g-nota,.g-nota{max-width:720px;margin:18px auto;text-align:center;color:#e9dcc6;font:15px/1.5 var(--sans)}
+.tv.gramola:fullscreen,.tv.gramola.pseudo-fs{background:#000;box-shadow:none;border-radius:0;padding:0}
 .tv.sin-crt .screen .fx,.tv.sin-crt .screen .roll{display:none!important}
 /* sin efecto CRT: nada encima del vídeo ni recortes redondeados (las teles pintan el vídeo en otra capa y lo tapan) */
 .tv.sin-crt .screen{border-radius:0!important;box-shadow:none!important}
@@ -285,14 +312,16 @@ body.es-tv .tv:not(.sin-crt) .screen{border-radius:0!important}
     <a href="#videoclub/trailers" data-era="videoclub/trailers">🎞️ Tráilers</a>
     <a href="#tv/1" data-era="tv">📡 Televisión</a>
     <a href="#navidad/1" data-era="navidad">🎄 Navidad</a>
+    <a href="#mtv/1" data-era="mtv">🎵 RetroMTV</a>
+    <a href="#gramola/1" data-era="gramola">🎶 Gramola</a>
   </nav>
 </div>
 <main id="app"></main>
 <button class="salir-fs" onclick="salirPseudo()">✕ Salir de pantalla completa</button>
 
-<script src="catalogo.js?v=20261208b"></script>
-<script src="cine.js?v=20261208b"></script>
-<script src="nucleo.js?v=20261208b"></script>
+<script src="catalogo.js?v=20261208c"></script>
+<script src="cine.js?v=20261208c"></script>
+<script src="nucleo.js?v=20261208c"></script>
 <script>
 "use strict";
 const app = $("#app");
@@ -314,9 +343,14 @@ const TRAILERS = CINE.trailers.map(t => ({id: "tr-" + t.id, titulo: t.titulo, em
     ? {nombre: t.titulo, idioma: [t.idioma], soporte: "VHS", calidad: t.n + " vídeos", tipo: "youtube-videos", ids: t.videos.map(v => v.id), titulos: t.videos.map(v => v.titulo)}
     : {nombre: t.titulo, idioma: [t.idioma], soporte: "VHS", calidad: t.n + " tráilers", tipo: "youtube-lista", id: t.id}]}));
 const TELE = CINE.tele || [];
+const MUSICA = (CINE.musica || []).map(c => ({id: "mus-" + c.id, titulo: c.titulo, sub: c.sub, sala: c.sala, emision: c.anyo, anyo: c.anyo, zapping: !!c.zapping,
+  portada: c.portada || (c.videos ? `https://i.ytimg.com/vi/${c.videos[0].id}/hqdefault.jpg` : iaImg(c.ids[0])),
+  fuentes: [c.videos
+    ? {nombre: c.titulo, idioma: ["fr"], soporte: c.soporte, calidad: c.videos.length + " canciones", tipo: "youtube-videos", ids: c.videos.map(v => v.id), titulos: c.videos.map(v => v.titulo)}
+    : {nombre: c.titulo, idioma: ["en"], soporte: c.soporte, tipo: "archive", ids: c.ids, minMB: 0}]}));
 const NAVIDAD = (CINE.navidad || []).map(t => ({id: "nav-" + t.id, titulo: t.titulo, emision: 1985, n: t.n, portada: t.portada,
   fuentes: [{nombre: t.titulo, idioma: [].concat(t.idioma), soporte: "TV", calidad: t.n + " vídeos", tipo: "youtube-videos", ids: t.videos.map(v => v.id), titulos: t.videos.map(v => v.titulo)}]}));
-function hashDe(n) { return T.modo === "cine" ? `#cine${nombreDecada(T.era)}/${n}` : T.modo === "trailers" ? `#trailers/${n}` : T.modo === "navidad" ? `#navidad/${n}` : T.modo === "tv" ? `#tv/${n}` : `#${nombreDecada(T.era)}/${n}`; }
+function hashDe(n) { return T.modo === "cine" ? `#cine${nombreDecada(T.era)}/${n}` : T.modo === "trailers" ? `#trailers/${n}` : T.modo === "navidad" ? `#navidad/${n}` : T.modo === "mtv" ? `#mtv/${n}` : T.modo === "gramola" ? `#gramola/${n}` : T.modo === "tv" ? `#tv/${n}` : `#${nombreDecada(T.era)}/${n}`; }
 const azar = n => Math.floor(Math.random() * n);
 const esDial = e => e === 70 || e === 80;
 
@@ -326,6 +360,8 @@ function canales(era, modo = "dibujos") {
   if (modo === "trailers") return TRAILERS;
   if (modo === "tv") return TELE;
   if (modo === "navidad") return NAVIDAD;
+  if (modo === "mtv") return MUSICA.filter(c => c.sala !== "gramola");
+  if (modo === "gramola") return MUSICA.filter(c => c.sala === "gramola");
   return CAT.filter(s => sintonizable(s) && decadaDe(s) === era)
     .sort((a, b) => (a.emision || a.anyo || 0) - (b.emision || b.anyo || 0) || nat(a.titulo, b.titulo));
 }
@@ -396,7 +432,18 @@ function vistaTele(era, canalInicial, modo = "dibujos") {
   T = {era, modo, kc, lista, canal: Math.min(Math.max(canalInicial || store.get(kc, 1), 1), Math.max(lista.length, 1)), on: false, vol: store.get("dda:tele:vol", 0.9), token: 0};
   app.innerHTML = `<section class="room r${era}">
     <div class="mueble">
-      ${es80 ? `
+      ${modo === "gramola" ? `
+      <div class="tv gramola" id="tv">
+        <div class="g-corona"><span class="g-neon">SCOPITONE</span><small>gramola de películas · 16 mm</small></div>
+        <div class="screen-wrap">${pantallaHTML()}</div>
+        <div class="g-panel">
+          <div class="g-discos">${lista.map((s, i) => `<button data-c="${i + 1}" class="${i + 1 === T.canal ? "on" : ""}">${esc(s.titulo)}</button>`).join("")}</div>
+          <div class="g-titulos" id="g-titulos"><p>Pulsa ⏻ o elige un disco para ver las canciones.</p></div>
+          <div class="g-mandos"><button id="b-chm" title="Disco anterior">◀</button><button id="b-chp" title="Disco siguiente">▶</button><button id="b-vm">VOL −</button><button id="b-vp">VOL +</button><button id="b-pp">⏯</button><button id="b-fs" title="Pantalla completa">⛶</button><button id="b-pwr" class="g-pwr">⏻</button></div>
+          <div class="g-moneda"><i></i><span>INSERTE MONEDA · 1 PTA</span></div>
+        </div>
+        <div class="g-pie"></div>
+      </div><div class="mando" id="mando" hidden></div>` : es80 ? `
       <div class="tv tv80 ${era === 70 ? "tv70" : ""} ${bn ? "bn" : ""}" id="tv">
         ${era === 70 ? `<div class="pie70"><i></i></div>` : `<div class="antena"><i></i></div><div class="tapete"></div>`}
         <div class="screen-wrap">${pantallaHTML()}</div>
@@ -435,6 +482,7 @@ function vistaTele(era, canalInicial, modo = "dibujos") {
   </section>`;
   pintarGuia();
   aplicarCRT();
+  document.querySelectorAll(".g-discos [data-c]").forEach(el => el.onclick = () => { if (!T.on) { T.canal = +el.dataset.c; encender(); } else sintonizar(+el.dataset.c); });
   $("#btn-on").onclick = encender;
   $("#msg").onclick = () => { if (T.on) { setMsg(""); pausa(); } };
   $("#screen").ondblclick = e => { e.preventDefault(); pantallaCompleta(); };
@@ -465,8 +513,19 @@ function vistaTele(era, canalInicial, modo = "dibujos") {
   if (!lista.length) setMsg(modo === "navidad" ? "No hay canales de Navidad: falta subir el cine.js nuevo (o recarga la página)." : "No hay canales de esta década todavía.");
 }
 
+function pintarSelector() {
+  const box = $("#g-titulos"); if (!box) return;
+  document.querySelectorAll(".g-discos [data-c]").forEach(el => el.classList.toggle("on", +el.dataset.c === T.canal));
+  const eps = (T.on && T.datos && T.datos.eps) || [];
+  if (!eps.length) { box.innerHTML = `<p>${T.on ? "Cargando el disco…" : "Pulsa ⏻ o elige un disco para ver las canciones."}</p>`; return; }
+  const limpio = x => x.replace(/\[[^\]]*\]/g, "").replace(/\(?\s*scopie?tone[^)]*\)?/ig, "").replace(/[\s·–-]+$/, "").replace(/\s*·\s*\(/, " (").replace(/\s{2,}/g, " ").trim();
+  box.innerHTML = eps.map((e, i) => `<button data-e="${i}" class="${i === T.epIdx ? "on" : ""}"><b>${"ABCDEFGHJKLMNP"[Math.floor(i / 10) % 14]}${i % 10 + 1}</b>${esc(limpio(e.titulo || ""))}</button>`).join("");
+  box.querySelectorAll("[data-e]").forEach(b => b.onclick = () => { ponerCap(+b.dataset.e); titular(T.serie, limpio(eps[+b.dataset.e].titulo || "")); });
+  const on = box.querySelector(".on"); if (on && on.scrollIntoView) on.scrollIntoView({block: "nearest"});
+}
 function pintarGuia() {
   const g = $("#guia"); if (!g) return;
+  if (T.modo === "gramola") { g.innerHTML = `<p class="g-nota">El <b>Scopitone</b> (Francia, 1960) y la <b>Cinebox</b> italiana eran gramolas con pantalla: echabas una moneda y elegías una canción filmada en 16 mm en color. Su antecedente fue el <b>Panoram</b> estadounidense de los años 40, con los <b>Soundies</b> en blanco y negro.</p>`; return; }
   const es80 = esDial(T.era);
   const fecha = new Date();
   if (T.era === 100) {
@@ -481,7 +540,7 @@ function pintarGuia() {
       <div class="cols">${T.lista.map((s, i) => `<div class="prog ${i + 1 === T.canal ? "on" : ""}" data-c="${i + 1}"><b>${i + 1}</b><span>${esc(s.titulo)}<i>${[s.emision || s.anyo, (idiomasDe(s).map(l => IDIOMAS[l] || l).join(", "))].filter(Boolean).map(esc).join(" · ")}</i></span></div>`).join("")}</div></div>`;
   } else {
     g.innerHTML = `<div class="guia90"><div class="cab"><span>P100</span><span>TELETEXTO</span><span>${fecha.toLocaleTimeString("es", {hour: "2-digit", minute: "2-digit"})}</span></div>
-      <div class="tit">${T.modo === "cine" ? "CINE · AÑOS 90" : T.modo === "trailers" ? "TRÁILERS" : T.modo === "navidad" ? "ESPECIALES DE NAVIDAD" : T.modo === "tv" ? "TELEVISIÓN 1980–2000" : "DIBUJOS ANIMADOS · AÑOS 90"}</div>
+      <div class="tit">${T.modo === "cine" ? "CINE · AÑOS 90" : T.modo === "trailers" ? "TRÁILERS" : T.modo === "navidad" ? "ESPECIALES DE NAVIDAD" : T.modo === "mtv" ? "RETRO MTV · MÚSICA EN LA TELE" : T.modo === "tv" ? "TELEVISIÓN 1980–2000" : "DIBUJOS ANIMADOS · AÑOS 90"}</div>
       ${T.lista.map((s, i) => `<div class="prog ${i + 1 === T.canal ? "on" : ""}" data-c="${i + 1}"><b>${String(i + 1).padStart(2, "0")}</b><span>${esc(s.titulo.toUpperCase())}</span><em>${esc(idiomasDe(s).map(l => l.toUpperCase()).join("/"))}</em></div>`).join("")}
       <div class="pie"><span style="background:#ff3b3b">CANAL −</span><span style="background:#39ff39">CANAL +</span><span style="background:#ffff3b">CATÁLOGO</span><span style="background:#00ffff">VIDEOCLUB</span></div></div>`;
     const [r, v, a, c] = g.querySelectorAll(".pie span");
@@ -545,7 +604,7 @@ async function sintonizar(n, epForzado) {
     T.ytPausado = false;
     const idx = store.get("dda:tele:ytidx", {})[s.id] || 1;
     T.ytIdx = idx;
-    $("#medio").innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/videoseries?list=${encodeURIComponent(datos.lista)}&index=${idx - 1}&autoplay=1&rel=0&modestbranding=1&enablejsapi=1" referrerpolicy="strict-origin-when-cross-origin" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>`;
+    $("#medio").innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/videoseries?list=${encodeURIComponent(datos.lista)}&index=${idx - 1}&autoplay=1&rel=0&modestbranding=1&enablejsapi=1&cc_load_policy=0&iv_load_policy=3" referrerpolicy="strict-origin-when-cross-origin" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>`;
     escucharYT();
     titular(s, "Capítulo " + idx);
     ahora(); return;
@@ -572,7 +631,7 @@ function ponerCap(i) {
     titular(s, ep.titulo); ahora(); return;
   }
   if (ep.yt) {
-    $("#medio").innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${encodeURIComponent(ep.yt)}?autoplay=1&rel=0&enablejsapi=1" referrerpolicy="strict-origin-when-cross-origin" allow="autoplay; encrypted-media; fullscreen" allowfullscreen></iframe>`;
+    $("#medio").innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${encodeURIComponent(ep.yt)}?autoplay=1&rel=0&enablejsapi=1&cc_load_policy=0&iv_load_policy=3" referrerpolicy="strict-origin-when-cross-origin" allow="autoplay; encrypted-media; fullscreen" allowfullscreen></iframe>`;
     escucharYT();
     titular(s, ep.titulo); ahora(); return;
   }
@@ -677,7 +736,13 @@ function vigilarYT() {                                                    // si 
   T.ytEstado = null;
   T.tYT = setTimeout(() => { if (T && T.on && T.token === tok && !T.ytOk && !T.ytPausado && T.ytEstado === 3) saltarYT(); }, 20000);   // atascado cargando
 }
+function sinSubtitulos(win) {                                              // subtítulos desactivados por defecto
+  if (T) T.ccFuera = true;
+  for (const m of [{func: "unloadModule", args: ["captions"]}, {func: "unloadModule", args: ["cc"]}])
+    try { win.postMessage(JSON.stringify({event: "command", ...m}), "*"); } catch {}
+}
 function escucharYT() {
+  if (T) T.ccFuera = false;
   const f = $("#medio iframe"); if (!f) return;
   vigilarYT();
   f.addEventListener("load", () => { try { f.contentWindow.postMessage(JSON.stringify({event: "listening", id: 1, channel: "widget"}), "*"); } catch {} });
@@ -685,6 +750,7 @@ function escucharYT() {
 window.addEventListener("message", e => {
   if (!/youtube(-nocookie)?\.com$/.test(new URL(e.origin).hostname)) return;
   let d; try { d = typeof e.data === "string" ? JSON.parse(e.data) : e.data; } catch { return; }
+  if (d && (d.event === "onReady" || (d.info && d.info.playerState === 1 && !T.ccFuera))) sinSubtitulos(e.source);
   if (!T || !T.on) return;
   if (d && d.event === "onError") { saltarYT(); return; }
   const inf = d && d.info && typeof d.info === "object" ? d.info : null;
@@ -734,6 +800,7 @@ function ytEnlace() {
   return ep && ep.yt ? `https://www.youtube.com/watch?v=${encodeURIComponent(ep.yt)}` : "";
 }
 function ahora() {
+  if (T && T.modo === "gramola") pintarSelector();
   const a = $("#ahora"); if (!a) return;
   if (!T.on || !T.lista.length) { a.innerHTML = `<span>${T.lista.length} canales · pulsa encender o elige un programa en la ${esDial(T.era) ? "programación" : "página de teletexto"}.</span><span class="ctrl"><button id="a-fs" class="fs">⛶ Pantalla completa</button><button id="a-crt">Efecto CRT: ${crtOn() ? "sí" : "no"}</button>${botonParpadeo()}</span>`; $("#a-fs").onclick = pantallaCompleta; enlazarParpadeo(); $("#a-crt").onclick = () => { store.set("dda:crt:tele2", !crtOn()); aplicarCRT(); ahora(); }; return; }
   const s = T.lista[T.canal - 1];
@@ -809,7 +876,7 @@ function vistaVideoclub(sala = "dibujos") {
 /* ---------- rutas y teclado ---------- */
 function ruta() {
   const [a, b, c, d] = location.hash.replace(/^#/, "").split("/");
-  const tab = a === "videoclub" && b ? "videoclub/" + b : /^cine\d\d$/.test(a || "") ? "videoclub/cine" : a === "trailers" ? "videoclub/trailers" : a === "tv" ? "tv" : a === "navidad" ? "navidad" : (a || "80");
+  const tab = a === "videoclub" && b ? "videoclub/" + b : /^cine\d\d$/.test(a || "") ? "videoclub/cine" : a === "trailers" ? "videoclub/trailers" : a === "tv" ? "tv" : a === "navidad" ? "navidad" : a === "mtv" ? "mtv" : a === "gramola" ? "gramola" : (a || "80");
   document.querySelectorAll(".eras a").forEach(x => x.classList.toggle("on", x.dataset.era === tab));
   salirPseudo();
   if (T && T.on) apagar();
@@ -817,6 +884,8 @@ function ruta() {
   const mc = /^cine(70|80|90|2000)$/.exec(a || "");
   if (mc) { vistaTele(mc[1] === "2000" ? 100 : +mc[1], b ? +b : null, "cine"); if (c === "play") encender(); return; }
   if (a === "trailers") { vistaTele(80, b ? +b : 1, "trailers"); if (c === "play") encender(); return; }
+  if (a === "mtv") { vistaTele(90, b ? +b : 1, "mtv"); if (c === "play") encender(); return; }
+  if (a === "gramola") { vistaTele(90, b ? +b : 1, "gramola"); if (c === "play") encender(); return; }
   if (a === "navidad") { vistaTele(80, b ? +b : 1, "navidad"); if (c === "play") encender(); return; }
   if (a === "tv") { vistaTele(90, b ? +b : 1, "tv"); if (c === "play") encender(); return; }
   const era = a === "90" ? 90 : a === "70" ? 70 : a === "2000" ? 100 : 80;
