@@ -113,33 +113,16 @@ dialog::backdrop{background:#000a}
 dialog textarea{width:100%;min-height:260px;background:#120d0a;color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:10px;font:13px/1.45 ui-monospace,Menlo,Consolas,monospace}
 
 
-/* ===== fondo: estantería de videoclub con carátulas reales, con un acercamiento lento ===== */
-#fondo{position:fixed;inset:0;z-index:-2;overflow:hidden;pointer-events:none;background:#2a1c13}
-#fondo .estanteria{position:absolute;inset:-6vh -6vw;display:flex;flex-direction:column;justify-content:center;gap:0;
-  transform-origin:50% 45%;animation:acerca 70s ease-in-out infinite alternate;
-  background:linear-gradient(90deg,#1d130c 0,#3a2618 3%,#2c1d13 3.6%,#0000 4%,#0000 96%,#2c1d13 96.4%,#3a2618 97%,#1d130c 100%)}
-@keyframes acerca{from{transform:scale(1) translate(0,0)}to{transform:scale(1.14) translate(-1.5%,-1%)}}
-#fondo .balda{position:relative;display:flex;justify-content:center;align-items:flex-end;gap:6px;padding:16px 5vw 0;height:27vh;min-height:170px;
-  background:linear-gradient(180deg,#0b0705 0,#1e140d 40%,#2a1c13 100%)}
-#fondo .balda::after{content:"";position:absolute;left:0;right:0;bottom:-14px;height:18px;z-index:2;
-  background:linear-gradient(180deg,#8a5a35 0,#6b4427 35%,#4a2e1a 70%,#24160c 100%);box-shadow:0 8px 14px #000a}
-#fondo img{height:calc(100% - 4px);width:auto;max-width:15vh;object-fit:cover;border-radius:2px;box-shadow:-3px 0 6px #0008,inset 0 0 0 1px #0003;
-  background:#3a2b20;opacity:0;transition:opacity 1.5s;filter:saturate(.9)}
-#fondo img.ok{opacity:1}
-#fondo .cartel{position:absolute;top:2vh;left:50%;transform:translateX(-50%);z-index:3;font:700 clamp(14px,2.2vw,26px)/1 Georgia,serif;letter-spacing:.3em;
-  color:#ffd27a;text-shadow:0 0 6px #ff9f2a,0 0 18px #ff7a1a;opacity:.55}
-/* textura: color cálido con grano de papel y viñeta */
+/* ===== fondo: una sola imagen de estantería de videoclub (fondo-estanteria.jpg) ===== */
+#fondo{position:fixed;inset:0;z-index:-2;pointer-events:none;background:#2a1c13 url("fondo-estanteria.jpg?v=1") center/cover no-repeat}
 #fondo.textura{background:
   radial-gradient(ellipse at 50% 35%,#0000 0,#0000 45%,#0008 100%),
   url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .25 0 0 0 0 .16 0 0 0 0 .08 0 0 0 .55 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"),
   repeating-linear-gradient(90deg,#0000 0 3px,#ffffff05 3px 4px),
   linear-gradient(160deg,#6b4428 0,#4c2f1d 55%,#3a2416 100%)}
-#fondo.textura .estanteria{display:none}
 #velo{position:fixed;inset:0;z-index:-1;pointer-events:none;background:linear-gradient(180deg,rgba(40,27,19,.55) 0,rgba(40,27,19,.35) 30%,rgba(34,23,16,.5) 100%)}
 #fondo.textura + #velo{background:none}
-body.fondo-quieto #fondo .estanteria{animation:none}
 body.sin-fondo #fondo,body.sin-fondo #velo{display:none}
-@media (prefers-reduced-motion:reduce){#fondo .estanteria{animation:none}}
 .card,.lista,.mas,.ri{background:rgba(38,27,20,.9);backdrop-filter:blur(8px)}
 .grid{gap:22px}
 header.top,.filters,h2.sec{text-shadow:0 1px 3px #000c}
@@ -199,10 +182,9 @@ footer{color:var(--dim);font-size:13px;padding:40px 0 30px;border-top:1px solid 
   <div class="controles"><button class="btn pri" id="dlg-copy">Copiar</button><button class="btn" onclick="dlg.close()">Cerrar</button></div>
 </dialog>
 
-<script src="catalogo.js"></script>
-<script src="cine.js"></script>
-<script src="fondos.js"></script>
-<script src="nucleo.js"></script>
+<script src="catalogo.js?v=20261208b"></script>
+<script src="cine.js?v=20261208b"></script>
+<script src="nucleo.js?v=20261208b"></script>
 <script>
 "use strict";
 const app = $("#app");
@@ -612,25 +594,11 @@ function mostrar(t, p, txt) {
   dlg.showModal();
 }
 
-/* ---------- fondo: estantería de videoclub ---------- */
-function montarFondo() {
-  const F = window.FONDOS; const caja = $("#fondo"); if (!F || !caja) return;
-  const lista = [...F.archivos].sort(() => Math.random() - 0.5);
-  const baldas = Math.max(4, Math.ceil(window.innerHeight * 1.15 / 190));
-  const porBalda = Math.ceil(window.innerWidth * 1.15 / 95);
-  let html = `<div class="estanteria"><div class="cartel">VIDEOCLUB</div>`;
-  for (let r = 0; r < baldas; r++) {
-    const trozo = lista.slice(r * porBalda, (r + 1) * porBalda);
-    html += `<div class="balda">${trozo.map(n => `<img alt="" decoding="async" loading="lazy" src="${F.base}${encodeURIComponent(n)}${F.tam}" onload="this.classList.add('ok')" onerror="this.remove()">`).join("")}</div>`;
-  }
-  caja.innerHTML = html + `</div>`;
-}
-const MODOS_FONDO = [["mueve", "📼 Estantería de videoclub"], ["quieto", "📼 Estantería quieta"], ["textura", "🟫 Color con textura"], ["no", "⬛ Sin fondo"]];
+const MODOS_FONDO = [["estanteria", "📼 Estantería de videoclub"], ["textura", "🟫 Color con textura"], ["no", "⬛ Sin fondo"]];
 const ES_TV = /SMART-TV|SmartTV|Tizen|Web0S|webOS|NetCast|HbbTV|BRAVIA|AFT[A-Z]|CrKey|Android ?TV|GoogleTV|Roku|PhilipsTV|VIDAA|Hisense|Viera|Opera TV/i.test(navigator.userAgent);
 function aplicarFondo() {
-  let m = store.get("dda:fondo", ES_TV ? "quieto" : "mueve");
-  if (!MODOS_FONDO.some(x => x[0] === m)) m = "mueve";
-  document.body.classList.toggle("fondo-quieto", m === "quieto");
+  let m = store.get("dda:fondo", "estanteria");
+  if (!MODOS_FONDO.some(x => x[0] === m)) m = "estanteria";
   document.body.classList.toggle("sin-fondo", m === "no");
   const f = $("#fondo"); if (f) f.classList.toggle("textura", m === "textura");
   const c = $("#ctl-fondo"); if (!c) return;
@@ -638,7 +606,7 @@ function aplicarFondo() {
   c.innerHTML = `<a href="#" style="color:var(--mut)">${MODOS_FONDO[i][1]} · cambiar</a>`;
   c.firstChild.onclick = e => { e.preventDefault(); store.set("dda:fondo", MODOS_FONDO[(i + 1) % MODOS_FONDO.length][0]); aplicarFondo(); };
 }
-montarFondo(); aplicarFondo();
+aplicarFondo();
 
 /* ---------- rutas ---------- */
 function ruta() {

@@ -286,9 +286,9 @@ body.es-tv .tv .screen .fx.glass{display:none!important}
 <main id="app"></main>
 <button class="salir-fs" onclick="salirPseudo()">✕ Salir de pantalla completa</button>
 
-<script src="catalogo.js"></script>
-<script src="cine.js"></script>
-<script src="nucleo.js"></script>
+<script src="catalogo.js?v=20261208b"></script>
+<script src="cine.js?v=20261208b"></script>
+<script src="nucleo.js?v=20261208b"></script>
 <script>
 "use strict";
 const app = $("#app");
@@ -328,6 +328,10 @@ function canales(era, modo = "dibujos") {
 function fuenteDe(s) {
   const elegida = store.get("dda:tele:fuente", {})[s.id];
   if (elegida != null && s.fuentes[elegida] && s.fuentes[elegida].tipo !== "youtube-busqueda") return elegida;
+  if (ES_TV) {                                   // en una tele, mejor archive.org u ok.ru (sin anuncios) si la serie lo tiene
+    const sinAnuncios = s.fuentes.findIndex(f => /^archive|^okru/.test(f.tipo));
+    if (sinAnuncios >= 0) return sinAnuncios;
+  }
   return s.fuentes.findIndex(f => f.tipo !== "youtube-busqueda");
 }
 async function episodios(s, fi) {
@@ -454,7 +458,7 @@ function vistaTele(era, canalInicial, modo = "dibujos") {
     reloj();
   }
   ahora();
-  if (!lista.length) setMsg("No hay canales de esta década todavía.");
+  if (!lista.length) setMsg(modo === "navidad" ? "No hay canales de Navidad: falta subir el cine.js nuevo (o recarga la página)." : "No hay canales de esta década todavía.");
 }
 
 function pintarGuia() {
@@ -516,7 +520,7 @@ function girarDial() {
   p.style.transform = `rotate(${((T.canal - 1) / Math.max(T.lista.length, 1)) * 360}deg)`;
 }
 async function sintonizar(n, epForzado) {
-  const tok = ++T.token;
+  const tok = ++T.token; T.saltos = 0;
   T.canal = n; store.set(T.kc, n);
   irALaTele();
   history.replaceState(null, "", hashDe(n));
@@ -654,6 +658,8 @@ function irALaTele() { const tv = $("#tv"); if (tv && !document.fullscreenElemen
 
 /* ---------- reproductor de YouTube: saber cuándo acaba o se pausa ---------- */
 function saltarYT() {
+  T.saltos = (T.saltos || 0) + 1;
+  if (T.saltos > 4) { setMsg("Estos vídeos no se pueden ver aquí · prueba otro canal"); return; }   // no encadenar saltos sin fin
   setMsg("Vídeo no disponible · pasando al siguiente…");
   clearTimeout(T.tErr);
   T.tErr = setTimeout(() => {
@@ -678,9 +684,8 @@ window.addEventListener("message", e => {
   if (!T || !T.on) return;
   if (d && d.event === "onError") { saltarYT(); return; }
   const inf = d && d.info && typeof d.info === "object" ? d.info : null;
-  if (inf && inf.videoData && inf.videoData.errorCode && !T.ytOk) { saltarYT(); return; }    // YouTube avisa de que no se puede ver
   if (inf && typeof inf.playerState === "number") T.ytEstado = inf.playerState;
-  if (inf && (inf.playerState === 1 || inf.currentTime > 0.5)) T.ytOk = true;
+  if (inf && (inf.playerState === 1 || inf.currentTime > 0.5)) { T.ytOk = true; T.saltos = 0; }
   const st = d && d.info && typeof d.info === "object" ? d.info.playerState : (d && d.event === "onStateChange" ? d.info : undefined);
   if (st === undefined || !T || !T.on) return;
   if (st === 0 && T.datos && T.datos.tipo === "yt") siguienteCap();          // vídeo suelto terminado: siguiente
@@ -718,6 +723,12 @@ function vfd(t) { const d = $("#vfd"); if (d) d.textContent = t; }
 let tReloj = 0;
 function reloj() { clearInterval(tReloj); tReloj = setInterval(() => { if (!$("#vfd")) return clearInterval(tReloj); if (!T.on) { const d = new Date(); vfd(d.getSeconds() % 2 ? "12:00" : "  :  "); } }, 1000); }
 function vfdTiempo(t) { const h = Math.floor(t / 3600), m = Math.floor(t / 60) % 60, s = Math.floor(t) % 60; vfd(`▶ ${h}:${String(m).padStart(2, "0")}:${String(s).padStart(2, "0")}`); }
+function ytEnlace() {
+  if (!T.on || !T.datos) return "";
+  if (T.datos.tipo === "ytlista") return `https://www.youtube.com/watch?list=${encodeURIComponent(T.datos.lista)}&index=${T.ytIdx || 1}`;
+  const ep = T.datos.eps && T.datos.eps[T.epIdx];
+  return ep && ep.yt ? `https://www.youtube.com/watch?v=${encodeURIComponent(ep.yt)}` : "";
+}
 function ahora() {
   const a = $("#ahora"); if (!a) return;
   if (!T.on || !T.lista.length) { a.innerHTML = `<span>${T.lista.length} canales · pulsa encender o elige un programa en la ${esDial(T.era) ? "programación" : "página de teletexto"}.</span><span class="ctrl"><button id="a-fs" class="fs">⛶ Pantalla completa</button><button id="a-crt">Efecto CRT: ${crtOn() ? "sí" : "no"}</button>${botonParpadeo()}</span>`; $("#a-fs").onclick = pantallaCompleta; enlazarParpadeo(); $("#a-crt").onclick = () => { store.set("dda:crt:tele", !crtOn()); aplicarCRT(); ahora(); }; return; }
@@ -734,6 +745,7 @@ function ahora() {
       <button id="a-fs" class="fs" title="Pantalla completa (tecla F o doble clic en la pantalla)">⛶ Pantalla completa</button>
       <button id="a-crt" title="Efecto de tele de tubo">Efecto CRT: ${crtOn() ? "sí" : "no"}</button>
       ${botonParpadeo()}
+      ${ytEnlace() ? `<a href="${esc(ytEnlace())}" target="_blank" rel="noopener" title="Ábrelo en YouTube (en la tele suele abrir la app, donde sí puedes saltar los anuncios con el mando)">▶ Abrir en YouTube</a>` : ""}
       <a href="index.html#/serie/${esc(s.id)}/${T.fi ?? 0}">Lista de capítulos</a>
     </span>`;
   $("#a-pausa").onclick = pausa;
