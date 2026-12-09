@@ -221,7 +221,7 @@ function pintarSeries() {
 /* ---------- vista: serie ---------- */
 let CTX = null;
 /* ---------- películas (cine.js) ---------- */
-const decadaPeli = y => { y = y || 1985; return y < 1980 ? 70 : (Math.floor(y / 10) * 10) % 100; };
+const decadaPeli = y => { y = y || 1985; return y >= 2000 ? 100 : y < 1980 ? 70 : (Math.floor(y / 10) * 10) % 100; };
 const PELIS = ((window.CINE && window.CINE.pelis) || []).map(p => ({
   id: "cine-" + p.id, peli: true, titulo: p.titulo, anyo: p.anyo, genero: p.genero || "Otras", origen: p.origen,
   portada: p.caratula || (p.yt ? `https://i.ytimg.com/vi/${p.yt}/hqdefault.jpg` : iaImg(p.id)), pais: "", sinopsis: "",
@@ -231,7 +231,7 @@ const PELIS = ((window.CINE && window.CINE.pelis) || []).map(p => ({
 function enlaceTele(s) {   // mismo orden que en tele.html: por década y título
   const e = decadaPeli(s.anyo);
   const n = PELIS.filter(x => decadaPeli(x.anyo) === e).sort((a, b) => nat(a.titulo, b.titulo)).indexOf(s) + 1;
-  return `tele.html#cine${e}/${n}/play`;
+  return `tele.html#cine${nombreDecada(e)}/${n}/play`;
 }
 const FP = store.get("dda:filtrosPelis", {idioma: "todos", genero: "", decada: "", texto: ""});
 function vistaPeliculas() {
@@ -241,7 +241,7 @@ function vistaPeliculas() {
     <div class="filters">
       ${[["todos","Todas"],["es","Castellano"],["ca","Català"],["es-419","Latino"]].map(([v, l]) => `<button class="chip ${FP.idioma === v ? "on" : ""}" data-pi="${v}">${l}</button>`).join("")}
       <select id="p-gen"><option value="">Todos los géneros</option>${generos.map(g => `<option ${FP.genero === g ? "selected" : ""}>${esc(g)}</option>`).join("")}</select>
-      <select id="p-dec"><option value="">Cualquier década</option>${[70, 80, 90].map(d => `<option value="${d}" ${String(FP.decada) === String(d) ? "selected" : ""}>Años ${d}</option>`).join("")}</select>
+      <select id="p-dec"><option value="">Cualquier década</option>${[70, 80, 90, 100].map(d => `<option value="${d}" ${String(FP.decada) === String(d) ? "selected" : ""}>Años ${nombreDecada(d)}</option>`).join("")}</select>
       <input id="p-txt" type="search" placeholder="Buscar película…" value="${esc(FP.texto)}">
     </div>
     <div id="lista-pelis"></div>`;
@@ -274,7 +274,7 @@ function vistaSerie(sid, fi = 0, epKey = null) {
         ${s.original && s.original !== s.titulo ? `<div class="orig">${esc(s.original)}</div>` : ""}
         <div class="s" style="color:var(--dim)">${[s.anyo, s.pais, s.estudio, s.episodios && s.episodios + " episodios"].filter(Boolean).map(esc).join(" · ")}</div>
         ${s.sinopsis ? `<p>${esc(s.sinopsis)}</p>` : ""}
-        ${s.peli ? `<p><a class="btn pri" href="${enlaceTele(s)}">📺 Verla en la tele de los ${decadaPeli(s.anyo)}</a> <a class="btn" href="#/peliculas">← Todas las películas</a></p>` : ""}
+        ${s.peli ? `<p><a class="btn pri" href="${enlaceTele(s)}">📺 Verla en la tele de los ${nombreDecada(decadaPeli(s.anyo))}</a> <a class="btn" href="#/peliculas">← Todas las películas</a></p>` : ""}
         <div class="fuentes">${s.fuentes.map((x, i) => `<button class="fuente-btn ${i === fi ? "on" : ""}" data-fi="${i}">${esc(x.nombre || "Versión " + (i + 1))}
           <small>${[(x.idioma || []).map(l => IDIOMAS[l] || l).join(" / "), x.soporte, x.calidad].filter(Boolean).map(esc).join(" · ")}</small></button>`).join("")}</div>
         ${f.nota ? `<div class="nota">${esc(f.nota)}</div>` : ""}

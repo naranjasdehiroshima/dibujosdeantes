@@ -390,6 +390,15 @@ window.CINE = {
    "caratula": null
   },
   {
+   "id": "chip.y.-dale.-al.-rescate.-2022",
+   "titulo": "Chip y Chop: al rescate",
+   "anyo": 2022,
+   "idioma": "es",
+   "origen": "Web",
+   "genero": "Animación",
+   "caratula": null
+  },
+  {
    "id": "christine_202403",
    "titulo": "Christine",
    "anyo": 1983,

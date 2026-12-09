@@ -293,7 +293,7 @@ const cacheEps = new Map();
 
 /* ---------- cine y tráilers (cine.js) ---------- */
 const CINE = window.CINE || {pelis: [], trailers: []};
-const decadaCine = y => { y = y || 1985; return y < 1980 ? 70 : (Math.floor(y / 10) * 10) % 100; };
+const decadaCine = y => { y = y || 1985; return y >= 2000 ? 100 : y < 1980 ? 70 : (Math.floor(y / 10) * 10) % 100; };
 const CINE_SERIES = CINE.pelis.map(p => ({
   id: "cine-" + p.id, titulo: p.titulo, emision: p.anyo, anyo: p.anyo, genero: p.genero, origen: p.origen,
   portada: p.caratula || (p.yt ? `https://i.ytimg.com/vi/${p.yt}/hqdefault.jpg` : iaImg(p.id)), caratula: p.caratula,
@@ -305,7 +305,7 @@ const TRAILERS = CINE.trailers.map(t => ({id: "tr-" + t.id, titulo: t.titulo, em
     ? {nombre: t.titulo, idioma: [t.idioma], soporte: "VHS", calidad: t.n + " vídeos", tipo: "youtube-videos", ids: t.videos.map(v => v.id), titulos: t.videos.map(v => v.titulo)}
     : {nombre: t.titulo, idioma: [t.idioma], soporte: "VHS", calidad: t.n + " tráilers", tipo: "youtube-lista", id: t.id}]}));
 const TELE = CINE.tele || [];
-function hashDe(n) { return T.modo === "cine" ? `#cine${T.era}/${n}` : T.modo === "trailers" ? `#trailers/${n}` : T.modo === "tv" ? `#tv/${n}` : `#${nombreDecada(T.era)}/${n}`; }
+function hashDe(n) { return T.modo === "cine" ? `#cine${nombreDecada(T.era)}/${n}` : T.modo === "trailers" ? `#trailers/${n}` : T.modo === "tv" ? `#tv/${n}` : `#${nombreDecada(T.era)}/${n}`; }
 const azar = n => Math.floor(Math.random() * n);
 const esDial = e => e === 70 || e === 80;
 
@@ -340,6 +340,7 @@ function ruido(on) {
     const paso = () => { const d = img.data; for (let i = 0; i < d.length; i += 4) { const v = Math.random() * 255 | 0; d[i] = d[i + 1] = d[i + 2] = v; d[i + 3] = 255; } ctx.putImageData(img, 0, 0); ruidoRAF = requestAnimationFrame(paso); };
     paso();
     sonidoRuido(true);
+    clearTimeout(window.__tRuido); window.__tRuido = setTimeout(() => sonidoRuido(false), 900);
   } else sonidoRuido(false);
 }
 function sonidoRuido(on) {
@@ -562,7 +563,15 @@ function ponerCap(i) {
   v.onerror = () => { k++; probar(); };
   const prev = progreso()[ep.key];
   v.addEventListener("loadedmetadata", () => { if (T.serie && T.serie.zapping && v.duration > 300) v.currentTime = Math.random() * (v.duration - 240); else if (prev && prev.t > 15 && prev.d && prev.t / prev.d < 0.95) v.currentTime = prev.t; v.play().catch(() => { setMsg("Toca la pantalla para empezar"); }); }, {once: true});
-  v.onplaying = () => { setMsg(""); };
+  // mientras carga: nieve y «buscando señal»; si tarda, zapping a otra cinta o aviso
+  const tokCarga = T.token, epCarga = i;
+  clearTimeout(T.tCarga); clearTimeout(T.tAviso);
+  ruido(true); setMsg("BUSCANDO SEÑAL…");
+  let arrancado = false;
+  v.onplaying = () => { arrancado = true; clearTimeout(T.tCarga); clearTimeout(T.tAviso); ruido(false); setMsg(""); };
+  const sigueIgual = () => !arrancado && T.on && T.token === tokCarga && T.epIdx === epCarga && $("#medio video") === v;
+  if (T.serie && T.serie.zapping) T.tCarga = setTimeout(() => { if (sigueIgual()) siguienteCap(); }, 12000);
+  T.tAviso = setTimeout(() => { if (sigueIgual()) { ruido(false); setMsg("archive.org va lento con este archivo… espera un poco o cambia de canal"); } }, 20000);
   let ult = 0;
   const ctx = {serie: s, fi: T.fi};
   v.ontimeupdate = () => { if (Date.now() - ult > 4000 && v.duration) { ult = Date.now(); guardarProg(ep, v.currentTime, v.duration, ctx); } if (T.era >= 90) vfdTiempo(v.currentTime); };
@@ -721,7 +730,7 @@ function vistaVideoclub(sala = "dibujos") {
   let cuerpo = "";
   if (sala === "cine") {
     const porGenero = {};
-    for (const e of [70, 80, 90]) canales(e, "cine").forEach((s, i) => (porGenero[s.genero || "Otras"] = porGenero[s.genero || "Otras"] || []).push({s, h: `cine${e}/${i + 1}/play`}));
+    for (const e of [70, 80, 90, 100]) canales(e, "cine").forEach((s, i) => (porGenero[s.genero || "Otras"] = porGenero[s.genero || "Otras"] || []).push({s, h: `cine${nombreDecada(e)}/${i + 1}/play`}));
     const orden = ["Aventuras", "Comedia", "Ciencia ficción", "Acción", "Terror", "Drama y suspense", "Western", "Animación", "Otras"];
     cuerpo = Object.keys(porGenero).sort((x, y) => orden.indexOf(x) - orden.indexOf(y)).map(g => `<div class="estante"><h3>${esc(g)}</h3>
       <div class="balda">${porGenero[g].sort((x, y) => nat(x.s.titulo, y.s.titulo)).map(({s, h}, i) => cintaHTML(s, h, i, esc(s.origen || "").replace("VHS de ", "").replace("Emisión ", "Grabada de<br>"))).join("")}</div></div>`).join("")
@@ -748,8 +757,8 @@ function ruta() {
   salirPseudo();
   if (T && T.on) apagar();
   if (a === "videoclub") return vistaVideoclub(b || "dibujos");
-  const mc = /^cine(70|80|90)$/.exec(a || "");
-  if (mc) { vistaTele(+mc[1], b ? +b : null, "cine"); if (c === "play") encender(); return; }
+  const mc = /^cine(70|80|90|2000)$/.exec(a || "");
+  if (mc) { vistaTele(mc[1] === "2000" ? 100 : +mc[1], b ? +b : null, "cine"); if (c === "play") encender(); return; }
   if (a === "trailers") { vistaTele(80, b ? +b : 1, "trailers"); if (c === "play") encender(); return; }
   if (a === "tv") { vistaTele(90, b ? +b : 1, "tv"); if (c === "play") encender(); return; }
   const era = a === "90" ? 90 : a === "70" ? 70 : a === "2000" ? 100 : 80;
