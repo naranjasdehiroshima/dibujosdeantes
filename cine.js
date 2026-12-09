@@ -886,6 +886,15 @@ window.CINE = {
    "caratula": "https://iiif.archive.org/image/iiif/3/coleccion-de-caratula-de-vhs-beta%2FEL_INVENCIBLE_VHS.jpg/full/420,/0/default.jpg"
   },
   {
+   "id": "el-libro-de-la-selva_202612",
+   "titulo": "El libro de la selva",
+   "anyo": 1967,
+   "idioma": "es",
+   "origen": "Web",
+   "genero": "Animación",
+   "caratula": null
+  },
+  {
    "id": "el-muneco-diabolico_202402",
    "titulo": "El Muñeco Diabolico",
    "anyo": 1988,
@@ -1030,6 +1039,15 @@ window.CINE = {
    "caratula": null
   },
   {
+   "id": "el-ultimo-boy-scout-1991-fullscreen-espanol-latino-vhs-rip",
+   "titulo": "El Último Boy Scout",
+   "anyo": 1991,
+   "idioma": "es-419",
+   "origen": "VHS",
+   "genero": "Acción",
+   "caratula": null
+  },
+  {
    "id": "el-ultimo-gran-heroe-1993-fullscreen-espanol-latino-dvd-rip",
    "titulo": "El Ultimo Gran Héroe",
    "anyo": 1993,
@@ -1045,15 +1063,6 @@ window.CINE = {
    "idioma": "es-419",
    "origen": "VHS",
    "genero": "Ciencia ficción",
-   "caratula": null
-  },
-  {
-   "id": "el-ultimo-boy-scout-1991-fullscreen-espanol-latino-vhs-rip",
-   "titulo": "El Último Boy Scout",
-   "anyo": 1991,
-   "idioma": "es-419",
-   "origen": "VHS",
-   "genero": "Acción",
    "caratula": null
   },
   {
@@ -1435,6 +1444,15 @@ window.CINE = {
    "caratula": null
   },
   {
+   "id": "la-mascara-del-zorro-1998-espanol-latino-vhs-rip-fullscreen",
+   "titulo": "La Máscara Del Zorro",
+   "anyo": 1998,
+   "idioma": "es-419",
+   "origen": "VHS",
+   "genero": "Acción",
+   "caratula": "https://iiif.archive.org/image/iiif/3/coleccion-de-caratula-de-vhs-beta%2FLA_MASCARA_DEL_ZORRO.JPG/full/420,/0/default.jpg"
+  },
+  {
    "id": "la-matanza-de-texas-edi-manga-video",
    "titulo": "La Matanza De Texas ( Edi Manga Video)",
    "anyo": 1974,
@@ -1469,15 +1487,6 @@ window.CINE = {
    "origen": "VHS de videoclub",
    "genero": "Acción",
    "caratula": null
-  },
-  {
-   "id": "la-mascara-del-zorro-1998-espanol-latino-vhs-rip-fullscreen",
-   "titulo": "La Máscara Del Zorro",
-   "anyo": 1998,
-   "idioma": "es-419",
-   "origen": "VHS",
-   "genero": "Acción",
-   "caratula": "https://iiif.archive.org/image/iiif/3/coleccion-de-caratula-de-vhs-beta%2FLA_MASCARA_DEL_ZORRO.JPG/full/420,/0/default.jpg"
   },
   {
    "id": "la-noche-de-los-muertos-vivientes-videoclub-1990-25fps-2500kps",
@@ -1696,6 +1705,25 @@ window.CINE = {
    "caratula": null
   },
   {
+   "id": "mas-alla-de-los-suenos-1998-fullscreen-espanol-latino-vhs-rip",
+   "titulo": "Más Allá De Los Sueños",
+   "anyo": 1998,
+   "idioma": "es-419",
+   "origen": "VHS",
+   "genero": "Drama y suspense",
+   "caratula": null
+  },
+  {
+   "id": "yt-matilda",
+   "yt": "W-8GXVyodRg",
+   "titulo": "Matilda",
+   "anyo": 1996,
+   "idioma": "es-419",
+   "origen": "YouTube",
+   "genero": "Comedia",
+   "caratula": null
+  },
+  {
    "id": "matrix-1999-espanol-latino-4x-3",
    "titulo": "Matrix",
    "anyo": 1999,
@@ -1801,15 +1829,6 @@ window.CINE = {
    "idioma": "es",
    "origen": "VHS de videoclub",
    "genero": "Terror",
-   "caratula": null
-  },
-  {
-   "id": "mas-alla-de-los-suenos-1998-fullscreen-espanol-latino-vhs-rip",
-   "titulo": "Más Allá De Los Sueños",
-   "anyo": 1998,
-   "idioma": "es-419",
-   "origen": "VHS",
-   "genero": "Drama y suspense",
    "caratula": null
   },
   {
@@ -1984,20 +2003,20 @@ window.CINE = {
    "caratula": null
   },
   {
-   "id": "posesion-infernal-de-video-a-video-edicion-videoclub-distribuidora",
-   "titulo": "Posesion Infernal",
-   "anyo": 1981,
-   "idioma": "es",
-   "origen": "VHS de videoclub",
-   "genero": "Terror",
-   "caratula": null
-  },
-  {
    "id": "poseidos-1998-fullscreen-espanol-latino-dvd-rip",
    "titulo": "Poseídos",
    "anyo": 1998,
    "idioma": "es-419",
    "origen": "VHS",
+   "genero": "Terror",
+   "caratula": null
+  },
+  {
+   "id": "posesion-infernal-de-video-a-video-edicion-videoclub-distribuidora",
+   "titulo": "Posesion Infernal",
+   "anyo": 1981,
+   "idioma": "es",
+   "origen": "VHS de videoclub",
    "genero": "Terror",
    "caratula": null
   },
@@ -2062,6 +2081,15 @@ window.CINE = {
    "idioma": "es-419",
    "origen": "VHS",
    "genero": "Comedia",
+   "caratula": null
+  },
+  {
+   "id": "rh-1973-open-matte-35mm",
+   "titulo": "Robin Hood (copia en 35 mm)",
+   "anyo": 1973,
+   "idioma": "en",
+   "origen": "35 mm",
+   "genero": "Animación",
    "caratula": null
   },
   {
@@ -2909,9 +2937,13 @@ window.CINE = {
     {
      "id": "yaOSZwVvzMM",
      "titulo": "Los tres Reyes Magos"
+    },
+    {
+     "id": "VzIttv2eyy0",
+     "titulo": "MTV, Nochebuena de 1982"
     }
    ],
-   "n": 14
+   "n": 15
   },
   {
    "id": "PLzZTBzSFKjE59oCGtYXaApgXHiatYo7uD",
@@ -3833,6 +3865,9 @@ window.CINE = {
      "id": "3pF5QJv-R08",
      "titulo": "Guy Marchand La Passionata  ( scopitone )"
     }
+   ],
+   "idioma": [
+    "fr"
    ]
   },
   {
@@ -3916,6 +3951,48 @@ window.CINE = {
    ]
   },
   {
+   "id": "mtv-youtube",
+   "sala": "mtv",
+   "titulo": "MTV con anuncios · 1982–1989",
+   "sub": "Emisiones completas con VJs y anuncios de la época, y la historia de MTV Latino",
+   "anyo": 1985,
+   "soporte": "VHS",
+   "idioma": [
+    "en",
+    "es-419"
+   ],
+   "videos": [
+    {
+     "id": "VzIttv2eyy0",
+     "titulo": "MTV, Nochebuena de 1982 (con Nina Blackwood)"
+    },
+    {
+     "id": "jw38kPz6mrM",
+     "titulo": "MTV, especial de Halloween con Elvira (31/10/1984)"
+    },
+    {
+     "id": "euJiPVtiKIc",
+     "titulo": "MTV 1985: vídeos y VJs con anuncios"
+    },
+    {
+     "id": "i66mcSAwfws",
+     "titulo": "MTV: The Year in Rock (1985)"
+    },
+    {
+     "id": "mRoL9zPr9-4",
+     "titulo": "MTV: lo mejor de 1986 con anuncios"
+    },
+    {
+     "id": "MBerxcLp-Dc",
+     "titulo": "MTV Late Night, 17 de junio de 1989"
+    },
+    {
+     "id": "oLbveZxzjKk",
+     "titulo": "La historia de MTV Latino: 10 años"
+    }
+   ]
+  },
+  {
    "id": "mtv-90s",
    "sala": "mtv",
    "titulo": "MTV y VH1 · finales de los 90",
@@ -3952,6 +4029,91 @@ window.CINE = {
     "shakira-mtv-unplugged-1999",
     "neil-young-mtv-unplugged",
     "mariah-carey-mtv-unplugged"
+   ]
+  },
+  {
+   "id": "unplugged-canciones",
+   "sala": "directo",
+   "titulo": "MTV Unplugged · grandes canciones",
+   "sub": "Nirvana, The Cure, Pearl Jam, Dylan, Alice in Chains…",
+   "anyo": 1993,
+   "soporte": "TV",
+   "idioma": [
+    "en"
+   ],
+   "videos": [
+    {
+     "id": "aWmkuH1k7uA",
+     "titulo": "Nirvana - All Apologies (MTV Unplugged)"
+    },
+    {
+     "id": "Wg60Az10A_E",
+     "titulo": "Soul Asylum - Runaway Train [Live @ MTV Unplugged]"
+    },
+    {
+     "id": "cJpB_AEZf6U",
+     "titulo": "Bob Dylan - Knockin' On Heaven's Door (MTV Unplugged)"
+    },
+    {
+     "id": "xMjDc8MJotU",
+     "titulo": "Neil Young - Harvest Moon (unplugged)"
+    },
+    {
+     "id": "AhcttcXcRYY",
+     "titulo": "Nirvana - About A Girl (MTV Unplugged)"
+    },
+    {
+     "id": "QulBUdp-SAQ",
+     "titulo": "George Michael - Freedom '90"
+    },
+    {
+     "id": "k7v1q-dF6Aw",
+     "titulo": "KISS \"Unplugged\" Beth"
+    },
+    {
+     "id": "BWTxiEz-7C0",
+     "titulo": "It's been awhile - Unplugged"
+    },
+    {
+     "id": "3g1Tu2Ulrk0",
+     "titulo": "Jeremy (Live) - MTV Unplugged - Pearl Jam"
+    },
+    {
+     "id": "Oztkl0GKTng",
+     "titulo": "POISON - Every Rose Has Its Thorn 1990  Unplugged"
+    },
+    {
+     "id": "awexsAcncAI",
+     "titulo": "Paul McCartney - And I Love Her (Live)"
+    },
+    {
+     "id": "VsaO0COsE0I",
+     "titulo": "The Cure - Just Like Heaven (MTV Unplugged)"
+    },
+    {
+     "id": "hWsHD1ed7Yg",
+     "titulo": "Elton John  Bennie and the Jets 1990 on MTV Unplugged"
+    },
+    {
+     "id": "nWK0kqjPSVI",
+     "titulo": "Alice In Chains - Down in a Hole (MTV Unplugged - HD Video)"
+    },
+    {
+     "id": "x1k_Nhf-j1U",
+     "titulo": "Zombie (MTV Unplugged Version)"
+    },
+    {
+     "id": "yCfkqQ5O9mc",
+     "titulo": "Chris Isaak - Wicked Game (MTV Unplugged) [HD]"
+    },
+    {
+     "id": "H1tPiqT5zeE",
+     "titulo": "Radiohead - Creep (MTV Unplugged Live & Acoustic)"
+    },
+    {
+     "id": "m2CQ0FvAZuw",
+     "titulo": "Rod Stewart - Maggie May (Live Unplugged) (Official HD Remastered Video)"
+    }
    ]
   },
   {
@@ -3996,6 +4158,2074 @@ window.CINE = {
    "ids": [
     "topofthepops",
     "tot-p-1985-big-hits"
+   ]
+  }
+ ],
+ "laserdisc": [
+  {
+   "id": "ld-rarities",
+   "titulo": "LaserDisc Rarities",
+   "sub": "Animación por ordenador, cine de animación canadiense, conciertos y rarezas restauradas",
+   "anyo": 1990,
+   "idioma": [
+    "en"
+   ],
+   "videos": [
+    {
+     "id": "_Czvg5mL7Aw",
+     "titulo": "Odyssey Into the Mind's Eye | 1080p | LaserDisc Restoration | GW-A.I."
+    },
+    {
+     "id": "XMCxBRos_DU",
+     "titulo": "The Gate to the Mind's Eye | V2 | 1080p | LaserDisc Restoration | GW-A.I."
+    },
+    {
+     "id": "SGV3TROMZao",
+     "titulo": "Visual Pathfinders: The World of Robert Abel 1985 | LaserDisc  Restoration | 1080p | GW-A I."
+    },
+    {
+     "id": "OA-yeGbjqo4",
+     "titulo": "EARTH WIND AND FIRE Live At The Oakland Coliseum, CA 1981 | LD to 1080p | GW-A.I."
+    },
+    {
+     "id": "BUNzoRB1oDo",
+     "titulo": "Comic Relief: Madeline Kahn as Lili Von Shtupp | 1986 | LD to 1080p | GW-A.I."
+    },
+    {
+     "id": "1QqF7lgv-gc",
+     "titulo": "The Gate To The Mind's Eye:  Quantum Mechanic | LD to 2k | 60FPS | GW-A.I."
+    },
+    {
+     "id": "HRnKG9Mkbzs",
+     "titulo": "Computer Animation Festival VOL 2 | LD to 1080p GW-A.I."
+    },
+    {
+     "id": "XQKyKyVbHls",
+     "titulo": "Computer Animation Festival VOL 1 | LD to 1080p GW-A.I."
+    },
+    {
+     "id": "W90GFOOENhE",
+     "titulo": "NFBOC: CANADIAN ANIMATION 1992 | V2 | D2 | 1080p GW-A.I."
+    },
+    {
+     "id": "wmaJMMAl6_8",
+     "titulo": "NFBOC: CANADIAN ANIMATION 1992 | V2 | D1 | 1080p GW-A.I."
+    },
+    {
+     "id": "uWKkMwhaSoE",
+     "titulo": "NFBOC:  CANADIAN ANIMATION 1992 | V1 | D2 | 1080p GW-A.I."
+    },
+    {
+     "id": "hn8ETGI6aME",
+     "titulo": "NFBOC:  CANADIAN ANIMATION 1992 | V1 | D1 | 1080p GW-A.I."
+    },
+    {
+     "id": "n4GoCJt_GaE",
+     "titulo": "National Geographic: The Invisible World 1979 / LD | 1080P GW A.I."
+    },
+    {
+     "id": "-yqtGT1Ick4",
+     "titulo": "The RocketShip Reel 1991 LaserDisc to 1080p"
+    },
+    {
+     "id": "NcHOupIWwgc",
+     "titulo": "Academy Award Winners! Animated Short Films LD to 1080p"
+    },
+    {
+     "id": "xrOD0Thi12A",
+     "titulo": "Service Merchandise in store programming Jan. 1998 LD to 1080p"
+    },
+    {
+     "id": "fiAopfNa8cI",
+     "titulo": "Computer Animation Festival  v. 2.0 Testing new method Audio/Video"
+    },
+    {
+     "id": "u7pdAaAYytw",
+     "titulo": "American Video Art Anthology: Volume 1 1988 Laser Disc/480p/A.I. Cleanup"
+    },
+    {
+     "id": "v3UB2i2f6xI",
+     "titulo": "Bingo Miki & Inner Galaxy Orchestra: The EVE 1980 / 480P Laser Disc Clean Up"
+    },
+    {
+     "id": "yAC9QFO2itM",
+     "titulo": "Academy Award Winners! Animated Short Films LaserDisc 1960 - 1983"
+    },
+    {
+     "id": "oqVtNMtPoZ8",
+     "titulo": "The RocketShip Reel 1991 LaserDisc"
+    },
+    {
+     "id": "uFZjcTk9Qfk",
+     "titulo": "Computer Visions 1991 LaserDisc/Birth of Computer Animation"
+    },
+    {
+     "id": "of3PZ-yzSiw",
+     "titulo": "ELTON JOHN IN CENTRAL PARK 1980 LaserDisc"
+    }
+   ]
+  },
+  {
+   "id": "ld-pelis",
+   "titulo": "Películas completas en LaserDisc",
+   "sub": "La colección de Jimmie Pharris",
+   "anyo": 1988,
+   "idioma": [
+    "en"
+   ],
+   "videos": [
+    {
+     "id": "yAC9QFO2itM",
+     "titulo": "Academy Award Winners! Animated Short Films LaserDisc 1960 - 1983"
+    },
+    {
+     "id": "oqVtNMtPoZ8",
+     "titulo": "The RocketShip Reel 1991 LaserDisc"
+    },
+    {
+     "id": "uFZjcTk9Qfk",
+     "titulo": "Computer Visions 1991 LaserDisc/Birth of Computer Animation"
+    },
+    {
+     "id": "of3PZ-yzSiw",
+     "titulo": "ELTON JOHN IN CENTRAL PARK 1980 LaserDisc"
+    },
+    {
+     "id": "E1RCJ7R4a_Q",
+     "titulo": "The Force (1994) Full Movie (Laserdisc Rip)"
+    },
+    {
+     "id": "SxtXBmhR3LA",
+     "titulo": "[1988] Dragon Quest Fantasia Video - Full Laserdisc Rip"
+    },
+    {
+     "id": "ApEh9Sm4BR0",
+     "titulo": "Stanley Kubrick A Life in Pictures | Filmmakers Behind the Scenes | Warner Bros. Entertainment"
+    },
+    {
+     "id": "IByAfvl3270",
+     "titulo": "RIDERS OF THE STORM 1986 Full Movie Dennis Hopper LaserdiscRip"
+    },
+    {
+     "id": "XiXLFYe3e60",
+     "titulo": "Gems and Minerals-The Ultimate Rock Video-1989 Laserdisc HD Encode"
+    },
+    {
+     "id": "EXTWdgBW8B4",
+     "titulo": "SAINT FAUSTINA FULL MOVIE"
+    },
+    {
+     "id": "ndP3EpGhCjY",
+     "titulo": "Sodom and Gomorrah 1962 Full Movie   YouTube"
+    },
+    {
+     "id": "oY9-Fign-n4",
+     "titulo": "State of the Art of Computer Animation (Laserdisc, 1988)"
+    },
+    {
+     "id": "lPcYxwp4QkM",
+     "titulo": "Harmagedon Genma Taisen 1983 - By Back To The 80s 2"
+    },
+    {
+     "id": "MU_LfS4ODFs",
+     "titulo": "Final Fantasy Legend of the Crystals Movie (English)"
+    },
+    {
+     "id": "iBFfqYfuZKw",
+     "titulo": "Area 88 OVA Act 1,2 English Dub"
+    },
+    {
+     "id": "xmdZLEyzKQo",
+     "titulo": "VIRULENTS - Animated Horror Movie [FULL]"
+    },
+    {
+     "id": "O-pLBKy0K74",
+     "titulo": "ROBOTECH: THE UNTOLD STORY"
+    },
+    {
+     "id": "5y_d0_UEs_M",
+     "titulo": "ULTRA STREET FIGHTER IV (THE ANIMATED MOVIE)"
+    },
+    {
+     "id": "vo33mjBebPI",
+     "titulo": "Summer Camp Nightmare c1987 Ebassy Home Entertainment"
+    },
+    {
+     "id": "BR-X3yFl6OM",
+     "titulo": "The Wizard Of Speed And Time (1988) Full Movie Laser Disc Rip ENGLISH"
+    },
+    {
+     "id": "VItItJY6Hp0",
+     "titulo": "Early Warning | Full Movie | End Times Classic!"
+    },
+    {
+     "id": "q9kxnFou6bw",
+     "titulo": "[LaserDisc 60fps] Odyssey Into the Mind's Eye (1996)"
+    },
+    {
+     "id": "3FnKBmsfeEo",
+     "titulo": "Confidential (1986)"
+    },
+    {
+     "id": "4_UxVbZSrDI",
+     "titulo": "Thrillkill (1987)"
+    },
+    {
+     "id": "sPoFS7u7qJ8",
+     "titulo": "Prime Time Murder (a.k.a. Stringer) - 1992"
+    },
+    {
+     "id": "gFm5shoYvp8",
+     "titulo": "Striker's Mountain (1985)"
+    },
+    {
+     "id": "5kvZE1pIEws",
+     "titulo": "The Projectionist (1971)"
+    },
+    {
+     "id": "Ps8h-u4vDF0",
+     "titulo": "[LaserDisc 60fps Widescreen] The Gate to the Mind's Eye (1994, Constant Image Height)"
+    },
+    {
+     "id": "Kz56q4t6fek",
+     "titulo": "Full 30 Mins Return of the Jedi EditDroid Laserdisc *OFFICIAL*"
+    },
+    {
+     "id": "VsgTd-1ZYuw",
+     "titulo": "Special Effects of Star Wars The Empire Strikes Back Complete LaserDisc"
+    },
+    {
+     "id": "qeYCh2yxiq0",
+     "titulo": "The Lost Ark of the Covenant Exposed | Parable Full Episode"
+    },
+    {
+     "id": "KQ-yIsrOUU8",
+     "titulo": "RECORDABLE ‘Laserdisc’ - Sony CRVdisc"
+    },
+    {
+     "id": "Z5Ndys7Ygcc",
+     "titulo": "Fire and Ice (1983) - Ralph Bakshi / Frank Frazetta"
+    },
+    {
+     "id": "BSDp2p8LpQs",
+     "titulo": "The Wizard's Christmas (2016) | Full Movie | Christmas Animation"
+    },
+    {
+     "id": "b4IvJjEM8m0",
+     "titulo": "Full Movie: The Forbidden Empire"
+    },
+    {
+     "id": "_9ZFF1r6ysw",
+     "titulo": "Wizards of Earth (2021) - Full Feature Length Movie"
+    },
+    {
+     "id": "Cr_rb_pitHk",
+     "titulo": "An Exhaustive History of Ralph Bakshi's Lord of the Rings"
+    },
+    {
+     "id": "sZzo6JkIqtE",
+     "titulo": "Divination (2011) | Full Action Thriller Movie | D'Angelo Midili | Natasha Sims | Lisa Coronado"
+    },
+    {
+     "id": "iZjG9GeyeRE",
+     "titulo": "Lady Death Full Movie (2004) [English]"
+    },
+    {
+     "id": "hGgUwTvAYkY",
+     "titulo": "My Science Project 1985"
+    },
+    {
+     "id": "LkdWdBg-0kA",
+     "titulo": "Spicy City🍸"
+    },
+    {
+     "id": "gACKE-e99Zk",
+     "titulo": "BASTARD!! (1992)"
+    },
+    {
+     "id": "VeD_VH5-p8A",
+     "titulo": "STARCHASER 🚀 The Legend of Orin"
+    },
+    {
+     "id": "wVtnQwSJB5o",
+     "titulo": "Blood Reign Curse of the Yoma English * japan cartoon full eng * cartoon movie full"
+    },
+    {
+     "id": "Pgi_5JOZxa4",
+     "titulo": "Appleseed - 1988 - Masamune Shiro"
+    },
+    {
+     "id": "dh7W6euTIsw",
+     "titulo": "Vampire Wars"
+    },
+    {
+     "id": "Gqjc4MgurZg",
+     "titulo": "The Witcher Vampire Wars The Movie HD 2018"
+    },
+    {
+     "id": "WTPG-cKdRPM",
+     "titulo": "Final Fantasy   Clash of The Worlds   Full Movie 2018 Hd"
+    },
+    {
+     "id": "_g5xFo8YowQ",
+     "titulo": "Lensman The Secret of the Lens English Dubbed"
+    },
+    {
+     "id": "P73A2SSL2Vo",
+     "titulo": "X 1996"
+    },
+    {
+     "id": "B92pbv4hBqY",
+     "titulo": "Bayonetta: Bloody Fate (Anime Film)"
+    },
+    {
+     "id": "J7-UaW0VJ98",
+     "titulo": "CLOCKWORK PLANET - Anime English Dub| Episode 1-12 [Fullscreen]《#outlowedit》"
+    },
+    {
+     "id": "hBM2I3mEA2o",
+     "titulo": "Dead Space Downfall"
+    },
+    {
+     "id": "BBIL265le6U",
+     "titulo": "Dead Space Aftermath"
+    },
+    {
+     "id": "zc2bvxIN0a4",
+     "titulo": "Harmagedon (English Dub) | Full Movie"
+    },
+    {
+     "id": "XKw6OKh51ic",
+     "titulo": "Appleseed Alpha 2014"
+    },
+    {
+     "id": "Xg44r0LerUw",
+     "titulo": "Ergo Proxy (2006) 2-23 ep English Dubbed HD 1080p full screen 10h"
+    },
+    {
+     "id": "nKU4JC247aY",
+     "titulo": "lady of death full movie  سيدة الموت فلم كامل انمي"
+    },
+    {
+     "id": "FhTAY9djs1M",
+     "titulo": "Blade Of The Phantom Master English Dub"
+    },
+    {
+     "id": "I-bWN6McFSI",
+     "titulo": "BERSERK Anti-Cheese Edit II - FLESH AND BLOOD"
+    },
+    {
+     "id": "TbjiVSU7BOo",
+     "titulo": "Monolith Dungeon Episode 1-12 English Dub Anime Dub"
+    },
+    {
+     "id": "dUwbLKet7w0",
+     "titulo": "Horror Movie -Japanese movie"
+    },
+    {
+     "id": "bQZfL8etM9g",
+     "titulo": "Charles Bronson   Family of cops 2 Thriller"
+    },
+    {
+     "id": "UyKOsykNAjE",
+     "titulo": "The Exterminators of the Year 3000 (1983) Robert Iannucci | Action, Sci-Fi  Full Movie"
+    },
+    {
+     "id": "vkpBwCmfgyY",
+     "titulo": "Beynimdeki Düşman (1995) | Johnny Mnemonic | Türkçe Altyazılı | Keanu Reeves | Takeshi Kitano"
+    },
+    {
+     "id": "Qen1sQf7g5A",
+     "titulo": "VIRTUOSITY 1995"
+    },
+    {
+     "id": "i--mEfdgXpg",
+     "titulo": "Galaxina (1980) | RETRO SCI-FI MOVIE | Stephen Macht - Avery Schreiber - J.D. Hinton"
+    },
+    {
+     "id": "wUnxodNndH8",
+     "titulo": "Tinker, Tailor, Soldier, Spy [1979]"
+    },
+    {
+     "id": "iHNe7k0FvoQ",
+     "titulo": "The Flood FULL MOVIE | Disaster Movies | Thriller Movies | Tom Hardy | The Midnight Screening"
+    },
+    {
+     "id": "agBuBFbGZAQ",
+     "titulo": "Ultimate Classic Mr. Bean Compilation | Non Stop 5 Hours | Mr. Bean Official"
+    },
+    {
+     "id": "d64Wrl7IHzs",
+     "titulo": "One Thousand And One Nights | Full Movie | Complete Mini-Series | Epic Fantasy Adventure"
+    },
+    {
+     "id": "qoy7Vuac0kE",
+     "titulo": "The Diplomat FULL MOVIE | Thriller Movies | Dougray Scott | The Midnight Screening"
+    },
+    {
+     "id": "VW4eGOO0jcQ",
+     "titulo": "THE CURSE OF HUMPTY DUMPTY - NEW 2021 - EXCLUSIVE HD FULL HORROR MOVIE"
+    },
+    {
+     "id": "o_5hhdE70Pg",
+     "titulo": "Neverland 2011 | Historical Movies | Peter Pan"
+    },
+    {
+     "id": "-3ES2hsy7CU",
+     "titulo": "The Starving Games 2013 BRRIP Xvid AC3  BOA"
+    },
+    {
+     "id": "vXYB5DpqVSU",
+     "titulo": "The Count Of Monte Cristo 2002 1080p BRrip x264 YIFY"
+    },
+    {
+     "id": "N9-8c3bv9lI",
+     "titulo": "Hell And Back 2015 720p BluRay x264 YTS AG"
+    },
+    {
+     "id": "neGT7zFJqE4",
+     "titulo": "The Onion Movie 2 - Full Movie (2020)"
+    },
+    {
+     "id": "XDAhx92Ufs4",
+     "titulo": "The Baytown Outlaws - Full Movie -  Billy Bob Thornton, Eva Longoria, Thomas Brodie-Sangster"
+    },
+    {
+     "id": "ZGc6nrt5bSE",
+     "titulo": "Rules of Engagement  2h 3min   Drama  Thriller  (2000)"
+    },
+    {
+     "id": "1QClDX2sexc",
+     "titulo": "Stephen King's Rose Red (2002)"
+    },
+    {
+     "id": "vYgzyhHTn7E",
+     "titulo": "Dune - miniseries"
+    },
+    {
+     "id": "J_XqFJIymLM",
+     "titulo": "9 1/2 Ninjas! (1991) Full Movie"
+    },
+    {
+     "id": "QgeMihR3DTo",
+     "titulo": "''LIGHT OF DAY'' - MOVIE 1987 (HD)16:9 WIDESCREEN"
+    },
+    {
+     "id": "HxzJIz-yRU8",
+     "titulo": "Twilights Last Gleaming (Robert Adrich 1977) Burt Lancaster, Richard Widmark,  FULL MOVIE HD"
+    },
+    {
+     "id": "ifwedx6zdm8",
+     "titulo": "In like Flint - 1967 (Sub Esp)"
+    },
+    {
+     "id": "7_1iEoCILuQ",
+     "titulo": "Our man Flint - 1966 (Subt Esp)"
+    },
+    {
+     "id": "Dq0PbrQIO98",
+     "titulo": "THE HEARSE | Full HAUNTED HOUSE HORROR Movie HD"
+    },
+    {
+     "id": "UPgmllBQqhE",
+     "titulo": "ALEISTER CROWLEY’S MOST DANGEROUS HOUSE WAS NOT SUPPOSED TO BE FILMED (TRUE HORROR DOCUMENTARY)"
+    },
+    {
+     "id": "bU10x9n0niA",
+     "titulo": "New anime movie of 2023"
+    },
+    {
+     "id": "id1eRjO4p_0",
+     "titulo": "Robot Carnival | Full Anime Movie (English Subbed) | Katsuhiro Otomo, Joe Hisaishi"
+    },
+    {
+     "id": "1aSPh2QwHGk",
+     "titulo": "Guyver Bio Booster Armor (Full Series/English/1989)"
+    },
+    {
+     "id": "kWkea7Vjp9I",
+     "titulo": "Devil May Cry (Anime) 1-12ep English Dubbed HD 1080p full screen"
+    },
+    {
+     "id": "kvRl6XwrYSM",
+     "titulo": "Lady Death 💀 The Animated Movie"
+    },
+    {
+     "id": "td1lTGq55ms",
+     "titulo": "Demon City - Anime English Dub"
+    },
+    {
+     "id": "jr3wls-keGI",
+     "titulo": "Black Blood Brothers Full Movie English Dub Anime Movie 2021 Anime Movies Full Movie English Sub"
+    },
+    {
+     "id": "PTAbllsE8jY",
+     "titulo": "Black Blood Brothers Full Movie/ English Dub Anime Movie 2021/ Anime Movies Full Movie English Sub"
+    },
+    {
+     "id": "3aUXR9Ds33s",
+     "titulo": "Casshan Robot Hunter Anime English Dubbed"
+    },
+    {
+     "id": "vNKy-TD1jYI",
+     "titulo": "Tenchi Muyo! OVA 2-20 ep English Dubbed HD 1080p ( Ryo-Ohki season 1,2 & 3 ) full screen 10h"
+    },
+    {
+     "id": "SlbZqggcL4w",
+     "titulo": "August 12, 2020"
+    },
+    {
+     "id": "jgDUidO8rzI",
+     "titulo": "Tales of the Black Freighter"
+    },
+    {
+     "id": "0_4nmW5GZhQ",
+     "titulo": "Hellsing Ultimate Abridged Episodes 1-3 - Team Four Star (TFS)"
+    },
+    {
+     "id": "IyXbxabr_-w",
+     "titulo": "Riding Shotgun: Motion ComicFull"
+    },
+    {
+     "id": "oZYn5ZLfP6M",
+     "titulo": "Fight! Iczer-1"
+    },
+    {
+     "id": "rcfykg9jIZM",
+     "titulo": "BAOH English full OVA (Anime) HIGH QUALITY"
+    },
+    {
+     "id": "8mXNozBHHcI",
+     "titulo": "City Hunter The Motion Picture (English Dubbed) [VHS]"
+    },
+    {
+     "id": "C_xnWEperJI",
+     "titulo": "Demon City Shinjuku 1988 OVA English Dub"
+    },
+    {
+     "id": "I9OP96UxilA",
+     "titulo": "Space Battleship Yamato (Full Movie) 📽"
+    },
+    {
+     "id": "3fpvOyD5Jr0",
+     "titulo": "Ultramarine Movie - 1080p Quality"
+    },
+    {
+     "id": "1BE_QwV87ds",
+     "titulo": "ALIEN OMEGA - sci-fi animated fan-film"
+    },
+    {
+     "id": "oKRDjJScNqw",
+     "titulo": "Best Japanese anime full movie |  English dubbed movie"
+    },
+    {
+     "id": "xYXx-rR2s-w",
+     "titulo": "Latest Anime movies in English Dub | Code Breaker | Full movie HD | THE ANIME-TIST"
+    },
+    {
+     "id": "GGi4ZUACvpE",
+     "titulo": "Claymore (2007) all episodes 1-26 English DUBBED HD 1080p full screen  10h"
+    },
+    {
+     "id": "I7Q75DvNyTc",
+     "titulo": "Bikini Girls vs Dinosaurs | Sci-Fi Comedy | Full Movie | Super Hot Space Pilots"
+    },
+    {
+     "id": "C_Ch61m-PUs",
+     "titulo": "TEKKEN - The Motion Picture - HD English"
+    },
+    {
+     "id": "QKQyJgc09HA",
+     "titulo": "Decamillenium - Fantasy Animation - Full Movie - English Subtitle (HD)"
+    },
+    {
+     "id": "daRhjVQUlIs",
+     "titulo": "Wrath of the Ninja (Dub)"
+    },
+    {
+     "id": "Mrn3ObP8q9o",
+     "titulo": "PROPHECY (1979) monster horror movie"
+    },
+    {
+     "id": "6bzDlH_XLZA",
+     "titulo": "Dawn of the Dead (CANNES CUT) featuring RARE commentary w/ George Romero, Tom Savini, & Chris Romero"
+    },
+    {
+     "id": "ZKoScPqRdig",
+     "titulo": "New animation movies 2020 full movies english - comedy movies cartoon disney"
+    },
+    {
+     "id": "dww8Hekngmg",
+     "titulo": "LIFE BEYOND: Visions of Alien Life. Full Documentary Remastered (4K)"
+    },
+    {
+     "id": "G04FSXX7d7w",
+     "titulo": "Split Second | FREE FULL MOVIE | Rutger Hauer | Kim Cattrall | Alastair Duncan"
+    },
+    {
+     "id": "fbq-YlbUO_4",
+     "titulo": "Gabrielle Drake SHADO UFO"
+    },
+    {
+     "id": "26Fp2afzsPA",
+     "titulo": "THEY CAME FROM BEYOND SPACE 🎬 Full Sci-Fi Movie 🎬 English HD"
+    },
+    {
+     "id": "GDjSaNF89tU",
+     "titulo": "The Sexorcist (1974 )"
+    },
+    {
+     "id": "kE7NfbJ-eH0",
+     "titulo": "Mortal Kombat Chaotic New Era - Fatality Demonstration"
+    },
+    {
+     "id": "2_ir2xJEKCc",
+     "titulo": "Wolfenstein 2009 - Full Gameplay Walkthrough Full Game | PS3 FPS Games 🎮"
+    },
+    {
+     "id": "4Ba-uR-v9PI",
+     "titulo": "The Craziest DUI Arrests of ALL Time..."
+    },
+    {
+     "id": "s_KA_1K0RyE",
+     "titulo": "RiffTrax: Riff-A-Thon 2! 12 hours of comedy!"
+    },
+    {
+     "id": "ECFLik5eYS4",
+     "titulo": "Transylvania Twist (1989)"
+    },
+    {
+     "id": "PpkucXuyGVE",
+     "titulo": "Missing in Action 2  The Beginning 1985   Full Movie HD"
+    },
+    {
+     "id": "HwqMouXpwKY",
+     "titulo": "052 Sunday Night Cinny Dario Argento DOUBLE BILL - \"Demons\" (1985) & \"Demons 2\" (1986)"
+    },
+    {
+     "id": "0EBimY4kK_s",
+     "titulo": "062 Sunday Night Cinny : \"The Exorcist III\" (1990)"
+    },
+    {
+     "id": "6r8B2wFE0fI",
+     "titulo": "060 Sunday Night Cinny : \"Tales from the Crypt \" (1972)"
+    },
+    {
+     "id": "QpsTdf8xeWw",
+     "titulo": "057 Sunday Night Cinny : \"City of the Living Dead a.k.a. The Gates of Hell\" (1980)"
+    },
+    {
+     "id": "D5OynsPKUKU",
+     "titulo": "055 Sunday Night Cinny : \"Strange Brew\" (1983)"
+    },
+    {
+     "id": "OhvMKLBGyfA",
+     "titulo": "049 Sunday Night Cinny : \"Deadtime Stories\" (1986)"
+    },
+    {
+     "id": "XgY8bnWBd4E",
+     "titulo": "045 Sunday Night Cinny : \"Fright Night II\" (1988)"
+    },
+    {
+     "id": "FA11ykLJ6v0",
+     "titulo": "041 Sunday Night Cinny : \"Deranged\" (1974)"
+    },
+    {
+     "id": "HMK1zb6HUaA",
+     "titulo": "036 Sunday Night Cinny : \"Stone Cold\" (1991)"
+    },
+    {
+     "id": "1n40aEkZ8q4",
+     "titulo": "035 Sunday Night Cinny: \"Don't Look in the Basement\" (1973)"
+    },
+    {
+     "id": "Ar0ff-rGoP0",
+     "titulo": "028 Sunday Night Cinny :\"Don't be a Menace to South Central While Drinking Juice in the Hood\" (1996)"
+    },
+    {
+     "id": "BHXrxmP7gmw",
+     "titulo": "023 Sunday Night Cinny : \"The Vault of Horror\" (1973)"
+    },
+    {
+     "id": "LyZ2nhu-qwQ",
+     "titulo": "022 Sunday Night Cinny : \"The Octagon\" (1980)"
+    },
+    {
+     "id": "2Ce-jfffW6I",
+     "titulo": "014 Sunday Night Cinny : \"Meet the Feebles\" (1989)"
+    },
+    {
+     "id": "R0bgDRrwAI4",
+     "titulo": "011 Sunday Night Cinny : \"Shout at the Devil\" (1976)"
+    },
+    {
+     "id": "45R6g_5YLA8",
+     "titulo": "007 Sunday Night Cinny : \"TerrorVision\" (1986)"
+    },
+    {
+     "id": "-dR_SbPJxag",
+     "titulo": "The Creeping Flesh (1973)"
+    },
+    {
+     "id": "n4mmU7wTxyg",
+     "titulo": "Witchfinder General AKA The Conqueror Worm (1968)"
+    },
+    {
+     "id": "czxgLpcFovg",
+     "titulo": "Nude on the Moon 1961 AVI 1Gb"
+    },
+    {
+     "id": "e2BxixIAJy8",
+     "titulo": "Abandoned Mountain Drive Inn ... Even Left the Video Games"
+    },
+    {
+     "id": "_awv259bOd4",
+     "titulo": "Back To The Drive-In (2022) | Documentary | April Wright"
+    },
+    {
+     "id": "FlUJ_HJCW4Y",
+     "titulo": "ABANDONED DRIVE-In with a ton left behind!"
+    },
+    {
+     "id": "BDLsCwWy6LQ",
+     "titulo": "Conan the Destroyer (1984) 1080p Full Movie English"
+    },
+    {
+     "id": "WjraBAaz-tU",
+     "titulo": "Grindhouse/Drive-In Movie Trailers 1960s-1970s (Summer 2024 Edition)"
+    },
+    {
+     "id": "Ji-lN_M1iWA",
+     "titulo": "Grindhouse/Drive-In Movie Trailers 1960s-1970s (Summer 2024 Edition) Vol. 3"
+    },
+    {
+     "id": "Xy4BnKdrARM",
+     "titulo": "BANNED! 1970s Sci-Fi HORROR and Exploitation Films Removed From My Channel - Here's The Reason Why"
+    },
+    {
+     "id": "VZQmj6bH5cY",
+     "titulo": "Monsters Of Man | Full Movie | Awesome Action Sci-Fi Survival | 4K HD | EXCLUSIVE!"
+    },
+    {
+     "id": "TaG_oBGGC4E",
+     "titulo": "Evil Ed (1995)"
+    },
+    {
+     "id": "dwar6uZUWAo",
+     "titulo": "Rambo 1 1982"
+    },
+    {
+     "id": "3f6ylCuzpJU",
+     "titulo": "Hot Stuff"
+    },
+    {
+     "id": "IJ3SFd8vsq4",
+     "titulo": "Classic Christmas Movies [Compilation] | MEGA CLASSIC CHRISTMAS COMPILATION | Advent Calendar #3"
+    },
+    {
+     "id": "pSsKIRgeFeQ",
+     "titulo": "Grindhouse/Drive-In Movie Trailers from the 1960s-1970s Compilation 2023 #1"
+    },
+    {
+     "id": "CbsxfDz_Dfw",
+     "titulo": "Grindhouse/Drive-In Movie Trailers 1970s (Fall 2024 Edition) Vol. 1"
+    },
+    {
+     "id": "dAlnT-VogPg",
+     "titulo": "Drive-In Movie Theater Ambience | Nostalgic Screen Mix | Movie Trailers | Intermission Ads"
+    },
+    {
+     "id": "B2JDMK7es8A",
+     "titulo": "70s Horror Movie Trailers at The Drive-In Theater Ambience Vol 2"
+    },
+    {
+     "id": "FI2B7BYVa9E",
+     "titulo": "Arabian Nights 2000 movie  (Mili Avital, Alan Bates, James Frain)"
+    },
+    {
+     "id": "Xwo1LmuRVMo",
+     "titulo": "MST3K Amazing Colossal Double Feature! [309/319 Amazing Colossal Man & War of the Colossal Beast] HD"
+    },
+    {
+     "id": "YmhJ-pJRinE",
+     "titulo": "9/11: One Day in America | MEGA EPISODE | National Geographic"
+    },
+    {
+     "id": "1KniBkvA4Pc",
+     "titulo": "A Happy & Friends Yule Log - Hallmark Movies & Mysteries"
+    },
+    {
+     "id": "iVj8rtpEgVs",
+     "titulo": "Death On The Nile | FULL MOVIE | Agatha Christie | Angela Lansbury, Maggie Smith, Bette Davis"
+    },
+    {
+     "id": "XmscbGV-dEY",
+     "titulo": "METROPOLIS - Fritz Lang - New Version - 3 Hours - New English Intertitles & Music Soundtrack 4K"
+    },
+    {
+     "id": "Dx5xnob2bas",
+     "titulo": "Terror In The Aisles (1984)"
+    },
+    {
+     "id": "_TFL2dGViuw",
+     "titulo": "Need For Speed 2014 Full movie 4K HD"
+    },
+    {
+     "id": "XwW_Mww_Rbo",
+     "titulo": "Snowmageddon | Full Movie | Action Adventure Disaster"
+    },
+    {
+     "id": "oCwFLU_SnFQ",
+     "titulo": "The Old Dark House (1963)"
+    },
+    {
+     "id": "kwj35_ZtAEU",
+     "titulo": "Santa's Slay - 2005 DVD - Goldberg"
+    },
+    {
+     "id": "gebTsvJfk20",
+     "titulo": "Peter Weller_Sam Elliott (((Full Movie 1988 Action Thriller Rated R"
+    },
+    {
+     "id": "td3OM8jbBJQ",
+     "titulo": "The Bat (1959) Vincent Price, Agnes Moorehead | Horror, Mystery, Thriller | Full Movie"
+    },
+    {
+     "id": "69R3igWDoG4",
+     "titulo": "[Ambience] Old Japanese Cozy House"
+    },
+    {
+     "id": "sAZ7rT7Y1uA",
+     "titulo": "Cozy Christmas Party 🎄 ASMR Ambience (fire, crinkling treats, film sounds) 🎄"
+    },
+    {
+     "id": "T34A3oatLG4",
+     "titulo": "\"Night of the Living Dead\" (1968) | Drive-In Movie Ambience | (Full Public Domain Movie)"
+    },
+    {
+     "id": "tp9krPB1j_8",
+     "titulo": "\"Teenagers from Outer Space\" (1959) | Drive-In Movie Ambience | (Full Public Domain Movie)"
+    },
+    {
+     "id": "EB0nMix3Wqo",
+     "titulo": "Star Trek Ambience In a 1980s Living Room - Leonard Nimoy Star Trek TV Special"
+    },
+    {
+     "id": "C88KEPlNUfI",
+     "titulo": "🦃🔪TURKEY TERROR-THON '24👻🍗- Scream Stream Public Domain Thanksgiving Horror Movie Marathon"
+    },
+    {
+     "id": "y4apH4xx7ZM",
+     "titulo": "⚡SATURDAY NIGHT SHOCKERS- 40s Horror TRIPLE FEATURE- Public Domain Classic Horror Movies"
+    },
+    {
+     "id": "HmlDEwZAsH4",
+     "titulo": "⚡SATURDAY NIGHT SHOCKERS- 70s Horror TRIPLE FEATURE- Public Domain Horror Movies"
+    },
+    {
+     "id": "OJ_IWm_qxQg",
+     "titulo": "Ladies Night Triple Feature- SATURDAY NIGHT SHOCKERS| Public Domain Classic Horror Movie Collection"
+    },
+    {
+     "id": "6LflvGv49kY",
+     "titulo": "⚡SATURDAY NIGHT SHOCKERS- PRE-CODE HORROR TRIPLE FEATURE👻🦇- Public Domain Horror Movies"
+    },
+    {
+     "id": "Ju6ukYs_7xs",
+     "titulo": "⚡SATURDAY NIGHT SHOCKERS- GHOSTLY TRIPLE FEATURE- Public Domain Horror Movies"
+    },
+    {
+     "id": "UbGp3eeBmTs",
+     "titulo": "🌊SEA MONSTER TRIPLE FEATURE⚡SATURDAY NIGHT SHOCKERS- Classic Horror Movies Public Domain"
+    },
+    {
+     "id": "cU-FkFlvqAU",
+     "titulo": "SATURDAY NIGHT SHOCKERS- Titans of Terror Triple Feature| Public Domain Classic Monster Movie Night"
+    },
+    {
+     "id": "iS6XLxrDBkQ",
+     "titulo": "Prophecy 1979"
+    },
+    {
+     "id": "myKcbTOmi4M",
+     "titulo": "KONSTRUKT-3 (Part of the Nephilim Universe) Feature Film 2001 Sci Fi Movie 4k + Making-of"
+    },
+    {
+     "id": "3nW7kS_lor8",
+     "titulo": "Nightbreed (1990) The Ultimate Cabal Cut"
+    },
+    {
+     "id": "JQkXbe12hs8",
+     "titulo": "Undead Safari Chaos | Zoombies | Full Action Horror Movie | Free Movie"
+    },
+    {
+     "id": "K4OdftI7gVo",
+     "titulo": "20,000 Leagues Under the Sea (1954) HD, Kirk Douglas, Jules Verne, Adventures"
+    },
+    {
+     "id": "gylnVU84Yx4",
+     "titulo": "Film Noir Marathon presented by Rapture Pirate Cinema 🕵️‍♂️🎞️ 4+ HOUR Bioshock Drive-In Ambience 🍿"
+    },
+    {
+     "id": "QmSRM_bOuLg",
+     "titulo": "Vintage Christmas Movie Marathon 🎞️🎄 A Festive Night In | 4 HOURS of Lesser-Known Holiday Classics 🍿"
+    },
+    {
+     "id": "VlcI2Vu5uV4",
+     "titulo": "Into the Abyss: Creatures of the Midwater (Full Movie)"
+    },
+    {
+     "id": "6uwEOVhr6Wg",
+     "titulo": "Joe Biden's TOP 50 Presidential Bloopers & Blunders: 2025 Edition"
+    },
+    {
+     "id": "fUnuJtPE5I4",
+     "titulo": "SATURDAY NIGHT SHOCKERS- VINCENT PRICE TRIPLE FEATURE- Public Domain Horror Movies"
+    },
+    {
+     "id": "lzd_51n243M",
+     "titulo": "Zoombies + Zoombies 2 | 2 Full Horror Movies | Action Horror Movies | HD English Movies"
+    },
+    {
+     "id": "Mwx6tpqhHTc",
+     "titulo": "The Mist Full Movie 2007 | English Subtitles"
+    },
+    {
+     "id": "pXzsYIBVUB0",
+     "titulo": "Return of the Killer Tomatoes! 1988 HD"
+    },
+    {
+     "id": "RoA6YOk77WE",
+     "titulo": "Wu Tang Collection - Iron Monkey + Iron Monkey Strikes Back"
+    },
+    {
+     "id": "zMyb995-oKo",
+     "titulo": "Bela Lugosi Movie Marathon (10 horror movies)"
+    },
+    {
+     "id": "BkC8lC5zq3Y",
+     "titulo": "VAMPIRES - Hollywood Horror Movie | James Woods & Daniel Baldwin In Blockbuster English Horror Movie"
+    },
+    {
+     "id": "qe9xfjA9qp4",
+     "titulo": "BATS"
+    },
+    {
+     "id": "TkPpb0WE88E",
+     "titulo": "Grindhouse Double Feature- SATURDAY NIGHT SHOCKERS| Public Domain Classic Horror Movie Collection"
+    },
+    {
+     "id": "qsUixihhUSk",
+     "titulo": "The MST3K TURKEY DAY MARATHON 2021"
+    },
+    {
+     "id": "ujqYeSrpCuo",
+     "titulo": "1985 House 1920x1036 BDRip x264 DTS HD MA"
+    },
+    {
+     "id": "1Cm64CswWdc",
+     "titulo": "Masters Of Menace (1990) Full Movie"
+    },
+    {
+     "id": "2E_ah1z32cM",
+     "titulo": "Rude Awakening (1989) Full Movie"
+    },
+    {
+     "id": "LTgZhdirHKo",
+     "titulo": "1984 Cheech & Chong's The Corsican Brothers"
+    },
+    {
+     "id": "j2psCSVW85w",
+     "titulo": "Saturn 3  (Kirk Douglas) 1980"
+    },
+    {
+     "id": "fGBi05RHiWA",
+     "titulo": "THE DEAD NEED NO CHAIRS - Full Movie"
+    },
+    {
+     "id": "I20ZSQ4HY0o",
+     "titulo": "♦Comedy Classics♦ 'Out of Sight' (1966) Jonathan Daly, Karen Jensen"
+    },
+    {
+     "id": "heihKVNVmOQ",
+     "titulo": "♦Horror Classics♦ 'Terror in the Wax Museum' (1973) Ray Milland, Elsa Lanchester"
+    },
+    {
+     "id": "Spiffj3UbnM",
+     "titulo": "♦Horror Classics♦ 'The Cabinet of Caligari' (1962) Glynis Johns, Dan O'Herlihy"
+    },
+    {
+     "id": "OgyDdy4j588",
+     "titulo": "Hairy Scary Hangout Best of 2024 Retro Repeats!"
+    },
+    {
+     "id": "BA4LsollUsA",
+     "titulo": "Return Of The Killer Tomatoes! (1988)"
+    },
+    {
+     "id": "5UpHCKaXAf4",
+     "titulo": "Deep Rising (1998)"
+    },
+    {
+     "id": "dfad4WAuzp0",
+     "titulo": "They Call Me Bruce? (1982) | Full Movie | Johnny Yune | Margaux Hemingway | Raf Mauro"
+    },
+    {
+     "id": "Xzj2zojwyRk",
+     "titulo": "EXPLOITATION HORROR TRIPLE FEATURE⚡SATURDAY NIGHT SHOCKERS- Public Domain Horror Movies"
+    },
+    {
+     "id": "jjM9XP1iEw4",
+     "titulo": "🫀💘Valentine’s Day HORROR MOVIE MARATHON💋💀- Scream Stream Public Domain Horror Movies Livestream"
+    },
+    {
+     "id": "x4Pozzg6qBI",
+     "titulo": "Steven Seagal Movies - Against The Dark 2009 Full - Best Action Movie 2024 Action full movie English"
+    },
+    {
+     "id": "OJTmrNK92aQ",
+     "titulo": "Dawn of the Dead Complete Cut (1978) HIGHEST QUALITY (1080p Blu-ray)"
+    },
+    {
+     "id": "B_JEoOYbEgQ",
+     "titulo": "WISHMASTER | HORROR | Full Movie 💎"
+    },
+    {
+     "id": "SHlihb8LBLA",
+     "titulo": "The Rise and Fall of Orion Pictures"
+    },
+    {
+     "id": "aX6WTAYSz-s",
+     "titulo": "Ronal The Barbarian | Full Animated Dark Comedy Movie"
+    },
+    {
+     "id": "lYlcbNspS_Q",
+     "titulo": "Snow White The Sequel 2007"
+    },
+    {
+     "id": "Mj5U8UbWqsk",
+     "titulo": "Mondo Cane 1962 ENG Dub HD"
+    },
+    {
+     "id": "Wh9kzf0Zcd4",
+     "titulo": "Mondo Cane Part 2"
+    },
+    {
+     "id": "vyvjaJDKHks",
+     "titulo": "Mondo Cane Oggi (AKA Savage World Today) - 1985"
+    },
+    {
+     "id": "8dn4Kr4Omsc",
+     "titulo": "Fritz Lang's Metropolis (1927) - Reconstructed And Restored in HD"
+    },
+    {
+     "id": "ip-xrKfibyw",
+     "titulo": "The Beatles - A Hard Day's Night 1964 2160p UHD BluRay x265 10bit HDR DTS HD MA 5.1 RARBG"
+    },
+    {
+     "id": "7v9Jype6VmU",
+     "titulo": "Lawrence of Arabia (1962) | 4K HDR Ultra HD Blu-ray | Surround Sound [CC Available]"
+    },
+    {
+     "id": "MOnIkoQ6AgQ",
+     "titulo": "Carry On Girls [1973] Full Movie. Comedy"
+    },
+    {
+     "id": "t8LecDdn39U",
+     "titulo": "Carry On Don't Lose Your Head [1967] Full Movie. Comedy / Adventure"
+    },
+    {
+     "id": "GJjRGtk0k-I",
+     "titulo": "The Gathering Storm 2002 (Full Movie)"
+    },
+    {
+     "id": "FPDFII0DMwA",
+     "titulo": "Black Sabbath (1963)"
+    },
+    {
+     "id": "bdCWmuNCxHI",
+     "titulo": "MADMAN 🎥 The Cult 80s Summer Camp Slasher | FULL HORROR MOVIE"
+    },
+    {
+     "id": "L6_HtzbKcvM",
+     "titulo": "Funeral Home (1980)"
+    },
+    {
+     "id": "OPgId7RgQ2E",
+     "titulo": "Putney Swope  (1969) - Dir.: Robert Downey, Sr. - 480p"
+    },
+    {
+     "id": "CtSxfD9SIik",
+     "titulo": "Jackboots on Whitehall"
+    },
+    {
+     "id": "y57iuGqeSjk",
+     "titulo": "Winners and Sinners | FULL MOVIE | Jackie Chan, Sammo Hung | Martial Arts Comedy"
+    },
+    {
+     "id": "SnR7yWoKFUA",
+     "titulo": "Ooga Booga (2013) Pelicula Completa Subtitulada al español"
+    },
+    {
+     "id": "lpG3htFYQ0c",
+     "titulo": "🛑LIVE -Anti-ICE Protesters Clash with Police Officers - Los Angeles, CA #LAOCtv #ICE #Chaos"
+    },
+    {
+     "id": "aXrrCFDw8p4",
+     "titulo": "Hairy Scary Hangout Ep. 262"
+    },
+    {
+     "id": "wl3FQaHxVhU",
+     "titulo": "Premiere STEPHEN KING'S \"STORM OF THE CENTURY\" FULL MOVIE  Terror that takes you by storm!"
+    },
+    {
+     "id": "bIdseOVTxDw",
+     "titulo": "SEX GALAXY (STARRING PORNSTAR PUMA SWEDE) 🎬 Full Sci-Fi Comedy Movie Premiere 🎬 English HD"
+    },
+    {
+     "id": "GroVSNjVybs",
+     "titulo": "OUTER WORLD - English Movie | Hollywood Blockbuster Action - Adventure Movie Full HD | Bruce Willis"
+    },
+    {
+     "id": "xxeDmjgSS1I",
+     "titulo": "[ BLURAY DTS -HD ]Escape from New York - Best Action Movies | Adventure | Sci-Fi"
+    },
+    {
+     "id": "5G5YH0vMuuk",
+     "titulo": "Payback (1999) [English FHD] BDRip 1080p - Mel Gibson (Dramas, Thrillers, Crime)"
+    },
+    {
+     "id": "_jrERuGd9Q0",
+     "titulo": "Flashback"
+    },
+    {
+     "id": "Lg08IU8fgRU",
+     "titulo": "The Exorcist III 1990"
+    },
+    {
+     "id": "mkjkyuE8_8E",
+     "titulo": "Bram Stoker's Dracula (1992) Full Movie"
+    },
+    {
+     "id": "dqXdrDDESzA",
+     "titulo": "BLOCKBUSTER Movie 2024 | Terminator | Hollywood English Action Movie"
+    },
+    {
+     "id": "tYP0DwCrV14",
+     "titulo": "Unlawful Entry (1992)"
+    },
+    {
+     "id": "cYoA_2INGrU",
+     "titulo": "The Omen (1976) Full Movie"
+    },
+    {
+     "id": "ORgV4aGU6vg",
+     "titulo": "Heat (1995)"
+    },
+    {
+     "id": "eraYBv1JWZQ",
+     "titulo": "The Ward 2010 Full Movie"
+    },
+    {
+     "id": "b_EiiHPnEYg",
+     "titulo": "Horror Film | MILL OF THE STONE WOMEN - FULL MOVIE | Classic Goth Fantasy"
+    },
+    {
+     "id": "Vm5ZqIOTrWs",
+     "titulo": "The Horrible Dr. Hichcock [1962]"
+    },
+    {
+     "id": "6sm53GpT8Fw",
+     "titulo": "20,000 Leagues Under The Sea (VHS HD)"
+    },
+    {
+     "id": "31bfWtB2KmM",
+     "titulo": "Hairy Scary Hangout Episode 111: Prehistoric Women"
+    },
+    {
+     "id": "iimOHe1jflI",
+     "titulo": "Hairy Scary Hangout #140 The Devil's Hand FULL MOVIE"
+    },
+    {
+     "id": "lfXDFODHRg4",
+     "titulo": "Hairy Scary Hangout EP 144 - Blood Creature"
+    },
+    {
+     "id": "YQZ4krrSlv8",
+     "titulo": "Hairy Scary Hangout Episode 149 \"The Manster\""
+    },
+    {
+     "id": "s8Y1_4BHhF8",
+     "titulo": "The Hairy Scary Hangout Episode 152: \"Menace From Space\""
+    },
+    {
+     "id": "FaTLPr6jn1k",
+     "titulo": "Hairy Scary Hangout #153: \"Die Sister Die!\"(Horror)"
+    },
+    {
+     "id": "P4YpxPS-je4",
+     "titulo": "Hairy Scary Hangout #154 : Werewolf Movie"
+    },
+    {
+     "id": "-8LfVoD5pQs",
+     "titulo": "Hairy Scary Hangout #156 The Missing Corpse"
+    },
+    {
+     "id": "k0AuYyddvLM",
+     "titulo": "Hairy Scary Hangout #157 Bowery At Midnight Movie"
+    },
+    {
+     "id": "J4IXos8x8Vs",
+     "titulo": "Hairy Scary Hangout #159: Man Eaters Are Loose!"
+    },
+    {
+     "id": "fww744L7eSY",
+     "titulo": "Hairy Scary Hangout Ep. 161: Carnival Of Souls"
+    },
+    {
+     "id": "gr0o6-x3QvA",
+     "titulo": "Hairy Scary Hangout Ep. 162: Bride Of The Gorilla"
+    },
+    {
+     "id": "mT8RXS1zS_M",
+     "titulo": "Hairy Scary Hangout Ep. 163: Star Odyssey"
+    },
+    {
+     "id": "bICup3MUvIk",
+     "titulo": "The Hairy Scary Hangout Ep. 164 Night Of Terror"
+    },
+    {
+     "id": "ujrYnoiog-g",
+     "titulo": "Hairy Scary Hangout Ep 166 : Classic Horror Film"
+    },
+    {
+     "id": "4tLX6IZqL4Y",
+     "titulo": "Hairy Scary Hangout ep 169  Monster Movie"
+    },
+    {
+     "id": "f4Hr3fHeSWs",
+     "titulo": "Hairy Scary Hangout Ep. 171: Murder By Television"
+    },
+    {
+     "id": "34k58d62TRk",
+     "titulo": "The Hairy Scary Hangout Ep. 172: Death Kiss Mystery"
+    },
+    {
+     "id": "afiv9E_6WUQ",
+     "titulo": "Hairy Scary Hangout ep. 173 \"Revenge Of Dr. X\""
+    },
+    {
+     "id": "KwIML_VlUe0",
+     "titulo": "Hairy Scary Hangout Ep. 177: Worst Movie Ever!?"
+    },
+    {
+     "id": "vH8BRGNMClo",
+     "titulo": "Hairy Scary Hangout Ep. 179 Dead Men Walk"
+    },
+    {
+     "id": "OazJN3ysn-w",
+     "titulo": "Hairy Scary Hangout Ep. 180 The Devil Bat"
+    },
+    {
+     "id": "E3K-endx32Y",
+     "titulo": "Hairy Scary Hangout Ep.182 Scared To Death"
+    },
+    {
+     "id": "8V06nzzLra8",
+     "titulo": "Hairy Scary Hangout Ep. 184 Grave Of The Vampire"
+    },
+    {
+     "id": "Tw0ZAb3ramg",
+     "titulo": "Hairy Scary Hangout Ep. 185 Zontar!"
+    },
+    {
+     "id": "9CZJGDeUkgU",
+     "titulo": "Hairy Scary Hangout Ep. 188: Invisible Ghost"
+    },
+    {
+     "id": "sgC9OvXIlxg",
+     "titulo": "Hairy Scary Hangout Ep. 189 Transparent Man"
+    },
+    {
+     "id": "a6CPf3YiQ8c",
+     "titulo": "Cinema Wasteland Special: Horror Express"
+    },
+    {
+     "id": "BdEwGEukwo8",
+     "titulo": "Hairy Scary Hangout Ep 195 Queen Of Blood!"
+    },
+    {
+     "id": "K-ki9NXw90g",
+     "titulo": "Hairy Scary Hangout Ep 197  The Black Raven"
+    },
+    {
+     "id": "NoXqLF8oyms",
+     "titulo": "Hairy Scary Hangout Ep 198 Sea Creature Movie"
+    },
+    {
+     "id": "6i_wPM9MRX4",
+     "titulo": "Hairy Scary Hangout Ep 199: The Corpse Vanishes"
+    },
+    {
+     "id": "MoXsSA7UoTM",
+     "titulo": "Hairy Scary Hangout Ep. 202"
+    },
+    {
+     "id": "RGq-dLpAkew",
+     "titulo": "Cinematery Saturdaze: Lady Gangster"
+    },
+    {
+     "id": "dMnwiy6SMfE",
+     "titulo": "Hairy Scary Hangout  Ep 204 Yesterday Machine"
+    },
+    {
+     "id": "JytFRw9sAEI",
+     "titulo": "Hairy Scary Hangout Ep 207 Flying Serpent"
+    },
+    {
+     "id": "K-DylEoMX6A",
+     "titulo": "Hairy Scary Hangout Ep 209"
+    },
+    {
+     "id": "rOeudSXdmr4",
+     "titulo": "Hairy Scary Hangout Ep. 210"
+    },
+    {
+     "id": "dY_0jpYKko8",
+     "titulo": "Hairy Scary Hangout Ep 213"
+    },
+    {
+     "id": "xL3st_c9dEQ",
+     "titulo": "Drive-In-Theatre 1959 | Retro Ambience, Old Movies, Ambience, Night Sounds, Vintage Vibes"
+    },
+    {
+     "id": "nyxYv3rfUD8",
+     "titulo": "Spooky Movie Marathon 👻🎥 A Night at the Drive-In: Vol 2 | 4 HOURS of Classic Horror Film Ambience 🍿"
+    },
+    {
+     "id": "ELW5HjsnkdY",
+     "titulo": "80s Horror Movie Trailers at The Drive-In Theater Ambience Vol 1"
+    },
+    {
+     "id": "SiNKEV37yKo",
+     "titulo": "Drive-In Theater | ASMR Ambient Collage | 70s movie trailers, car interior, walking on gravel"
+    },
+    {
+     "id": "6tdOZxfHvso",
+     "titulo": "70s Horror Movie Trailers at The Drive-In Theater Vol 1"
+    },
+    {
+     "id": "Fc8PLAmhClE",
+     "titulo": "Grindhouse at the Drive-In | Exploitation & Horror Trailers | Movie Ambience"
+    },
+    {
+     "id": "xu_93-PlFLA",
+     "titulo": "1949, you're at a Drive-In Theater 🍿🎥 Vintage music playing in the car, crickets, night ambience"
+    },
+    {
+     "id": "5Gabzy3q9tw",
+     "titulo": "1 Hour of Classic Sci-Fi Movie Trailers Nostalgic Drive-In Movie Theater Experience"
+    },
+    {
+     "id": "CNINFw2EiaI",
+     "titulo": "Abandoned Movie Theatre | HORROR AMBIENCE | 2 Hours"
+    },
+    {
+     "id": "Gsm7KZNexEQ",
+     "titulo": "1980s Horror Movie Trailers at The Drive-In Theater Ambience Vol 2"
+    },
+    {
+     "id": "s6v5XeSWFYM",
+     "titulo": "DREAMMERSION Drive-In theatre ASMR AMBIANCE EXPERIENCE 1960's American Double Feature Movie Night"
+    },
+    {
+     "id": "tNse0BMOKrA",
+     "titulo": "1930s Drive-In Theatre at Night ASMR Ambience"
+    },
+    {
+     "id": "HSS0A8-ybt8",
+     "titulo": "Cozy Old Cinema | Ambient Sound | Silent Movies"
+    },
+    {
+     "id": "L6K8Zhl19GM",
+     "titulo": "Halloween Ambience \"Night of the Living Dead\" (1980s Channel Surfing)"
+    },
+    {
+     "id": "c1DeArI796w",
+     "titulo": "Halloween Ambience - The Horror Show on TV - Immersive 1980s Halloween"
+    },
+    {
+     "id": "daPkUrSwGdY",
+     "titulo": "Halloween Night Ambience \"The Horror of It All\" Horror Documentary"
+    },
+    {
+     "id": "BEQZt8ELHMo",
+     "titulo": "The Brain That Wouldn't Die 1962 - Full Movie, Halloween Ambience | Retro Scene, 1980s TV Room"
+    },
+    {
+     "id": "MeCMTSSrBqM",
+     "titulo": "Sci-Fi Movie Ambience \"Horror of Party Beach\" (1980s Channel Surfing)"
+    },
+    {
+     "id": "ZIzhgY3vhuE",
+     "titulo": "Halloween Ambience \"Creepy Classics\" 1987, Vincent Price, Horror Movie Trailer TV Screen Ambience"
+    },
+    {
+     "id": "8gLaiXobqgM",
+     "titulo": "NEON SNOW WINTER AMBIENCE: Ice Sounds, Crunching, Chimes, Falling Snow, Winter Sounds"
+    },
+    {
+     "id": "-6arYT3Q3OI",
+     "titulo": "Still Game   The Story so Far"
+    },
+    {
+     "id": "62sSrmfSdBM",
+     "titulo": "MST3K Halfway to Turkey Day Marathon | June 26 - July 4 | 11 TURKEY DAYS!!"
+    },
+    {
+     "id": "yEbVNcHROr8",
+     "titulo": "🦃 Turkey Day Marathon 2024! PART 2 🦃"
+    },
+    {
+     "id": "xXRdvRqcs8c",
+     "titulo": "🦃 Turkey Day Marathon 2024! PART 1 🦃"
+    },
+    {
+     "id": "cMZBXLesx5U",
+     "titulo": "THREE STOOGES - Curly's Birthday Film Festival! ALL CURLY Part 1"
+    },
+    {
+     "id": "Ea29Dllkqf0",
+     "titulo": "RiffTrax: Riff-A-Thon 4! 12 Hours of Comedy!"
+    },
+    {
+     "id": "vbVH5MDdsBw",
+     "titulo": "RiffTrax: Riff-A-Thon 3! 12 hours of comedy!"
+    },
+    {
+     "id": "fLM5F0u0D9E",
+     "titulo": "Christmas With Squirrels & Relaxing Christmas Music ( 1 Hour )"
+    },
+    {
+     "id": "mgdmk7dtQcg",
+     "titulo": "The Homecoming: A Christmas Story (1971) [4K] #homefortheholidays  #christmasnostalgia"
+    },
+    {
+     "id": "icS01f_BG-o",
+     "titulo": "THE GREATEST STORY EVER TOLD | The Life Of Jesus Christ From The New Testament | Full BIBLE Movie HD"
+    },
+    {
+     "id": "Q9h3gc3LYFc",
+     "titulo": "Little Johnny: The Movie | English Full Movie | Animation Comedy"
+    },
+    {
+     "id": "YJKrvaLKAT8",
+     "titulo": "The Moment Super Entitled Karen Realizes She's Screwed"
+    },
+    {
+     "id": "bfk-hzdRSkg",
+     "titulo": "Unleash the Laughter...and the Terror! | Stitches | Full Horror Movie"
+    },
+    {
+     "id": "ZUJqDPDLG6A",
+     "titulo": "Neutron Bomb Documentary - Narrated By Brian Stivale"
+    },
+    {
+     "id": "UBTJCNR6QiU",
+     "titulo": "The Second Bomb"
+    },
+    {
+     "id": "_C-5i_ac9I4",
+     "titulo": "Documentary - Race for the Superbomb"
+    },
+    {
+     "id": "4fzsk6it-ns",
+     "titulo": "Atomic Journeys 16x9 with timecode"
+    },
+    {
+     "id": "oWAJwL9XWeA",
+     "titulo": "The Man Who Saw Tomorrow"
+    },
+    {
+     "id": "bO9SkKuS-Vg",
+     "titulo": "Wolf Creek 2 2013 720p"
+    },
+    {
+     "id": "YMXC4l-zuew",
+     "titulo": "The Farm | Full Survival Horror Movie |  Horror Central"
+    },
+    {
+     "id": "8DAZILWwxHU",
+     "titulo": "The Most Abandoned Mall in Ohio You Can Still Walk Into"
+    },
+    {
+     "id": "mb2iEiUiRFg",
+     "titulo": "Special Dead Zombie Movie (FULL)"
+    },
+    {
+     "id": "M2RoJj2Cxuw",
+     "titulo": "Sausage party the movie"
+    },
+    {
+     "id": "M-Y_nbW_qGk",
+     "titulo": "Nightmares & Dreamscapes: From the Stories of Stephen King Episodes 1-8"
+    },
+    {
+     "id": "6sMSLv6FUZE",
+     "titulo": "Stalking Laura (1993) | Full Movie | Brooke Shields | Richard Thomas | Viveka Davis"
+    },
+    {
+     "id": "bnvthv4YhXg",
+     "titulo": "Stephen King's Storm Of The Century"
+    },
+    {
+     "id": "hjdmh2r-Y3c",
+     "titulo": "The Coed and the Zombie Stoner - Full Movie HD by Film&Clips Free Movies"
+    },
+    {
+     "id": "icaNXvzGNbg",
+     "titulo": "Stephen King's Needful Things: The Complete Novel Cut"
+    },
+    {
+     "id": "9W8pYbVdz2c",
+     "titulo": "Forbidden World 1982"
+    },
+    {
+     "id": "As1MogwgIkU",
+     "titulo": "In the Name of the King 2 Two Worlds 2011 720p BRRip x264 YIFY"
+    },
+    {
+     "id": "HDoBUr9l7NY",
+     "titulo": "Cinematic Titanic: Doomsday Machine"
+    },
+    {
+     "id": "ameZXg-og9M",
+     "titulo": "Cinematic Titanic: The Wasp Woman"
+    },
+    {
+     "id": "LQdAlo9jAM4",
+     "titulo": "Cinematic Titanic: Santa Claus Conquers The Martians"
+    },
+    {
+     "id": "8UG9DEdmXkQ",
+     "titulo": "Cinematic Titanic: East Meets Watts (Live!)"
+    },
+    {
+     "id": "1gXRXrPEKlg",
+     "titulo": "Cinematic Titanic: The Alien Factor (Live!)"
+    },
+    {
+     "id": "s1dbo3CFrws",
+     "titulo": "Cinematic Titanic: Danger On Tiki Island (Live!)"
+    },
+    {
+     "id": "7AUDsYxTeRc",
+     "titulo": "Cinematic Titanic: War Of The Insects (Live!)"
+    },
+    {
+     "id": "I6YYzzxkjKc",
+     "titulo": "Cinematic Titanic: The Astral Factor (Live!)"
+    },
+    {
+     "id": "ntmX1WZMmFU",
+     "titulo": "MST3K/The Film Crew - Hollywood After Dark"
+    },
+    {
+     "id": "ntZ961T9rxA",
+     "titulo": "MST3K/The Film Crew - The Giant of Marathon"
+    },
+    {
+     "id": "QpoOKWhJFNo",
+     "titulo": "MST3K/The Film Crew - Wild Women of Wongo"
+    },
+    {
+     "id": "lzRKabCBOI0",
+     "titulo": "MST3K/The Film Crew - Killers From Space"
+    },
+    {
+     "id": "rM1oH-g3hAg",
+     "titulo": "Vintage Sci-Fi Movie Marathon 🚀🎥 Night at the Mojave Drive-in ☢️ 5 HOUR Fallout New Vegas Ambience 🍿"
+    },
+    {
+     "id": "NAA_bVKO4jU",
+     "titulo": "Scary Christmas Movie Marathon 🎞️🎄🩸 5+ HOUR Frightfully Festive Night of Vintage Holiday Chillers 🔪🍿"
+    },
+    {
+     "id": "fJt_9IXn8P8",
+     "titulo": "Spooky Movie Marathon 🎃🎥 A Night at the Drive-In - Vol 1 | 5+ HOURS of Classic Horror Ambience 👻🍿"
+    },
+    {
+     "id": "LOHHGrhFiRw",
+     "titulo": "Spooky Movie Marathon | A Night at the Drive-In Vol 3 👻🎥 3.5 HOURS of Classic Horror Film Ambience 🍿"
+    },
+    {
+     "id": "vdLQR4iGrU8",
+     "titulo": "Zombie Ass Toilet of The Dead - 2011 ( B - Movie - Horror/Comedy )"
+    },
+    {
+     "id": "LwYsj8V8wtA",
+     "titulo": "Munchies | FULL MOVIE | Paul Bartel, Harvey Korman | WTF Creatures Comedy Horror"
+    },
+    {
+     "id": "t5LJdPK1rOE",
+     "titulo": "The Raven | Full Comedy Horror Movie | Restored HD Classic | Vincent Price | Retro Central"
+    },
+    {
+     "id": "ZOPbyqyf71A",
+     "titulo": "MST3K   S08E04   The Deadly Mantis"
+    },
+    {
+     "id": "xIZdaAzTMpQ",
+     "titulo": "Vampyr – Der Traum des Allan Gray, lit. 'Vampyr: (The Dream of Allan Gray') 1932"
+    },
+    {
+     "id": "b9pMm58s5Fw",
+     "titulo": "RiffTrax: Vengeance of the Dead (Full FREE Movie)"
+    },
+    {
+     "id": "hrpNdL2e5c4",
+     "titulo": "Over 8 Hours of Horror Movies Made Funny By RiffTrax!"
+    },
+    {
+     "id": "LeOy54Krv1g",
+     "titulo": "🎦Young girls taken to a secret boarding school in the woods… no one knows why | Innocence🎦"
+    },
+    {
+     "id": "7Q6KgxPuhr4",
+     "titulo": "Enter the Game of Death (1978) | FULL MARTIAL ARTS MOVIE | Bruce Le - Bolo Yeung - Chi Ling Chiu"
+    },
+    {
+     "id": "oxG-NVjC9eM",
+     "titulo": "Carl Sagan Tribute Series (2024 Edition) | Cosmology Documentary"
+    },
+    {
+     "id": "u6_wBEdQFf4",
+     "titulo": "Five Hours Of Mind-Blowing Solar System Exploration | BBC Earth Science"
+    },
+    {
+     "id": "uSMGENDH_QI",
+     "titulo": "Cosmic Dawn (NASA+ Original Documentary)"
+    },
+    {
+     "id": "dNemLrDxrCc",
+     "titulo": "10 HOURS OF VINTAGE HORROR MOVIES | Classic Horror to Leave Playing All Day Or Night"
+    },
+    {
+     "id": "G9sD_1PCXw4",
+     "titulo": "49th annual Western & Southern / WEBN Fireworks show"
+    },
+    {
+     "id": "B4geHv5N-M0",
+     "titulo": "20,000 Leagues Under The Sea - DVD (Double Audio Options)"
+    },
+    {
+     "id": "AZcsarvQLFc",
+     "titulo": "20,000 Leagues Under The Sea (1997 TV Movie) Michael Caine"
+    },
+    {
+     "id": "6RYwrOGSSpA",
+     "titulo": "DARK ANGEL / I COME IN PEACE (Action, Crime, Thriller,  Sci-Fi , Horror) USA - 1990"
+    },
+    {
+     "id": "7OpZHc77Qf0",
+     "titulo": "Hairy Scary Hangout Ep. 175: Sci-Fi Movie Night!"
+    },
+    {
+     "id": "PTAkRwZn1nU",
+     "titulo": "Bruce Lee The Way of the Dragon 1972 Multi UHD 2160p 4K Bluray HEVC SDR DTS HDMA 5.1 DTOne"
+    },
+    {
+     "id": "-HF26d3FwMw",
+     "titulo": "Bruce Lee’s Deadly Kung Fu (1977) | Full Martial Arts Movie | 70s Kung Fu Classic"
+    },
+    {
+     "id": "dNPFH90DvYQ",
+     "titulo": "Enter the Game of Death (1978) | Full Martial Arts Movie | Classic Kung Fu Action | Bolo Yeung"
+    },
+    {
+     "id": "vhKXo3aajMM",
+     "titulo": "Fist of Fury - Part II (1977) | MARTIAL ARTS MOVIE | Bruce Li - Lieh Lo - Feng Tien"
+    },
+    {
+     "id": "tlpVehLvJ98",
+     "titulo": "Return of Bruce Lee (1977) | Full Martial Arts Movie | Bruce Le Action Classic"
+    },
+    {
+     "id": "hP-LJ63_HgA",
+     "titulo": "Old Movies Collection  -  Bruce Le's Greatest Revenge"
+    },
+    {
+     "id": "J2J-0HM_EYw",
+     "titulo": "Dragon Young Master | Kung Fu | Full Movie | Dragon Lee Battles Corruption and Greed"
+    },
+    {
+     "id": "2A4W0KCbAvE",
+     "titulo": "Wu Tang Collection - Last Fist Of Fury"
+    },
+    {
+     "id": "jGpTgeDNbqo",
+     "titulo": "The Fist Raid || Best Chinese Martial Art Action Movie in English ll"
+    },
+    {
+     "id": "d1dW2Ri5OVE",
+     "titulo": "Way...Way Out (1966) | Comedy Classic | Jerry Lewis, Connie Stevens"
+    },
+    {
+     "id": "TnePBDIOUf4",
+     "titulo": "COPS - Too Hot for TV \"Director's Cut\" (NTSC VHS)"
+    },
+    {
+     "id": "Yl7m2Gnanw4",
+     "titulo": "COPS Too Hot For TV 2 (96 VHS)"
+    },
+    {
+     "id": "JyH64kIWRoI",
+     "titulo": "COPS (Full Episodes Compilation) Season 8"
+    },
+    {
+     "id": "2Xk3q-gxOTY",
+     "titulo": "Too Hot For TV | Part 2 "
+    },
+    {
+     "id": "4PAWKYUw10E",
+     "titulo": "Funniest Police Moments Of All Time.."
+    },
+    {
+     "id": "lTsV410RGFQ",
+     "titulo": "Top 25 Wildest COPS Moments — The Greatest Police Hits Caught on Camera"
+    },
+    {
+     "id": "DK_iA7yeXUk",
+     "titulo": "COPS Caught In The Act (96 VHS)"
+    },
+    {
+     "id": "_FqpvfdMbVc",
+     "titulo": "1984 - Bloodbath at the House of Death - The Original 'Scary Movie' !"
+    },
+    {
+     "id": "HGKP2vVwcDg",
+     "titulo": "Wyrd Sisters - A Discworld animated movie (FULL)"
+    },
+    {
+     "id": "S7LeB-kRRjQ",
+     "titulo": "Best Animation Movie | Ancient war erupts between light and darkness | Full Movies in English HD"
+    },
+    {
+     "id": "v26rUX16cZM",
+     "titulo": "Fire & Ice - फायर आइस - Cartoon Movie In English"
+    },
+    {
+     "id": "ZEqF7au2SrA",
+     "titulo": "What Lurked Inside the Factory Wanted Them Dead | Full HORROR Movie | Popeye: The Slayer Man"
+    },
+    {
+     "id": "_lC_5Av9VeA",
+     "titulo": "All Hallows' Eve (2013) - Best Quality"
+    },
+    {
+     "id": "xvlGEglXckc",
+     "titulo": "All Hallows Eve 2 2015 720p WEB DL Film2Movie INFO"
+    },
+    {
+     "id": "8xU3pfW53Pk",
+     "titulo": "Pinocchio's Revenge | THRILLER | Full Movie"
+    },
+    {
+     "id": "J9YJnDbyoo0",
+     "titulo": "THE NUN 2 - Hollywood English Movie | Superhit New Horror English Full Movie | Horror English Movies"
+    },
+    {
+     "id": "8kY11vTZ-T0",
+     "titulo": "WOLf Creek 2 full movie _ English(Horror Blue-Ray full Hd"
+    },
+    {
+     "id": "ajHqpGtKX-Q",
+     "titulo": "The Ward (2010)"
+    },
+    {
+     "id": "12e49GKQ92c",
+     "titulo": "Night Of The Demons- 2009 (Remake) Italian  subbed"
+    },
+    {
+     "id": "Z3_OKNDIC0k",
+     "titulo": "The human centipede | Ljudska stonoga #Horor-Triler film sa prevodom"
+    },
+    {
+     "id": "Qd3TZNydQ6w",
+     "titulo": "Stephen King's Desperation (2006)"
+    },
+    {
+     "id": "QTwdCef8ndI",
+     "titulo": "Clown | Full Movie | Horror Thriller | Killer Clown!"
+    },
+    {
+     "id": "w9Yfrn9-TG0",
+     "titulo": "New full HORROR Movie"
+    },
+    {
+     "id": "cZaqE1U0XEE",
+     "titulo": "Fantastic Voyage | English Science Fiction Film | Starring Raquel Welch"
+    },
+    {
+     "id": "NG7R1RQO10Y",
+     "titulo": "The 47 Ronin (1942) Full Movie"
+    },
+    {
+     "id": "L0lXVJvvZtw",
+     "titulo": "Bloody Sunday (2002) Με Ελληνικούς υπότιτλους."
+    },
+    {
+     "id": "wtvYzBj6BmQ",
+     "titulo": "Captain Kronos: Vampire Hunter (1974) | FULL FILM in 4K | Hammer's Swashbuckling Vampire Classic"
+    },
+    {
+     "id": "0lCSQMxqtlI",
+     "titulo": "Terror In Beverly Hills (1989) Full Movie [Laserdisc Transfer]"
+    },
+    {
+     "id": "VFzMAApcW4U",
+     "titulo": "Free To Be...You And Me (1974) Complete Show"
+    },
+    {
+     "id": "BYyU78biNyQ",
+     "titulo": "The MOST INSANE Video You Have Ever Seen || WAR FOR THE RING – [FULL MOVIE]"
+    },
+    {
+     "id": "7P163Qtwyvg",
+     "titulo": "The Snow Queen (BBC, 2005) | Full Movie | Christmas Family Fantasy Adventure"
+    },
+    {
+     "id": "P2ZZSTJBMh0",
+     "titulo": "Space Battleship Yamato (High Definition 1080P) (2010 Movie English Dub)"
+    }
+   ]
+  },
+  {
+   "id": "ld-disney-cortos",
+   "titulo": "Disney: cortos clásicos",
+   "sub": "Cartoon Classics, Limited Gold Edition, Navidades Disney",
+   "anyo": 1985,
+   "idioma": [
+    "en"
+   ],
+   "ids": [
+    "395AS",
+    "396AS",
+    "868AS",
+    "1540AS",
+    "670AS",
+    "798AS",
+    "1072AS",
+    "1455AS",
+    "69as_20210705",
+    "70as_20200531",
+    "34as_20210705",
+    "168AS",
+    "255AS",
+    "256AS",
+    "257AS",
+    "258AS",
+    "259AS",
+    "260AS",
+    "261AS",
+    "1539AS",
+    "5716CS",
+    "9875CS",
+    "939AS",
+    "1191AS",
+    "92as_20200601",
+    "224AS",
+    "747AS",
+    "D61-505",
+    "advmusic",
+    "SF068-1128"
+   ]
+  },
+  {
+   "id": "ld-disney-series",
+   "titulo": "Disney: series y películas",
+   "sub": "Rescue Rangers, Darkwing Duck, TaleSpin, Winnie the Pooh, Aladdin, Sing Along Songs",
+   "anyo": 1993,
+   "idioma": [
+    "en"
+   ],
+   "ids": [
+    "618AS",
+    "1541AS",
+    "1633AS",
+    "1634AS",
+    "1302AS",
+    "1340AS",
+    "617AS",
+    "1341AS",
+    "2592_20211005",
+    "4144AS",
+    "2768AS",
+    "3943AS",
+    "3944AS",
+    "7074AS",
+    "6705AS",
+    "poohs-grand-adventure-1998-laserdisc",
+    "the-return-of-jafar-1994-laserdisc",
+    "aladdin-and-the-king-of-thieves-1997-laserdisc",
+    "588AS",
+    "393AS",
+    "1161AS",
+    "1454AS",
+    "1845AS",
+    "3491AS",
+    "12502AS",
+    "14023AS"
+   ]
+  },
+  {
+   "id": "ld-animacion",
+   "titulo": "Animación en LaserDisc",
+   "sub": "Carlitos, Fievel, Little Nemo, Tex Avery, Claymation, Family Dog",
+   "anyo": 1988,
+   "idioma": [
+    "en"
+   ],
+   "ids": [
+    "race-for-your-life-charlie-brown-1982-laserdisc",
+    "once-upon-a-forest-1993-laserdisc-rip",
+    "an-american-tail-fievel-goes-west-letterbox-ld-1992",
+    "41736",
+    "41905",
+    "little-nemo-1993-laserdisc-rip",
+    "Mr.MagoosChristmasCarol1962",
+    "thief-and-the-cobbler-laserdisc",
+    "ID5298PA",
+    "family-dog-episode-1-show-dog",
+    "hey-cinderella-laserdisc",
+    "the-minds-eye-1990-laserdisc",
+    "wowmd-fresh-hare-ld",
+    "thecompleattexaveryderaq",
+    "PILA-1031",
+    "FlashGordonTheGreatestAdventureOfAll1979"
+   ]
+  },
+  {
+   "id": "ld-cine",
+   "titulo": "Cine y conciertos en LaserDisc",
+   "sub": "Taxi Driver, Luna nueva, Kate Bush, Pet Shop Boys, David Lynch",
+   "anyo": 1990,
+   "idioma": [
+    "en"
+   ],
+   "ids": [
+    "his-girl-friday-1940",
+    "taxi-driver-1976_202403",
+    "kate-bush-1986-the-whole-story-1993-laser-disc",
+    "pet-shop-boys-discovery-live-in-rio-1996-laserdisc-hd-rip",
+    "industrial.-symphony.-vol.-1.1990.dvdrip-745",
+    "folks-1992-laserdisc-upscaled"
+   ]
+  }
+ ],
+ "clasicos": [
+  {
+   "id": "clas-20",
+   "titulo": "Años 20 · el cine mudo",
+   "sub": "Félix el Gato, Alice Comedies de Disney, Out of the Inkwell, Steamboat Willie",
+   "anyo": 1925,
+   "idioma": [
+    "en"
+   ],
+   "ids": [
+    "All-Silent-Felix-The-Cat-Cartoons",
+    "Felix_TwoLipTime_NoAudio",
+    "Felix_DoublesforDarwin_NoAudio",
+    "FelixAllPuzzled1925",
+    "walt-disneys-alice-comedies-1923-1927",
+    "AlicesWonderland",
+    "Fleischer_The_Tantalizing_Fly_1919",
+    "OutOfTheInkwellFishing",
+    "OutOfTheInkwellTheOuijaBoard",
+    "FindingH1929",
+    "steamboat-willie-mickey",
+    "steamboat-willie-16mm-film-scan-4k-lossless"
+   ]
+  },
+  {
+   "id": "clas-30",
+   "titulo": "Años 30 · llega el sonido",
+   "sub": "Betty Boop, Popeye, Bosko, Silly Symphonies, Color Classics, Los viajes de Gulliver",
+   "anyo": 1934,
+   "idioma": [
+    "en"
+   ],
+   "ids": [
+    "BettyBoopCartoons",
+    "bb_snow_white",
+    "bb_minnie_the_moocher",
+    "bb_rise_to_fame",
+    "Betty_Boop_More_Pep_1936",
+    "max-fleischers-color-classics",
+    "A_Bosko_Cartoon_Collection_1930-1932",
+    "s-01-e-05.-the-booze-hangs-high-bosko-4-hd",
+    "FLIP_FROG-FIDDLESTICKS",
+    "AprilMaze1930",
+    "OswaldTheLuckyRabbitInOhTeacher",
+    "OswaldTheLuckyRabbitInAMerryOldSoul",
+    "Popeye_meetsSinbadtheSailor",
+    "PopeyeAliBaba",
+    "the_big_bad_wolf",
+    "ChickenALaKing-1937",
+    "PudgyAndTheLostKitten1938",
+    "gullivers_travels1939",
+    "SF068-1128",
+    "walt-disneys-silly-symphonies-the-complete-collection-1929-39"
+   ]
+  },
+  {
+   "id": "clas-40",
+   "titulo": "Años 40 · la edad de oro",
+   "sub": "Superman de Fleischer, Bugs Bunny, Tex Avery, Popeye, Gasparín",
+   "anyo": 1943,
+   "idioma": [
+    "en",
+    "es"
+   ],
+   "ids": [
+    "superman_1941",
+    "superman_the_mechanical_monsters",
+    "superman_electric_earthquake",
+    "superman_eleventh_hour",
+    "arctic_giant",
+    "MorePopeyeCartoons",
+    "popeye_i_dont_scare",
+    "popeye_big_bad_sinbad",
+    "ACornyConcerto1943BugsBunny",
+    "bugs-bunny-all-this-and-rabbit-stew",
+    "looney-tunes-1943-patear...o-no-patear",
+    "JerkyTurkey1945",
+    "texaverymgmcolection",
+    "home_front",
+    "TheFriendlyGhost1945",
+    "the_cobweb_hotel",
+    "MakeMine1948",
+    "looney-tunes-s-1941e-17-hollywood-steps-out",
+    "wowmd-fresh-hare-ld"
+   ]
+  },
+  {
+   "id": "clas-50",
+   "titulo": "Años 50 · UPA y compañía",
+   "sub": "Gasparín, UPA, Noveltoons, rarezas de Disney",
+   "anyo": 1953,
+   "idioma": [
+    "en"
+   ],
+   "ids": [
+    "noveltoon_casper_tfg_theres_good_boos_tonight",
+    "noveltoon_the_stupidstitious_cat",
+    "jolly-frolic_collection",
+    "ItsEvery1954",
+    "disney-rarities",
+    "the-golden-age-of-looney-tunes-volume-1",
+    "advmusic",
+    "casper-the-friendly-ghost-the-complete-collection-1950-59"
    ]
   }
  ]
