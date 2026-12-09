@@ -321,9 +321,9 @@ body.es-tv .tv:not(.sin-crt) .screen{border-radius:0!important}
 <main id="app"></main>
 <button class="salir-fs" onclick="salirPseudo()">✕ Salir de pantalla completa</button>
 
-<script src="catalogo.js?v=20261209d"></script>
-<script src="cine.js?v=20261209d"></script>
-<script src="nucleo.js?v=20261209d"></script>
+<script src="catalogo.js?v=20261209e"></script>
+<script src="cine.js?v=20261209e"></script>
+<script src="nucleo.js?v=20261209e"></script>
 <script>
 "use strict";
 const app = $("#app");
@@ -786,7 +786,7 @@ document.body.classList.toggle("es-tv", ES_TV);
 document.body.classList.toggle("sin-mezcla", SIN_MEZCLA || ES_TV);
 const crtOn = () => store.get("dda:crt:tele2", false);   // apagado por defecto: en algunas teles cualquier capa encima tapa el vídeo
 const parpadeoOn = () => store.get("dda:tele:parpadeo", false);
-function aplicarCRT() { const tv = $("#tv"); if (tv) { tv.classList.toggle("sin-crt", !crtOn()); tv.classList.toggle("sin-parpadeo", !parpadeoOn()); } }
+function aplicarCRT() { const tv = $("#tv"); if (tv) { tv.classList.toggle("sin-crt", !crtOn() || T.modo === "gramola");   /* la gramola es cine: sin efecto de tele */ tv.classList.toggle("sin-parpadeo", !parpadeoOn()); } }
 function botonParpadeo() { return T && esDial(T.era) ? `<button id="a-parp" title="Parpadeo de la imagen">Parpadeo: ${parpadeoOn() ? "sí" : "no"}</button>` : ""; }
 function enlazarParpadeo() { const b = $("#a-parp"); if (b) b.onclick = () => { store.set("dda:tele:parpadeo", !parpadeoOn()); aplicarCRT(); ahora(); }; }
 
@@ -830,7 +830,7 @@ function ahora() {
       ${otras.length > 1 ? `<button id="a-ver" title="Cambiar de idioma o de copia">Otra versión</button>` : ""}
       ${T.datos && T.datos.tipo === "archive" ? `<button id="a-cal">Calidad: ${store.get("dda:tele:calidad", "ligera") === "alta" ? "original" : "ligera"}</button>` : ""}
       <button id="a-fs" class="fs" title="Pantalla completa (tecla F o doble clic en la pantalla)">⛶ Pantalla completa</button>
-      <button id="a-crt" title="Efecto de tele de tubo">Efecto CRT: ${crtOn() ? "sí" : "no"}</button>
+      ${T.modo === "gramola" ? "" : `<button id="a-crt" title="Efecto de tele de tubo">Efecto CRT: ${crtOn() ? "sí" : "no"}</button>`}
       ${botonParpadeo()}
       ${ytEnlace() ? `<a href="${esc(ytEnlace())}" target="_blank" rel="noopener" title="Ábrelo en YouTube (en la tele suele abrir la app, donde sí puedes saltar los anuncios con el mando)">▶ Abrir en YouTube</a>` : ""}
       <a href="index.html#/serie/${esc(s.id)}/${T.fi ?? 0}">Lista de capítulos</a>
@@ -838,7 +838,7 @@ function ahora() {
   $("#a-pausa").onclick = pausa;
   if ($("#a-zap")) $("#a-zap").onclick = siguienteCap;
   if ($("#a-prev")) $("#a-prev").onclick = capAnterior; if ($("#a-next")) $("#a-next").onclick = siguienteCap;
-  $("#a-crt").onclick = () => { store.set("dda:crt:tele2", !crtOn()); aplicarCRT(); ahora(); };
+  if ($("#a-crt")) $("#a-crt").onclick = () => { store.set("dda:crt:tele2", !crtOn()); aplicarCRT(); ahora(); };
   $("#a-fs").onclick = pantallaCompleta;
   enlazarParpadeo();
   if ($("#a-ver")) $("#a-ver").onclick = () => {

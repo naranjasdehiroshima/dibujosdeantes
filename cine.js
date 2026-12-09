@@ -2247,6 +2247,16 @@ window.CINE = {
    "caratula": null
   },
   {
+   "id": "okru-taron",
+   "okru": "6999825713708",
+   "titulo": "Tarón y el caldero mágico",
+   "anyo": 1985,
+   "idioma": "es",
+   "origen": "ok.ru",
+   "genero": "Animación",
+   "caratula": "https://archive.org/services/img/chernij.-kotel.-1985.-divx.-dvdrip-kinozal.-tv_202602"
+  },
+  {
    "id": "tarzan-en-manhattan",
    "titulo": "Tarzan En Manhattan",
    "anyo": 1989,
