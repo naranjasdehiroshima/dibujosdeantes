@@ -39,3 +39,10 @@ Si prefieres que el repositorio no esté a la vista, ten en cuenta que GitHub Pa
 
 - **Efecto CRT:** el botón «Efecto CRT» de la tele (o la tecla C) lo quita o lo pone. La tele de los 80 parpadea, tiene una franja de luz que va bajando y de vez en cuando la imagen da un salto. La de los 90 tiene, de vez en cuando, las rayas de tracking del vídeo. El reproductor del catálogo tiene su propio botón «📺 CRT». Si el sistema tiene activado «reducir movimiento», las animaciones se apagan.
 - **Carátulas del videoclub:** guarda escaneos de VHS o Beta en `caratulas/` con el ID de la serie (por ejemplo `caratulas/heidi.jpg`), o pon `caratula: "https://…"` en `catalogo.js`. En `caratulas/LEEME.txt` está la lista de IDs.
+
+## Cine en VHS y tráilers
+
+- **cine.js:** 269 películas comerciales de los 70, 80 y 90, ordenadas por género. Hay 160 en castellano de España (VHS de videoclub o de venta, y emisiones de TVE, Tele 5 y Antena 3 con sus anuncios), 4 en catalán (emisiones de TV3) y 100 con doblaje latino. Salen sobre todo de la cuenta *Sin Rebobinar* de archive.org y de búsquedas revisadas a mano, en las que se quitaron grabaciones caseras, programas, series y contenido adulto.
+- En el **Videoclub → Cine en VHS**, cada cinta se pone en la tele de su década. Las rutas son `tele.html#cine80/5/play`, etc.
+- **Tráilers:** tres canales de listas de YouTube, uno con tráilers de los 80 en castellano y dos con originales de los 80 y de los 90.
+- Para añadir una película, pon `{ "id": "identificador-de-archive", "titulo": "…", "anyo": 1985, "idioma": "es", "origen": "VHS de videoclub", "genero": "Aventuras" }` dentro de `pelis` en `cine.js`.

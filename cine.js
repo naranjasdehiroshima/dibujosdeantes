@@ -1,0 +1,2447 @@
+/* Cine en VHS y tráilers. Generado a partir de archive.org (Sin Rebobinar, búsquedas «vhs españa») y revisado a mano.
+   Para añadir una película: {id: "identificador-de-archive", titulo, anyo, idioma: "es"|"ca"|"es-419", origen, genero} */
+window.CINE = {
+ "pelis": [
+  {
+   "id": "12-monos-1995-espanol-latino-doblaje-original",
+   "titulo": "12 Monos",
+   "anyo": 1995,
+   "idioma": "es-419",
+   "origen": "VHS",
+   "genero": "Acción",
+   "caratula": null
+  },
+  {
+   "id": "13-guerreros-1999-fullscreen-espanol-latino-vhs-rip",
+   "titulo": "13 Guerreros",
+   "anyo": 1999,
+   "idioma": "es-419",
+   "origen": "VHS",
+   "genero": "Acción",
+   "caratula": null
+  },
+  {
+   "id": "16-velas",
+   "titulo": "16 Velas",
+   "anyo": 1984,
+   "idioma": "es",
+   "origen": "VHS",
+   "genero": "Comedia",
+   "caratula": null
+  },
+  {
+   "id": "1990-los-guerreros-del-bronx",
+   "titulo": "1990 Los Guerreros Del Bronx",
+   "anyo": 1990,
+   "idioma": "es",
+   "origen": "VHS",
+   "genero": "Acción",
+   "caratula": null
+  },
+  {
+   "id": "2010-odisea-2-videoclub-1984-25fps-3000kps",
+   "titulo": "2010 Odisea 2",
+   "anyo": 1984,
+   "idioma": "es",
+   "origen": "VHS de videoclub",
+   "genero": "Ciencia ficción",
+   "caratula": null
+  },
+  {
+   "id": "3-amigos-videoclub-1986-60fps-3000kps",
+   "titulo": "3 Amigos",
+   "anyo": 1986,
+   "idioma": "es",
+   "origen": "VHS de videoclub",
+   "genero": "Comedia",
+   "caratula": null
+  },
+  {
+   "id": "48-horas-2-segunda-vuelta-1990-espanol-latino-tv-rip-fullscreen",
+   "titulo": "48 Horas 2 Segunda Vuelta",
+   "anyo": 1990,
+   "idioma": "es-419",
+   "origen": "VHS",
+   "genero": "Acción",
+   "caratula": null
+  },
+  {
+   "id": "5-stars-combat-group-1977",
+   "titulo": "5 Stars Combat Group",
+   "anyo": 1977,
+   "idioma": "es",
+   "origen": "VHS",
+   "genero": "Animación",
+   "caratula": null
+  },
+  {
+   "id": "abracadabra-1993-fullscreen-espanol-latino-vhs-rip",
+   "titulo": "Abracadabra",
+   "anyo": 1993,
+   "idioma": "es-419",
+   "origen": "VHS",
+   "genero": "Comedia",
+   "caratula": null
+  },
+  {
+   "id": "academia-mortuoria-edicion-videoclub",
+   "titulo": "Academia Mortuoria",
+   "anyo": 1988,
+   "idioma": "es",
+   "origen": "VHS de videoclub",
+   "genero": "Comedia",
+   "caratula": null
+  },
+  {
+   "id": "al-filo-del-infierno-copia-unica-videoclub",
+   "titulo": "Al Filo Del Infierno",
+   "anyo": 1987,
+   "idioma": "es",
+   "origen": "VHS de videoclub",
+   "genero": "Acción",
+   "caratula": null
+  },
+  {
+   "id": "aladino-videoclub-1986-25fps-2000kps",
+   "titulo": "Aladino",
+   "anyo": 1986,
+   "idioma": "es",
+   "origen": "VHS de videoclub",
+   "genero": "Aventuras",
+   "caratula": null
+  },
+  {
+   "id": "alambrada-de-cristal",
+   "titulo": "Alambrada De Cristal",
+   "anyo": 1976,
+   "idioma": "es",
+   "origen": "VHS",
+   "genero": "Drama y suspense",
+   "caratula": "https://archive.org/download/alambrada-de-cristal/alambrada_de_cristal_portada.jpg"
+  },
+  {
+   "id": "alas-doradas-1980",
+   "titulo": "Alas Doradas",
+   "anyo": 1980,
+   "idioma": "es",
+   "origen": "VHS",
+   "genero": "Animación",
+   "caratula": null
+  },
+  {
+   "id": "alerta-en-lo-profundo-1999-espanol-latino-dvd-fullscreen",
+   "titulo": "Alerta En Lo Profundo",
+   "anyo": 1999,
+   "idioma": "es-419",
+   "origen": "VHS",
+   "genero": "Acción",
+   "caratula": null
+  },
+  {
+   "id": "alerta-maxima-1-1992-espanol-latino-dvd-fullscreen",
+   "titulo": "Alerta Máxima",
+   "anyo": 1992,
+   "idioma": "es-419",
+   "origen": "VHS",
+   "genero": "Acción",
+   "caratula": null
+  },
+  {
+   "id": "analizame-1999-espanol-latino-dvd-fullscreen",
+   "titulo": "Analizame",
+   "anyo": 1999,
+   "idioma": "es-419",
+   "origen": "VHS",
+   "genero": "Comedia",
+   "caratula": null
+  },
+  {
+   "id": "aracnofobia-videoclub",
+   "titulo": "Aracnofobia",
+   "anyo": 1990,
+   "idioma": "es",
+   "origen": "VHS de videoclub",
+   "genero": "Terror",
+   "caratula": null
+  },
+  {
+   "id": "arma-letal_202403",
+   "titulo": "Arma Letal",
+   "anyo": 1987,
+   "idioma": "es",
+   "origen": "VHS",
+   "genero": "Acción",
+   "caratula": null
+  },
+  {
+   "id": "arma-mortal-2-1989-espanol-latino-vhs-rip-fullscreen-doblaje-original",
+   "titulo": "Arma Mortal 2",
+   "anyo": 1989,
+   "idioma": "es-419",
+   "origen": "VHS",
+   "genero": "Acción",
+   "caratula": null
+  },
+  {
+   "id": "armageddon-1998-espanol-latino-tv-rip-fullscreen",
+   "titulo": "Armageddon",
+   "anyo": 1998,
+   "idioma": "es-419",
+   "origen": "VHS",
+   "genero": "Acción",
+   "caratula": null
+  },
+  {
+   "id": "arsenio-lupin-contra-sherlock-holmes",
+   "titulo": "Arsenio Lupin Contra Sherlock Holmes",
+   "anyo": 1981,
+   "idioma": "es",
+   "origen": "VHS",
+   "genero": "Animación",
+   "caratula": null
+  },
+  {
+   "id": "asalto-a-la-comisario-del-distrito-13",
+   "titulo": "Asalto A La Comisario Del Distrito 13",
+   "anyo": 1976,
+   "idioma": "es",
+   "origen": "VHS",
+   "genero": "Acción",
+   "caratula": null
+  },
+  {
+   "id": "asalto-al-tren-del-dinero-1995-fullscreen-espanol-latino-dvd-rip",
+   "titulo": "Asalto Al Tren Del Dinero",
+   "anyo": 1995,
+   "idioma": "es-419",
+   "origen": "VHS",
+   "genero": "Acción",
+   "caratula": null
+  },
+  {
+   "id": "asalto-finala-firebase-gloria",
+   "titulo": "Asalto final a Firebase Gloria",
+   "anyo": 1989,
+   "idioma": "es",
+   "origen": "VHS",
+   "genero": "Acción",
+   "caratula": "https://archive.org/download/asalto-finala-firebase-gloria/AsaltoFinalaFirebaseGloria.jpg"
+  },
+  {
+   "id": "ases-del-metal-mad-mission-2-1983",
+   "titulo": "Ases Del Metal",
+   "anyo": 1983,
+   "idioma": "es",
+   "origen": "VHS",
+   "genero": "Acción",
+   "caratula": null
+  },
+  {
+   "id": "asesinato-en-el-orient-express-cannon-videoclub",
+   "titulo": "Asesinato En El Orient Express",
+   "anyo": 1974,
+   "idioma": "es",
+   "origen": "VHS de videoclub",
+   "genero": "Drama y suspense",
+   "caratula": null
+  },
+  {
+   "id": "asesinos-por-naturaleza-1994-fullscreen-espanol-latino-dvd-rip",
+   "titulo": "Asesinos Por Naturaleza",
+   "anyo": 1994,
+   "idioma": "es-419",
+   "origen": "VHS",
+   "genero": "Acción",
+   "caratula": null
+  },
+  {
+   "id": "aterriza-como-puedas-2",
+   "titulo": "Aterriza Como Puedas 2",
+   "anyo": 1982,
+   "idioma": "es",
+   "origen": "VHS",
+   "genero": "Comedia",
+   "caratula": null
+  },
+  {
+   "id": "atraccion-diabolica-videoclub-1988-50fps-2000kps",
+   "titulo": "Atraccion Diabolica",
+   "anyo": 1988,
+   "idioma": "es",
+   "origen": "VHS de videoclub",
+   "genero": "Acción",
+   "caratula": null
+  },
+  {
+   "id": "aventuras-en-la-gran-ciudad-videoclub-1987-60fps-3000fps",
+   "titulo": "Aventuras En La Gran Ciudad",
+   "anyo": 1987,
+   "idioma": "es",
+   "origen": "VHS de videoclub",
+   "genero": "Aventuras",
+   "caratula": null
+  },
+  {
+   "id": "avion-presidencial-1997-espanol-latino-dvd-fullscreen",
+   "titulo": "Avión Presidencial",
+   "anyo": 1997,
+   "idioma": "es-419",
+   "origen": "VHS",
+   "genero": "Acción",
+   "caratula": null
+  },
+  {
+   "id": "babe-2-el-cerdito-va-a-la-ciudad-1998-espanol-latino-vhs-rip-fullscreen",
+   "titulo": "Babe 2 El Cerdito Va A La Ciudad",
+   "anyo": 1998,
+   "idioma": "es-419",
+   "origen": "VHS",
+   "genero": "Aventuras",
+   "caratula": null
+  },
+  {
+   "id": "batman-vhs-videoclub",
+   "titulo": "Batman",
+   "anyo": 1989,
+   "idioma": "es",
+   "origen": "VHS de videoclub",
+   "genero": "Aventuras",
+   "caratula": null
+  },
+  {
+   "id": "belleza-americana-1999-fullscreen-espanol-latino-vhs-rip",
+   "titulo": "Belleza Americana",
+   "anyo": 1999,
+   "idioma": "es-419",
+   "origen": "VHS",
+   "genero": "Drama y suspense",
+   "caratula": null
+  },
+  {
+   "id": "el-secreto-del-grupo-77-black-mask-1978",
+   "titulo": "Black Mask: El Secreto Del Grupo 77",
+   "anyo": 1978,
+   "idioma": "es",
+   "origen": "VHS",
+   "genero": "Animación",
+   "caratula": null
+  },
+  {
+   "id": "blade-1-cazador-de-vampiros-1998-espanol-latino-full-screen",
+   "titulo": "Blade 1 Cazador De Vampiros",
+   "anyo": 1998,
+   "idioma": "es-419",
+   "origen": "VHS",
+   "genero": "Terror",
+   "caratula": null
+  },
+  {
+   "id": "blade-runner-tv-3",
+   "titulo": "Blade Runner",
+   "anyo": 1982,
+   "idioma": "ca",
+   "origen": "Emisión TV3",
+   "genero": "Ciencia ficción",
+   "caratula": null
+  },
+  {
+   "id": "body-bags-bolsa-de-cadaveres-videoclub-1993-25fps-3000kps",
+   "titulo": "Body Bags Bolsa De Cadaveres",
+   "anyo": 1993,
+   "idioma": "es",
+   "origen": "VHS de videoclub",
+   "genero": "Terror",
+   "caratula": null
+  },
+  {
+   "id": "california-bulls-edicion-videoclub",
+   "titulo": "California Bulls",
+   "anyo": 1984,
+   "idioma": "es",
+   "origen": "VHS de videoclub",
+   "genero": "Comedia",
+   "caratula": null
+  },
+  {
+   "id": "campamento-sangriento",
+   "titulo": "Campamento Sangriento",
+   "anyo": 1983,
+   "idioma": "es",
+   "origen": "VHS",
+   "genero": "Terror",
+   "caratula": null
+  },
+  {
+   "id": "casino-1995-espanol-latino-tv-rip-fullscreen",
+   "titulo": "Casino",
+   "anyo": 1995,
+   "idioma": "es-419",
+   "origen": "VHS",
+   "genero": "Drama y suspense",
+   "caratula": null
+  },
+  {
+   "id": "cementerio-de-mascotas-1989-fullscreen-espanol-latino-tv-rip",
+   "titulo": "Cementerio De Mascotas",
+   "anyo": 1989,
+   "idioma": "es-419",
+   "origen": "VHS",
+   "genero": "Terror",
+   "caratula": null
+  },
+  {
+   "id": "christine_202403",
+   "titulo": "Christine",
+   "anyo": 1983,
+   "idioma": "es",
+   "origen": "VHS",
+   "genero": "Terror",
+   "caratula": null
+  },
+  {
+   "id": "clase-sangrienta-videoclub-25fps-2500kps",
+   "titulo": "Clase Sangrienta",
+   "anyo": 1989,
+   "idioma": "es",
+   "origen": "VHS de videoclub",
+   "genero": "Terror",
+   "caratula": null
+  },
+  {
+   "id": "clase-sangrienta",
+   "titulo": "Clase Sangrienta",
+   "anyo": 1989,
+   "idioma": "es",
+   "origen": "VHS",
+   "genero": "Terror",
+   "caratula": null
+  },
+  {
+   "id": "comando-1985-espanol-latino-ld-rip-fullscreen",
+   "titulo": "Comando",
+   "anyo": 1985,
+   "idioma": "es-419",
+   "origen": "VHS",
+   "genero": "Acción",
+   "caratula": null
+  },
+  {
+   "id": "condena-brutal-1989-espanol-latino-vhs-rip-fullscreen",
+   "titulo": "Condena Brutal",
+   "anyo": 1989,
+   "idioma": "es-419",
+   "origen": "VHS",
+   "genero": "Acción",
+   "caratula": null
+  },
+  {
+   "id": "confusion-peligrosa-edicion-videoclub",
+   "titulo": "Confusion Peligrosa",
+   "anyo": 1988,
+   "idioma": "es",
+   "origen": "VHS de videoclub",
+   "genero": "Drama y suspense",
+   "caratula": null
+  },
+  {
+   "id": "conspiracion-para-matar-a-un-cura",
+   "titulo": "Conspiracion Para Matar A Un Cura",
+   "anyo": 1988,
+   "idioma": "es",
+   "origen": "VHS",
+   "genero": "Drama y suspense",
+   "caratula": null
+  },
+  {
+   "id": "contacto-sangriento_202402",
+   "titulo": "Contacto Sangriento",
+   "anyo": 1988,
+   "idioma": "es",
+   "origen": "VHS",
+   "genero": "Acción",
+   "caratula": null
+  },
+  {
+   "id": "contra-cara-1997-espanol-latino-tv-rip-fullscreen",
+   "titulo": "Contra Cara",
+   "anyo": 1997,
+   "idioma": "es-419",
+   "origen": "VHS",
+   "genero": "Acción",
+   "caratula": null
+  },
+  {
+   "id": "corazon-valiente-1995-fullscreen-espanol-latino-vhs-rip",
+   "titulo": "Corazón Valiente",
+   "anyo": 1995,
+   "idioma": "es-419",
+   "origen": "VHS",
+   "genero": "Acción",
+   "caratula": null
+  },
+  {
+   "id": "corsarios-del-chip",
+   "titulo": "Corsarios Del Chip",
+   "anyo": null,
+   "idioma": "es",
+   "origen": "VHS",
+   "genero": "Comedia",
+   "caratula": null
+  },
+  {
+   "id": "corto-circuito-videoclub-1986-25fps-2000kps",
+   "titulo": "Corto Circuito",
+   "anyo": 1986,
+   "idioma": "es",
+   "origen": "VHS de videoclub",
+   "genero": "Ciencia ficción",
+   "caratula": null
+  },
+  {
+   "id": "cover-up-rescate-edicion-videoclub",
+   "titulo": "Cover-Up (Rescate)",
+   "anyo": 1991,
+   "idioma": "es",
+   "origen": "VHS de videoclub",
+   "genero": "Acción",
+   "caratula": null
+  },
+  {
+   "id": "creepshow-2-videoclub-1987-25fps-2500kps",
+   "titulo": "Creepshow 2",
+   "anyo": 1987,
+   "idioma": "es",
+   "origen": "VHS de videoclub",
+   "genero": "Terror",
+   "caratula": null
+  },
+  {
+   "id": "cristal-oscuro-videoclub-1982-60fps-3000kps",
+   "titulo": "Cristal Oscuro",
+   "anyo": 1982,
+   "idioma": "es",
+   "origen": "VHS de videoclub",
+   "genero": "Aventuras",
+   "caratula": null
+  },
+  {
+   "id": "cromwell-el-rey-de-los-barbaros",
+   "titulo": "Cromwell El Rey De Los Bárbaros",
+   "anyo": 1982,
+   "idioma": "es",
+   "origen": "VHS",
+   "genero": "Acción",
+   "caratula": null
+  },
+  {
+   "id": "cuidado-bebe-suelto-1994-fullscreen-espanol-latino-dvd-rip",
+   "titulo": "Cuidado, Bebe Suelto",
+   "anyo": 1994,
+   "idioma": "es-419",
+   "origen": "VHS",
+   "genero": "Comedia",
+   "caratula": null
+  },
+  {
+   "id": "cyborg-1989-fullscreen-espanol-latino-dvd-rip",
+   "titulo": "Cyborg",
+   "anyo": 1989,
+   "idioma": "es-419",
+   "origen": "VHS",
+   "genero": "Acción",
+   "caratula": null
+  },
+  {
+   "id": "cyborg-cop-edicion-videoclub",
+   "titulo": "Cyborg Cop",
+   "anyo": 1993,
+   "idioma": "es",
+   "origen": "VHS de videoclub",
+   "genero": "Ciencia ficción",
+   "caratula": null
+  },
+  {
+   "id": "daniel-el-travieso-1-1993-espanol-latino-vhs-rip-fullscreen",
+   "titulo": "Daniel El Travieso",
+   "anyo": 1993,
+   "idioma": "es-419",
+   "origen": "VHS",
+   "genero": "Comedia",
+   "caratula": null
+  },
+  {
+   "id": "Daryl",
+   "titulo": "Daryl",
+   "anyo": 1985,
+   "idioma": "es",
+   "origen": "VHS",
+   "genero": "Aventuras",
+   "caratula": null
+  },
+  {
+   "id": "demons-videoclub-50fps-2500kps",
+   "titulo": "Demons",
+   "anyo": 1986,
+   "idioma": "es",
+   "origen": "VHS de videoclub",
+   "genero": "Terror",
+   "caratula": null
+  },
+  {
+   "id": "demons-2_202402",
+   "titulo": "Demons 2",
+   "anyo": 1986,
+   "idioma": "es",
+   "origen": "VHS",
+   "genero": "Terror",
+   "caratula": null
+  },
+  {
+   "id": "depredador-videoclub-1987-60fps-3000kps",
+   "titulo": "Depredador",
+   "anyo": 1987,
+   "idioma": "es",
+   "origen": "VHS de videoclub",
+   "genero": "Acción",
+   "caratula": null
+  },
+  {
+   "id": "depredador-1987-espanol-latino-dvd-fullscreen",
+   "titulo": "Depredador",
+   "anyo": 1987,
+   "idioma": "es-419",
+   "origen": "VHS",
+   "genero": "Acción",
+   "caratula": null
+  },
+  {
+   "id": "depredador-2-1990-espanol-latino-tv-rip-fullscreen",
+   "titulo": "Depredador 2",
+   "anyo": 1990,
+   "idioma": "es-419",
+   "origen": "VHS",
+   "genero": "Acción",
+   "caratula": null
+  },
+  {
+   "id": "desafio-total-tele-5-navidad-1993",
+   "titulo": "Desafio Total",
+   "anyo": 1993,
+   "idioma": "es",
+   "origen": "Emisión Tele 5",
+   "genero": "Ciencia ficción",
+   "caratula": null
+  },
+  {
+   "id": "desafio-total-1990",
+   "titulo": "Desafio Total",
+   "anyo": 1990,
+   "idioma": "es",
+   "origen": "VHS",
+   "genero": "Ciencia ficción",
+   "caratula": null
+  },
+  {
+   "id": "desaparecido-en-combate",
+   "titulo": "Desaparecido En Combate",
+   "anyo": 1984,
+   "idioma": "es",
+   "origen": "VHS",
+   "genero": "Acción",
+   "caratula": null
+  },
+  {
+   "id": "desaparecidos-en-accion-1984-fullscreen-espanol-latino-tv-rip",
+   "titulo": "Desaparecidos En Accion",
+   "anyo": 1984,
+   "idioma": "es-419",
+   "origen": "VHS",
+   "genero": "Acción",
+   "caratula": null
+  },
+  {
+   "id": "descanse-en-piezas",
+   "titulo": "Descanse En Piezas",
+   "anyo": 1987,
+   "idioma": "es",
+   "origen": "VHS",
+   "genero": "Terror",
+   "caratula": null
+  },
+  {
+   "id": "doctor-dolittle-1-1998-espanol-latino-dvd-fullscreen",
+   "titulo": "Doctor Dolittle",
+   "anyo": 1998,
+   "idioma": "es-419",
+   "origen": "VHS",
+   "genero": "Comedia",
+   "caratula": null
+  },
+  {
+   "id": "dos-policias-rebeldes-1995-espanol-latino-doblaje-original-tv-rip-fullscreen",
+   "titulo": "Dos Policías Rebeldes",
+   "anyo": 1995,
+   "idioma": "es-419",
+   "origen": "VHS",
+   "genero": "Acción",
+   "caratula": null
+  },
+  {
+   "id": "dragon-la-vida-de-bruce-lee-1993-espanol-latino-vhs-rip-fullscreen",
+   "titulo": "Dragón La Vida De Bruce Lee",
+   "anyo": 1993,
+   "idioma": "es-419",
+   "origen": "VHS",
+   "genero": "Acción",
+   "caratula": null
+  },
+  {
+   "id": "dudley-de-la-montana-1999-espanol-latino-dvd-fullscreen",
+   "titulo": "Dudley De La Montaña",
+   "anyo": 1999,
+   "idioma": "es-419",
+   "origen": "VHS",
+   "genero": "Aventuras",
+   "caratula": null
+  },
+  {
+   "id": "durmiendo-con-el-enemigo-1991-espanol-latino-vhs-rip-fullscreen",
+   "titulo": "Durmiendo Con El Enemigo",
+   "anyo": 1991,
+   "idioma": "es-419",
+   "origen": "VHS",
+   "genero": "Drama y suspense",
+   "caratula": null
+  },
+  {
+   "id": "duro-de-espiar-1996-espanol-latino-vhs-rip-fullscreen",
+   "titulo": "Duro De Espiar",
+   "anyo": 1996,
+   "idioma": "es-419",
+   "origen": "VHS",
+   "genero": "Acción",
+   "caratula": null
+  },
+  {
+   "id": "duro-de-matar-2-1990-espanol-latino-vhs-rip-fullscreen",
+   "titulo": "Duro De Matar 2",
+   "anyo": 1990,
+   "idioma": "es-419",
+   "origen": "VHS",
+   "genero": "Acción",
+   "caratula": null
+  },
+  {
+   "id": "el-bosque-animado",
+   "titulo": "El Bosque Animado",
+   "anyo": 1987,
+   "idioma": "es",
+   "origen": "VHS",
+   "genero": "Aventuras",
+   "caratula": null
+  },
+  {
+   "id": "el-caso-de-la-viuda-negra-edicion-videoclub",
+   "titulo": "El Caso De La Viuda Negra",
+   "anyo": 1987,
+   "idioma": "es",
+   "origen": "VHS de videoclub",
+   "genero": "Drama y suspense",
+   "caratula": null
+  },
+  {
+   "id": "sg-01-el-castell-al-cel-1986-bd.-1080p.-cat-esp-jpn.-h-264.8bit.-25-fps-hakyra-t",
+   "titulo": "El Castell Al Cel",
+   "anyo": 1986,
+   "idioma": "es",
+   "origen": "VHS",
+   "genero": "Aventuras",
+   "caratula": null
+  },
+  {
+   "id": "el-chico-de-la-bahia-1984-tesorosdigitales",
+   "titulo": "El Chico De La Bahia 1984",
+   "anyo": 1984,
+   "idioma": "es",
+   "origen": "VHS",
+   "genero": "Drama y suspense",
+   "caratula": null
+  },
+  {
+   "id": "el-color-del-dinero",
+   "titulo": "El Color Del Dinero",
+   "anyo": 1987,
+   "idioma": "es",
+   "origen": "VHS",
+   "genero": "Drama y suspense",
+   "caratula": null
+  },
+  {
+   "id": "el-experimento-filadelfia-videoclub-1984-60fps-3000kps",
+   "titulo": "El Experimento Filadelfia",
+   "anyo": 1984,
+   "idioma": "es",
+   "origen": "VHS de videoclub",
+   "genero": "Ciencia ficción",
+   "caratula": null
+  },
+  {
+   "id": "el-fugitivo-1993-espanol-latino-vhs-rip-fullscreen",
+   "titulo": "El Fugitivo",
+   "anyo": 1993,
+   "idioma": "es-419",
+   "origen": "VHS",
+   "genero": "Acción",
+   "caratula": null
+  },
+  {
+   "id": "el-gran-halcon-vhs-videoclub-pequeno-defecto-en-el-minuto-15",
+   "titulo": "El Gran Halcon",
+   "anyo": 1991,
+   "idioma": "es",
+   "origen": "VHS de videoclub",
+   "genero": "Acción",
+   "caratula": null
+  },
+  {
+   "id": "el-gran-restaurante",
+   "titulo": "El Gran Restaurante",
+   "anyo": 1966,
+   "idioma": "es",
+   "origen": "VHS",
+   "genero": "Comedia",
+   "caratula": null
+  },
+  {
+   "id": "el-guerrero-americano-videoclub-1985-60fps-3000kps",
+   "titulo": "El Guerrero Americano",
+   "anyo": 1985,
+   "idioma": "es",
+   "origen": "VHS de videoclub",
+   "genero": "Acción",
+   "caratula": null
+  },
+  {
+   "id": "el-guerrero-americano-iii-videoclub-1989-25fps-2500kps",
+   "titulo": "El Guerrero Americano III",
+   "anyo": 1989,
+   "idioma": "es",
+   "origen": "VHS de videoclub",
+   "genero": "Acción",
+   "caratula": null
+  },
+  {
+   "id": "el-guerrero-rojo-vhs-videoclub",
+   "titulo": "El Guerrero Rojo",
+   "anyo": 1985,
+   "idioma": "es",
+   "origen": "VHS de videoclub",
+   "genero": "Acción",
+   "caratula": null
+  },
+  {
+   "id": "el-hombre-de-la-mascara-de-hierro-1998-espanol-latino-dvd-fullscreen",
+   "titulo": "El Hombre De La Máscara De Hierro",
+   "anyo": 1998,
+   "idioma": "es-419",
+   "origen": "VHS",
+   "genero": "Acción",
+   "caratula": null
+  },
+  {
+   "id": "el-hundimiento-de-la-casa-usher-video-diversion",
+   "titulo": "El Hundimiento De La Casa Usher",
+   "anyo": 1960,
+   "idioma": "es",
+   "origen": "VHS",
+   "genero": "Terror",
+   "caratula": null
+  },
+  {
+   "id": "el-invencible-1997-espanol-latino-dvd-fullscreen",
+   "titulo": "El Invencible",
+   "anyo": 1997,
+   "idioma": "es-419",
+   "origen": "VHS",
+   "genero": "Acción",
+   "caratula": null
+  },
+  {
+   "id": "el-muneco-diabolico_202402",
+   "titulo": "El Muñeco Diabolico",
+   "anyo": 1988,
+   "idioma": "es",
+   "origen": "VHS",
+   "genero": "Terror",
+   "caratula": null
+  },
+  {
+   "id": "el-nino-del-oro-1986-espanol-latino-tv-rip-fullscreen",
+   "titulo": "El Niño Del Oro",
+   "anyo": 1986,
+   "idioma": "es-419",
+   "origen": "VHS",
+   "genero": "Aventuras",
+   "caratula": null
+  },
+  {
+   "id": "el-nombre-de-la-rosa-catalan-fecha-entre-6121990-y-el-01011991",
+   "titulo": "El Nombre De La Rosa",
+   "anyo": 1986,
+   "idioma": "ca",
+   "origen": "Emisión TV3",
+   "genero": "Drama y suspense",
+   "caratula": null
+  },
+  {
+   "id": "el-novato-del-ano-1993-fullscreen-espanol-latino-vhs-rip",
+   "titulo": "El Novato Del Año",
+   "anyo": 1993,
+   "idioma": "es-419",
+   "origen": "VHS",
+   "genero": "Comedia",
+   "caratula": null
+  },
+  {
+   "id": "el-padrastro_202404",
+   "titulo": "El Padrastro",
+   "anyo": 1987,
+   "idioma": "es",
+   "origen": "VHS",
+   "genero": "Terror",
+   "caratula": null
+  },
+  {
+   "id": "el-padrastro-ii",
+   "titulo": "El Padrastro II",
+   "anyo": 1989,
+   "idioma": "es",
+   "origen": "VHS",
+   "genero": "Terror",
+   "caratula": null
+  },
+  {
+   "id": "el-protector-1996-espanol-latino-dvd-fullscreen-doblaje-original",
+   "titulo": "El Protector",
+   "anyo": 1996,
+   "idioma": "es-419",
+   "origen": "VHS",
+   "genero": "Acción",
+   "caratula": null
+  },
+  {
+   "id": "el-quinto-elemento-1997-fullscreen-espanol-latino-dvd-rip",
+   "titulo": "El Quinto Elemento",
+   "anyo": 1997,
+   "idioma": "es-419",
+   "origen": "VHS",
+   "genero": "Acción",
+   "caratula": null
+  },
+  {
+   "id": "el-regreso-de-los-muertos-viviente-videoclub-1985-60fps-3000kps",
+   "titulo": "El Regreso De Los Muertos Viviente",
+   "anyo": 1985,
+   "idioma": "es",
+   "origen": "VHS de videoclub",
+   "genero": "Terror",
+   "caratula": null
+  },
+  {
+   "id": "el-resplandor-venta-1980-25fps-3000kps",
+   "titulo": "El Resplandor",
+   "anyo": 1980,
+   "idioma": "es",
+   "origen": "VHS de venta",
+   "genero": "Terror",
+   "caratula": null
+  },
+  {
+   "id": "el-resplandor-1980-espanol-latino-dvd-fullscreen",
+   "titulo": "El Resplandor",
+   "anyo": 1980,
+   "idioma": "es-419",
+   "origen": "VHS",
+   "genero": "Terror",
+   "caratula": null
+  },
+  {
+   "id": "el-salvaje-rio-1994-fullscreen-espanol-latino-vhs-rip",
+   "titulo": "El Salvaje Rio",
+   "anyo": 1994,
+   "idioma": "es-419",
+   "origen": "VHS",
+   "genero": "Acción",
+   "caratula": null
+  },
+  {
+   "id": "el-secreto-de-joey-1985",
+   "titulo": "El secreto de Joey",
+   "anyo": 1985,
+   "idioma": "es",
+   "origen": "VHS",
+   "genero": "Aventuras",
+   "caratula": null
+  },
+  {
+   "id": "el-senor-de-las-bestias-videoclub-1982-25fps-2500kps",
+   "titulo": "El Señor De Las Bestias",
+   "anyo": 1982,
+   "idioma": "es",
+   "origen": "VHS de videoclub",
+   "genero": "Terror",
+   "caratula": null
+  },
+  {
+   "id": "el-silencio-de-los-inocentes-1991-espanol-latino-dvd-fullscreen",
+   "titulo": "El Silencio De Los Inocentes",
+   "anyo": 1991,
+   "idioma": "es-419",
+   "origen": "VHS",
+   "genero": "Terror",
+   "caratula": null
+  },
+  {
+   "id": "el-terror-llama-a-su-puerta",
+   "titulo": "El Terror Llama A Su Puerta",
+   "anyo": 1986,
+   "idioma": "es",
+   "origen": "VHS",
+   "genero": "Terror",
+   "caratula": null
+  },
+  {
+   "id": "el-ultimo-gran-heroe-1993-fullscreen-espanol-latino-dvd-rip",
+   "titulo": "El Ultimo Gran Héroe",
+   "anyo": 1993,
+   "idioma": "es-419",
+   "origen": "VHS",
+   "genero": "Acción",
+   "caratula": null
+  },
+  {
+   "id": "el-vengador-del-futuro-1990-fullscreen-espanol-latino-dvd-rip",
+   "titulo": "El Vengador Del Futuro",
+   "anyo": 1990,
+   "idioma": "es-419",
+   "origen": "VHS",
+   "genero": "Ciencia ficción",
+   "caratula": null
+  },
+  {
+   "id": "el-ultimo-boy-scout-1991-fullscreen-espanol-latino-vhs-rip",
+   "titulo": "El Último Boy Scout",
+   "anyo": 1991,
+   "idioma": "es-419",
+   "origen": "VHS",
+   "genero": "Acción",
+   "caratula": null
+  },
+  {
+   "id": "en-compania-de-lobos-videoclub-1984-25fps-2500kps",
+   "titulo": "En Compañia De Lobos",
+   "anyo": 1984,
+   "idioma": "es",
+   "origen": "VHS de videoclub",
+   "genero": "Terror",
+   "caratula": null
+  },
+  {
+   "id": "en-la-boca-del-miedo-videoclub-1994-25fps-3500kps",
+   "titulo": "En La Boca Del Miedo",
+   "anyo": 1994,
+   "idioma": "es",
+   "origen": "VHS de videoclub",
+   "genero": "Terror",
+   "caratula": null
+  },
+  {
+   "id": "erase-una-vez-en-america-1984-fullscreen-espanol-latino-vhs-rip",
+   "titulo": "Erase Una Vez En America",
+   "anyo": 1984,
+   "idioma": "es-419",
+   "origen": "VHS",
+   "genero": "Drama y suspense",
+   "caratula": null
+  },
+  {
+   "id": "escape-de-nueva-york-1981-fullscreen-espanol-latino-dvd-rip",
+   "titulo": "Escape De Nueva York",
+   "anyo": 1981,
+   "idioma": "es-419",
+   "origen": "VHS",
+   "genero": "Acción",
+   "caratula": null
+  },
+  {
+   "id": "esta-casa-es-una-ruina-tve-1-1990",
+   "titulo": "Esta Casa Es Una Ruina",
+   "anyo": 1990,
+   "idioma": "es",
+   "origen": "Emisión TVE1",
+   "genero": "Comedia",
+   "caratula": null
+  },
+  {
+   "id": "et-el-extraterrestre-tve-1-21-12-1991-sabado-cine",
+   "titulo": "ET El Extraterrestre",
+   "anyo": 1991,
+   "idioma": "es",
+   "origen": "Emisión TVE 1",
+   "genero": "Ciencia ficción",
+   "caratula": null
+  },
+  {
+   "id": "exploradores.-1985.-spanish-720p",
+   "titulo": "Exploradores",
+   "anyo": 1985,
+   "idioma": "es",
+   "origen": "VHS",
+   "genero": "Aventuras",
+   "caratula": null
+  },
+  {
+   "id": "festival-de-los-robots-super-magnetron-1977",
+   "titulo": "Festival De Los Robots Super Magnetron",
+   "anyo": 1977,
+   "idioma": "es",
+   "origen": "VHS",
+   "genero": "Ciencia ficción",
+   "caratula": null
+  },
+  {
+   "id": "filadelfia-1993-fullscreen-espanol-latino-tv-rip",
+   "titulo": "Filadelfia",
+   "anyo": 1993,
+   "idioma": "es-419",
+   "origen": "VHS",
+   "genero": "Drama y suspense",
+   "caratula": null
+  },
+  {
+   "id": "final-reprisal",
+   "titulo": "Final Reprisal",
+   "anyo": 1988,
+   "idioma": "es",
+   "origen": "VHS",
+   "genero": "Acción",
+   "caratula": null
+  },
+  {
+   "id": "freejack-sin-identidad",
+   "titulo": "Freejack Sin Identidad",
+   "anyo": 1995,
+   "idioma": "es",
+   "origen": "VHS",
+   "genero": "Ciencia ficción",
+   "caratula": null
+  },
+  {
+   "id": "funland_202310",
+   "titulo": "Funland",
+   "anyo": 1987,
+   "idioma": "es",
+   "origen": "VHS",
+   "genero": "Comedia",
+   "caratula": null
+  },
+  {
+   "id": "furia-de-venganza-1992-fullscreen-espanol-latino-dvd-rip",
+   "titulo": "Furia De Venganza",
+   "anyo": 1992,
+   "idioma": "es-419",
+   "origen": "VHS",
+   "genero": "Acción",
+   "caratula": null
+  },
+  {
+   "id": "furia-oriental-tv-3-catalan",
+   "titulo": "Furia Oriental",
+   "anyo": 1972,
+   "idioma": "ca",
+   "origen": "Emisión TV3",
+   "genero": "Acción",
+   "caratula": null
+  },
+  {
+   "id": "furia-salvaje-1991-espanol-latino-4x-3",
+   "titulo": "Furia Salvaje",
+   "anyo": 1991,
+   "idioma": "es-419",
+   "origen": "VHS",
+   "genero": "Acción",
+   "caratula": null
+  },
+  {
+   "id": "gattaca-experimento-genetico-1997-espanol-latino-vhs-rip-fullscreen",
+   "titulo": "Gattaca Experimento Genetico",
+   "anyo": 1997,
+   "idioma": "es-419",
+   "origen": "VHS",
+   "genero": "Acción",
+   "caratula": null
+  },
+  {
+   "id": "gladiadores-del-espacio-1982",
+   "titulo": "Gladiadores Del Espacio",
+   "anyo": 1982,
+   "idioma": "es",
+   "origen": "VHS",
+   "genero": "Ciencia ficción",
+   "caratula": null
+  },
+  {
+   "id": "grand-prix-1978",
+   "titulo": "Grand Prix",
+   "anyo": 1978,
+   "idioma": "es",
+   "origen": "VHS",
+   "genero": "Animación",
+   "caratula": null
+  },
+  {
+   "id": "habia-una-vez-un-circo-1972",
+   "titulo": "Habia Una Vez Un Circo",
+   "anyo": 1972,
+   "idioma": "es",
+   "origen": "VHS",
+   "genero": "Aventuras",
+   "caratula": null
+  },
+  {
+   "id": "halloween-7-h-20-veinte-anos-despues-1998-espanol-latino-vhs-rip-fullscreen",
+   "titulo": "Halloween 7 H 20 Veinte Años Despues",
+   "anyo": 1998,
+   "idioma": "es-419",
+   "origen": "VHS",
+   "genero": "Terror",
+   "caratula": null
+  },
+  {
+   "id": "halloween-iii_202403",
+   "titulo": "Halloween III",
+   "anyo": 1982,
+   "idioma": "es",
+   "origen": "VHS",
+   "genero": "Terror",
+   "caratula": null
+  },
+  {
+   "id": "hard-rock-zombies",
+   "titulo": "Hard Rock Zombies",
+   "anyo": 1985,
+   "idioma": "es",
+   "origen": "VHS",
+   "genero": "Terror",
+   "caratula": null
+  },
+  {
+   "id": "high-school-edicion-videoclub",
+   "titulo": "High School",
+   "anyo": 1987,
+   "idioma": "es",
+   "origen": "VHS de videoclub",
+   "genero": "Comedia",
+   "caratula": null
+  },
+  {
+   "id": "house-ii",
+   "titulo": "House II",
+   "anyo": 1987,
+   "idioma": "es",
+   "origen": "VHS",
+   "genero": "Terror",
+   "caratula": null
+  },
+  {
+   "id": "house-iii",
+   "titulo": "House III",
+   "anyo": 1989,
+   "idioma": "es",
+   "origen": "VHS",
+   "genero": "Terror",
+   "caratula": null
+  },
+  {
+   "id": "howard-un-nuevo-heroe",
+   "titulo": "Howard, un nuevo héroe",
+   "anyo": 1986,
+   "idioma": "es",
+   "origen": "VHS",
+   "genero": "Comedia",
+   "caratula": null
+  },
+  {
+   "id": "indiana-jones-y-el-templo-maldito-tv-3",
+   "titulo": "Indiana Jones Y El Templo Maldito",
+   "anyo": 1984,
+   "idioma": "ca",
+   "origen": "Emisión TV3",
+   "genero": "Aventuras",
+   "caratula": null
+  },
+  {
+   "id": "inferno-videoclub-1980-60fps-3000kps",
+   "titulo": "Inferno",
+   "anyo": 1980,
+   "idioma": "es",
+   "origen": "VHS de videoclub",
+   "genero": "Terror",
+   "caratula": null
+  },
+  {
+   "id": "it.-eso.-1990.-dvdrip-audio-vhs.-castellano.-doblaje.-1994.-exploradoresp-2p",
+   "titulo": "It (Eso)",
+   "anyo": 1990,
+   "idioma": "es",
+   "origen": "Emisión TVE",
+   "genero": "Terror",
+   "caratula": null
+  },
+  {
+   "id": "killing-cars-videoclub",
+   "titulo": "Killing Cars",
+   "anyo": 1986,
+   "idioma": "es",
+   "origen": "VHS de videoclub",
+   "genero": "Terror",
+   "caratula": null
+  },
+  {
+   "id": "krull_202402",
+   "titulo": "Krull",
+   "anyo": 1983,
+   "idioma": "es",
+   "origen": "VHS",
+   "genero": "Aventuras",
+   "caratula": null
+  },
+  {
+   "id": "la-balada-del-pistolero-1995-espanol-latino-vhs-rip-fullscreen",
+   "titulo": "La Balada Del Pistolero",
+   "anyo": 1995,
+   "idioma": "es-419",
+   "origen": "VHS",
+   "genero": "Acción",
+   "caratula": null
+  },
+  {
+   "id": "la-bruja-novata-videoclub-1971-50fps-2500kps",
+   "titulo": "La Bruja Novata",
+   "anyo": 1971,
+   "idioma": "es",
+   "origen": "VHS de videoclub",
+   "genero": "Animación",
+   "caratula": null
+  },
+  {
+   "id": "la-cenincienta-edi-venta-publico",
+   "titulo": "La Cenicienta",
+   "anyo": 1950,
+   "idioma": "es",
+   "origen": "VHS de venta",
+   "genero": "Animación",
+   "caratula": null
+  },
+  {
+   "id": "la-colonia-1997-espanol-latino-dvd-fullscreen",
+   "titulo": "La Colonia",
+   "anyo": 1997,
+   "idioma": "es-419",
+   "origen": "VHS",
+   "genero": "Acción",
+   "caratula": null
+  },
+  {
+   "id": "la-cuspide-edicion-videoclub-1",
+   "titulo": "La Cuspide",
+   "anyo": 1982,
+   "idioma": "es",
+   "origen": "VHS de videoclub",
+   "genero": "Acción",
+   "caratula": null
+  },
+  {
+   "id": "la-divertida-noche-de-los-muertos-vivientes",
+   "titulo": "La Divertida Noche De Los Muertos Vivientes",
+   "anyo": 1988,
+   "idioma": "es",
+   "origen": "VHS",
+   "genero": "Terror",
+   "caratula": null
+  },
+  {
+   "id": "la-emboscada-1999-fullscreen-espanol-latino-vhs-tv-rip-canal-rcn-2002",
+   "titulo": "La Emboscada",
+   "anyo": 1999,
+   "idioma": "es-419",
+   "origen": "VHS",
+   "genero": "Acción",
+   "caratula": null
+  },
+  {
+   "id": "la-flauta-dels-sis-barrufets-dvdremasteritzat-vhs-ac-3",
+   "titulo": "La Flauta Dels Sis Barrufets",
+   "anyo": 1976,
+   "idioma": "es",
+   "origen": "VHS",
+   "genero": "Aventuras",
+   "caratula": null
+  },
+  {
+   "id": "la-furia-de-oriente-edicion-desconocida",
+   "titulo": "La Furia De Oriente",
+   "anyo": 1978,
+   "idioma": "es",
+   "origen": "VHS",
+   "genero": "Acción",
+   "caratula": null
+  },
+  {
+   "id": "la-historia-interminable-tele-5",
+   "titulo": "La Historia Interminable",
+   "anyo": 1992,
+   "idioma": "es",
+   "origen": "Emisión Tele 5",
+   "genero": "Aventuras",
+   "caratula": null
+  },
+  {
+   "id": "la-leyenda-del-jinete-sin-cabeza-1999-fullscreen-espanol-latino-tv-rip",
+   "titulo": "La Leyenda Del Jinete Sin Cabeza",
+   "anyo": 1999,
+   "idioma": "es-419",
+   "origen": "VHS",
+   "genero": "Acción",
+   "caratula": null
+  },
+  {
+   "id": "la-matanza-de-texas-edi-manga-video",
+   "titulo": "La Matanza De Texas ( Edi Manga Video)",
+   "anyo": 1974,
+   "idioma": "es",
+   "origen": "VHS",
+   "genero": "Terror",
+   "caratula": null
+  },
+  {
+   "id": "la-matanza-de-texas-noche-de-lobos",
+   "titulo": "La Matanza De Texas ( Noche De Lobos)",
+   "anyo": null,
+   "idioma": "es",
+   "origen": "VHS",
+   "genero": "Terror",
+   "caratula": null
+  },
+  {
+   "id": "la-mosca-1-1986-espanol-latino-vhs-rip-fullscreen",
+   "titulo": "La Mosca",
+   "anyo": 1986,
+   "idioma": "es-419",
+   "origen": "VHS",
+   "genero": "Terror",
+   "caratula": null
+  },
+  {
+   "id": "la-muerte-de-un-soldado-videoclub",
+   "titulo": "La Muerte De Un Soldado",
+   "anyo": 1986,
+   "idioma": "es",
+   "origen": "VHS de videoclub",
+   "genero": "Acción",
+   "caratula": null
+  },
+  {
+   "id": "la-mascara-del-zorro-1998-espanol-latino-vhs-rip-fullscreen",
+   "titulo": "La Máscara Del Zorro",
+   "anyo": 1998,
+   "idioma": "es-419",
+   "origen": "VHS",
+   "genero": "Acción",
+   "caratula": null
+  },
+  {
+   "id": "la-noche-de-los-muertos-vivientes-videoclub-1990-25fps-2500kps",
+   "titulo": "La Noche De Los Muertos Vivientes",
+   "anyo": 1990,
+   "idioma": "es",
+   "origen": "VHS de videoclub",
+   "genero": "Terror",
+   "caratula": null
+  },
+  {
+   "id": "la-noche-de-los-muertos-vivientes-tv-3",
+   "titulo": "La Noche De Los Muertos Vivientes",
+   "anyo": 1968,
+   "idioma": "ca",
+   "origen": "Emisión TV3",
+   "genero": "Terror",
+   "caratula": null
+  },
+  {
+   "id": "la-pasion-fatal-del-dr-mabuse-edicion-venta-al-publico-divisa-coleecion",
+   "titulo": "La Pasion Fatal Del Dr Mabuse",
+   "anyo": null,
+   "idioma": "es",
+   "origen": "VHS de venta",
+   "genero": "Drama y suspense",
+   "caratula": null
+  },
+  {
+   "id": "la-posesion-videoclub-1981-25fps-3000kps",
+   "titulo": "La Posesion",
+   "anyo": 1981,
+   "idioma": "es",
+   "origen": "VHS de videoclub",
+   "genero": "Terror",
+   "caratula": null
+  },
+  {
+   "id": "lambada-el-baile-prohibido-videoclub-1990-50fps-2500kps",
+   "titulo": "Lambada El Baile Prohibido",
+   "anyo": 1990,
+   "idioma": "es",
+   "origen": "VHS de videoclub",
+   "genero": "Drama y suspense",
+   "caratula": null
+  },
+  {
+   "id": "lancelot-el-primer-caballero-1995-espanol-latino-4x-3",
+   "titulo": "Lancelot El Primer Caballero",
+   "anyo": 1995,
+   "idioma": "es-419",
+   "origen": "VHS",
+   "genero": "Aventuras",
+   "caratula": null
+  },
+  {
+   "id": "las-doce-pruebas-de-asterix",
+   "titulo": "Las Doce Pruebas De Asterix",
+   "anyo": 1976,
+   "idioma": "es",
+   "origen": "VHS",
+   "genero": "Animación",
+   "caratula": null
+  },
+  {
+   "id": "las-pasadillas-de-freddy",
+   "titulo": "Las Pasadillas De Freddy",
+   "anyo": 1988,
+   "idioma": "es",
+   "origen": "VHS",
+   "genero": "Terror",
+   "caratula": null
+  },
+  {
+   "id": "legionario-1998-espanol-latino-dvd-fullscreen",
+   "titulo": "Legionario",
+   "anyo": 1998,
+   "idioma": "es-419",
+   "origen": "VHS",
+   "genero": "Acción",
+   "caratula": null
+  },
+  {
+   "id": "liberen-a-willy-1993-espanol-latino-vhs-rip-fullscreen",
+   "titulo": "Liberen A Willy",
+   "anyo": 1993,
+   "idioma": "es-419",
+   "origen": "VHS",
+   "genero": "Aventuras",
+   "caratula": null
+  },
+  {
+   "id": "loco-por-mary-1998-espanol-latino-vhs-rip-fullscreen",
+   "titulo": "Loco Por Mary",
+   "anyo": 1998,
+   "idioma": "es-419",
+   "origen": "VHS",
+   "genero": "Comedia",
+   "caratula": null
+  },
+  {
+   "id": "lonesome-dove-la-gran-aventura-parte-1-videoclub-1989-60fps-2500kps",
+   "titulo": "Lonesome Dove La Gran Aventura Parte",
+   "anyo": 1989,
+   "idioma": "es",
+   "origen": "VHS de videoclub",
+   "genero": "Western",
+   "caratula": null
+  },
+  {
+   "id": "lonesome-dove-la-gran-aventura-parte-2-videoclub-1989-60fps-3000kps",
+   "titulo": "Lonesome Dove La Gran Aventura Parte 2",
+   "anyo": 1989,
+   "idioma": "es",
+   "origen": "VHS de videoclub",
+   "genero": "Aventuras",
+   "caratula": null
+  },
+  {
+   "id": "los-albondigas-iii",
+   "titulo": "Los Albondigas III",
+   "anyo": 1987,
+   "idioma": "es",
+   "origen": "VHS",
+   "genero": "Comedia",
+   "caratula": null
+  },
+  {
+   "id": "los-cazafantasma-videoclub",
+   "titulo": "Los Cazafantasmas",
+   "anyo": 1984,
+   "idioma": "es",
+   "origen": "VHS de videoclub",
+   "genero": "Comedia",
+   "caratula": null
+  },
+  {
+   "id": "los-cazafantasmas-tve-1-sin-anuncios",
+   "titulo": "Los Cazafantasmas",
+   "anyo": 1984,
+   "idioma": "es",
+   "origen": "Emisión TVE1",
+   "genero": "Comedia",
+   "caratula": null
+  },
+  {
+   "id": "los-cazafantasmas-1-1984-espanol-latino-vhs-rip-fullscreen",
+   "titulo": "Los Cazafantasmas",
+   "anyo": 1984,
+   "idioma": "es-419",
+   "origen": "VHS",
+   "genero": "Terror",
+   "caratula": null
+  },
+  {
+   "id": "los-companeros-del-diablo-videoclub-1970-60fps-3000kps",
+   "titulo": "Los Compañeros Del Diablo",
+   "anyo": 1970,
+   "idioma": "es",
+   "origen": "VHS de videoclub",
+   "genero": "Acción",
+   "caratula": null
+  },
+  {
+   "id": "los-gemelos-golpean-dos-veces-tve-1-17-agosto-1993",
+   "titulo": "Los Gemelos Golpean Dos Veces",
+   "anyo": 1993,
+   "idioma": "es",
+   "origen": "Emisión TVE 1",
+   "genero": "Acción",
+   "caratula": null
+  },
+  {
+   "id": "los-modernos-edicion-videoclub",
+   "titulo": "Los Modernos",
+   "anyo": 1988,
+   "idioma": "es",
+   "origen": "VHS de videoclub",
+   "genero": "Comedia",
+   "caratula": null
+  },
+  {
+   "id": "los-tres-dragones-edicion-videoclub",
+   "titulo": "Los Tres Dragones",
+   "anyo": 1988,
+   "idioma": "es",
+   "origen": "VHS de videoclub",
+   "genero": "Acción",
+   "caratula": null
+  },
+  {
+   "id": "los-tres-mosqueteros-del-espacio-1979",
+   "titulo": "Los Tres Mosqueteros Del Espacio",
+   "anyo": 1979,
+   "idioma": "es",
+   "origen": "VHS",
+   "genero": "Ciencia ficción",
+   "caratula": null
+  },
+  {
+   "id": "los-viajes-de-gulliver-sony-wonder",
+   "titulo": "Los Viajes De Gulliver ( Sony Wonder)",
+   "anyo": 1995,
+   "idioma": "es",
+   "origen": "VHS",
+   "genero": "Animación",
+   "caratula": null
+  },
+  {
+   "id": "mad-max-1-1979-fullscreen-espanol-latino-dvd-rip",
+   "titulo": "Mad Max",
+   "anyo": 1979,
+   "idioma": "es-419",
+   "origen": "VHS",
+   "genero": "Acción",
+   "caratula": null
+  },
+  {
+   "id": "matrix-1999-espanol-latino-4x-3",
+   "titulo": "Matrix",
+   "anyo": 1999,
+   "idioma": "es-419",
+   "origen": "VHS",
+   "genero": "Ciencia ficción",
+   "caratula": null
+  },
+  {
+   "id": "maxima-velocidad-2-1997-fullscreen-espanol-latino-tv-rip",
+   "titulo": "Maxima Velocidad 2",
+   "anyo": 1997,
+   "idioma": "es-419",
+   "origen": "VHS",
+   "genero": "Acción",
+   "caratula": null
+  },
+  {
+   "id": "medidas-desesperadas-1998-fullscreen-espanol-latino-vhs-rip-doblaje-summit",
+   "titulo": "Medidas Desesperadas",
+   "anyo": 1998,
+   "idioma": "es-419",
+   "origen": "VHS",
+   "genero": "Acción",
+   "caratula": null
+  },
+  {
+   "id": "mejor...-imposible-1997-espanol-latino-tv-rip-fullscreen",
+   "titulo": "Mejor... Imposible",
+   "anyo": 1997,
+   "idioma": "es-419",
+   "origen": "VHS",
+   "genero": "Comedia",
+   "caratula": null
+  },
+  {
+   "id": "mi-fiel-amigo-una-aventura-inolvidable-1995-espanol-latino-dvd-fullscreen",
+   "titulo": "Mi Fiel Amigo Una Aventura Inolvidable",
+   "anyo": 1995,
+   "idioma": "es-419",
+   "origen": "VHS",
+   "genero": "Aventuras",
+   "caratula": null
+  },
+  {
+   "id": "mi-pobre-angelito-1990-espanol-latino-ld-rip-fullscreen",
+   "titulo": "Mi Pobre Angelito",
+   "anyo": 1990,
+   "idioma": "es-419",
+   "origen": "VHS",
+   "genero": "Comedia",
+   "caratula": null
+  },
+  {
+   "id": "milagros-inesperados-1999-espanol-latino-vhs-rip-fullscreen",
+   "titulo": "Milagros Inesperados",
+   "anyo": 1999,
+   "idioma": "es-419",
+   "origen": "VHS",
+   "genero": "Drama y suspense",
+   "caratula": null
+  },
+  {
+   "id": "mis-otros-yo-1996-fullscreen-espanol-latino-vhs-rip",
+   "titulo": "Mis Otros Yo",
+   "anyo": 1996,
+   "idioma": "es-419",
+   "origen": "VHS",
+   "genero": "Comedia",
+   "caratula": null
+  },
+  {
+   "id": "momento-critico-1996-espanol-latino-vhs-rip-fullscreen",
+   "titulo": "Momento Critico",
+   "anyo": 1996,
+   "idioma": "es-419",
+   "origen": "VHS",
+   "genero": "Acción",
+   "caratula": null
+  },
+  {
+   "id": "momento-critico-1996-espanol-latino-dvd-fullscreen",
+   "titulo": "Momento Crítico",
+   "anyo": 1996,
+   "idioma": "es-419",
+   "origen": "VHS",
+   "genero": "Acción",
+   "caratula": null
+  },
+  {
+   "id": "el-armario-del-tiempo-tve-1",
+   "titulo": "Mortadelo y Filemón - El Armario Del Tiempo",
+   "anyo": 1971,
+   "idioma": "es",
+   "origen": "Emisión TVE 1",
+   "genero": "Aventuras",
+   "caratula": null
+  },
+  {
+   "id": "muertos-y-enterrados-videoclub-1981-25fps-2500kps",
+   "titulo": "Muertos Y Enterrados",
+   "anyo": 1981,
+   "idioma": "es",
+   "origen": "VHS de videoclub",
+   "genero": "Terror",
+   "caratula": null
+  },
+  {
+   "id": "mas-alla-de-los-suenos-1998-fullscreen-espanol-latino-vhs-rip",
+   "titulo": "Más Allá De Los Sueños",
+   "anyo": 1998,
+   "idioma": "es-419",
+   "origen": "VHS",
+   "genero": "Drama y suspense",
+   "caratula": null
+  },
+  {
+   "id": "nicky-la-aprendiz-de-bruja_202308",
+   "titulo": "Nicky La Aprendiz De Bruja",
+   "anyo": 1989,
+   "idioma": "es",
+   "origen": "VHS",
+   "genero": "Aventuras",
+   "caratula": null
+  },
+  {
+   "id": "noche-de-miedo-2",
+   "titulo": "Noche De Miedo 2",
+   "anyo": 1988,
+   "idioma": "es",
+   "origen": "VHS",
+   "genero": "Terror",
+   "caratula": null
+  },
+  {
+   "id": "office-space-mike-judge-1999",
+   "titulo": "Office Space",
+   "anyo": 1999,
+   "idioma": "es",
+   "origen": "VHS",
+   "genero": "Comedia",
+   "caratula": null
+  },
+  {
+   "id": "pacto-de-sangre-antena-3",
+   "titulo": "Pacto De Sangre",
+   "anyo": 1988,
+   "idioma": "es",
+   "origen": "Emisión Antena 3",
+   "genero": "Terror",
+   "caratula": null
+  },
+  {
+   "id": "pandemonium-la-capital-del-infierno",
+   "titulo": "Pandemonium, La Capital Del Infierno VHS",
+   "anyo": 1997,
+   "idioma": "es",
+   "origen": "VHS",
+   "genero": "Drama y suspense",
+   "caratula": null
+  },
+  {
+   "id": "papa-por-siempre-1993-espanol-latino-dvd-fullscreen",
+   "titulo": "Papa Por Siempre",
+   "anyo": 1993,
+   "idioma": "es-419",
+   "origen": "VHS",
+   "genero": "Comedia",
+   "caratula": null
+  },
+  {
+   "id": "payasos-asesinos-del-espacio-exterior",
+   "titulo": "Payasos Asesinos Del Espacio Exterior",
+   "anyo": 1988,
+   "idioma": "es",
+   "origen": "VHS",
+   "genero": "Comedia",
+   "caratula": null
+  },
+  {
+   "id": "peligro-inminente-1994-fullscreen-espanol-latino-vhs-rip",
+   "titulo": "Peligro Inminente",
+   "anyo": 1994,
+   "idioma": "es-419",
+   "origen": "VHS",
+   "genero": "Acción",
+   "caratula": null
+  },
+  {
+   "id": "pesadilla-en-elm-street_202402",
+   "titulo": "Pesadilla En Elm Street",
+   "anyo": 1984,
+   "idioma": "es",
+   "origen": "VHS",
+   "genero": "Terror",
+   "caratula": null
+  },
+  {
+   "id": "pesadilla-en-elm-street-2_202402",
+   "titulo": "Pesadilla En Elm Street 2",
+   "anyo": 1985,
+   "idioma": "es",
+   "origen": "VHS",
+   "genero": "Terror",
+   "caratula": null
+  },
+  {
+   "id": "pesadilla-en-elm-street-3",
+   "titulo": "Pesadilla En Elm Street 3",
+   "anyo": 1987,
+   "idioma": "es",
+   "origen": "VHS",
+   "genero": "Terror",
+   "caratula": null
+  },
+  {
+   "id": "pesadilla-en-elm-street-4",
+   "titulo": "Pesadilla En Elm Street 4",
+   "anyo": 1988,
+   "idioma": "es",
+   "origen": "VHS",
+   "genero": "Terror",
+   "caratula": null
+  },
+  {
+   "id": "pesadilla-en-la-calle-del-infierno-2-la-revancha-de-freddy-1985-espanol-latino-dvd-fullscreen",
+   "titulo": "Pesadilla En La Calle Del Infierno 2 La Revancha De Freddy",
+   "anyo": 1985,
+   "idioma": "es-419",
+   "origen": "VHS",
+   "genero": "Terror",
+   "caratula": null
+  },
+  {
+   "id": "pesadilla-en-la-calle-del-infierno-3-el-amo-de-los-suenos-1987-fullscreen-espanol-latino-dvd-rip",
+   "titulo": "Pesadilla En La Calle Del Infierno 3: El Amo De Los Sueños",
+   "anyo": 1987,
+   "idioma": "es-419",
+   "origen": "VHS",
+   "genero": "Terror",
+   "caratula": null
+  },
+  {
+   "id": "pesadilla-en-la-calle-del-infierno-4-el-amo-de-los-suenos-1988-espanol-latino-dvd-fullscreen",
+   "titulo": "Pesadilla En La Calle Del Infierno 4 El Amo De Los Sueños",
+   "anyo": 1988,
+   "idioma": "es-419",
+   "origen": "VHS",
+   "genero": "Terror",
+   "caratula": null
+  },
+  {
+   "id": "pesadilla-en-la-calle-del-infierno-5-el-nino-de-los-suenos-1989-espanol-latino-dvd-fullscreen",
+   "titulo": "Pesadilla En La Calle Del Infierno 5 El Niño De Los Sueños",
+   "anyo": 1989,
+   "idioma": "es-419",
+   "origen": "VHS",
+   "genero": "Terror",
+   "caratula": null
+  },
+  {
+   "id": "Phantasma",
+   "titulo": "Phantasma",
+   "anyo": 1979,
+   "idioma": "es",
+   "origen": "VHS",
+   "genero": "Terror",
+   "caratula": null
+  },
+  {
+   "id": "pirana_202404",
+   "titulo": "Piraña",
+   "anyo": 1978,
+   "idioma": "es",
+   "origen": "VHS",
+   "genero": "Terror",
+   "caratula": null
+  },
+  {
+   "id": "pocahontas-golden-films",
+   "titulo": "Pocahontas ( Golden Films)",
+   "anyo": 1995,
+   "idioma": "es",
+   "origen": "VHS",
+   "genero": "Animación",
+   "caratula": null
+  },
+  {
+   "id": "posesion-infernal-de-video-a-video-edicion-videoclub-distribuidora",
+   "titulo": "Posesion Infernal",
+   "anyo": 1981,
+   "idioma": "es",
+   "origen": "VHS de videoclub",
+   "genero": "Terror",
+   "caratula": null
+  },
+  {
+   "id": "poseidos-1998-fullscreen-espanol-latino-dvd-rip",
+   "titulo": "Poseídos",
+   "anyo": 1998,
+   "idioma": "es-419",
+   "origen": "VHS",
+   "genero": "Terror",
+   "caratula": null
+  },
+  {
+   "id": "prom-night-ii-hello-mary-lou",
+   "titulo": "Prom Night II Hello Mary Lou",
+   "anyo": 1987,
+   "idioma": "es",
+   "origen": "VHS",
+   "genero": "Terror",
+   "caratula": null
+  },
+  {
+   "id": "querida-encogi-a-los-ninos-1989-espanol-latino-dvd-fullscreen",
+   "titulo": "Querida, Encogí A Los Niños",
+   "anyo": 1989,
+   "idioma": "es-419",
+   "origen": "VHS",
+   "genero": "Ciencia ficción",
+   "caratula": null
+  },
+  {
+   "id": "quien-engano-a-roger-rabbit",
+   "titulo": "Quien Engaño A Roger Rabbit",
+   "anyo": 1988,
+   "idioma": "es",
+   "origen": "VHS",
+   "genero": "Comedia",
+   "caratula": null
+  },
+  {
+   "id": "ransom-el-rescate-1996-espanol-latino-vhs-rip-fullscreen",
+   "titulo": "Ransom El Rescate",
+   "anyo": 1996,
+   "idioma": "es-419",
+   "origen": "VHS",
+   "genero": "Acción",
+   "caratula": null
+  },
+  {
+   "id": "reclutas-con-trampa",
+   "titulo": "Reclutas Con Trampa",
+   "anyo": 1969,
+   "idioma": "es",
+   "origen": "VHS",
+   "genero": "Comedia",
+   "caratula": null
+  },
+  {
+   "id": "regreso-al-futuro-2-videoclub-1989-25fps-3000-kps",
+   "titulo": "Regreso Al Futuro 2",
+   "anyo": 1989,
+   "idioma": "es",
+   "origen": "VHS de videoclub",
+   "genero": "Ciencia ficción",
+   "caratula": null
+  },
+  {
+   "id": "ricky-ricon-1994-espanol-latino-tv-rip-fullscreen",
+   "titulo": "Ricky Ricon",
+   "anyo": 1994,
+   "idioma": "es-419",
+   "origen": "VHS",
+   "genero": "Comedia",
+   "caratula": null
+  },
+  {
+   "id": "robocop-tele-5",
+   "titulo": "Robocop",
+   "anyo": 1993,
+   "idioma": "es",
+   "origen": "Emisión Tele 5",
+   "genero": "Acción",
+   "caratula": null
+  },
+  {
+   "id": "robot-king-the-cosmos-conqueror-1981",
+   "titulo": "Robot King - El conquistador del cosmos",
+   "anyo": 1981,
+   "idioma": "es",
+   "origen": "VHS",
+   "genero": "Ciencia ficción",
+   "caratula": null
+  },
+  {
+   "id": "rocketter-videoclub-1991-25fps-2500kps",
+   "titulo": "Rocketter",
+   "anyo": 1991,
+   "idioma": "es",
+   "origen": "VHS de videoclub",
+   "genero": "Aventuras",
+   "caratula": null
+  },
+  {
+   "id": "ronin-1998-espanol-latino-tv-rip-fullscreen",
+   "titulo": "Ronin",
+   "anyo": 1998,
+   "idioma": "es-419",
+   "origen": "VHS",
+   "genero": "Acción",
+   "caratula": null
+  },
+  {
+   "id": "youtube-78x2CT-iye8",
+   "titulo": "Rosencrantz y Guildenstern han muerto (castellano) Tom Stoppard, 1990",
+   "anyo": 1990,
+   "idioma": "es",
+   "origen": "VHS",
+   "genero": "Comedia",
+   "caratula": null
+  },
+  {
+   "id": "santa-claus-la-pelicula-1985-espanol-latino-fullscreen-and-widescreen-redoblaje",
+   "titulo": "Santa Claus La Pelicula",
+   "anyo": 1985,
+   "idioma": "es-419",
+   "origen": "VHS",
+   "genero": "Aventuras",
+   "caratula": null
+  },
+  {
+   "id": "santa-clausula-1994-espanol-latino-vhs-rip-fullscreen",
+   "titulo": "Santa Cláusula",
+   "anyo": 1994,
+   "idioma": "es-419",
+   "origen": "VHS",
+   "genero": "Comedia",
+   "caratula": null
+  },
+  {
+   "id": "scooby-doo-y-la-escuela-de-fantasmas-1988",
+   "titulo": "Scooby Doo Y La Escuela De Fantasmas",
+   "anyo": 1988,
+   "idioma": "es",
+   "origen": "VHS",
+   "genero": "Terror",
+   "caratula": null
+  },
+  {
+   "id": "serendipity-la-pequena-dragon-vhs-rip",
+   "titulo": "Serendipity La Pequeña Dragón",
+   "anyo": 1997,
+   "idioma": "es",
+   "origen": "VHS",
+   "genero": "Animación",
+   "caratula": null
+  },
+  {
+   "id": "shakespeare-apasionado-1998-fullscreen-espanol-latino-vhs-rip",
+   "titulo": "Shakespeare Apasionado",
+   "anyo": 1998,
+   "idioma": "es-419",
+   "origen": "VHS",
+   "genero": "Drama y suspense",
+   "caratula": null
+  },
+  {
+   "id": "simbad-el-viaje-fantastico-1997-tve-2",
+   "titulo": "Simbad El Viaje Fantastico",
+   "anyo": 1997,
+   "idioma": "es",
+   "origen": "Emisión TVE 2",
+   "genero": "Aventuras",
+   "caratula": null
+  },
+  {
+   "id": "sorgo-rojo",
+   "titulo": "Sorgo Rojo",
+   "anyo": 1988,
+   "idioma": "es",
+   "origen": "VHS",
+   "genero": "Drama y suspense",
+   "caratula": null
+  },
+  {
+   "id": "spider-man-1977-copia-de-vhs-edicion-videoclub-seguramente-sin-anuncios",
+   "titulo": "Spider Man 1977",
+   "anyo": 1977,
+   "idioma": "es",
+   "origen": "VHS de videoclub",
+   "genero": "Aventuras",
+   "caratula": null
+  },
+  {
+   "id": "squad-007-el-secreto-1976",
+   "titulo": "Squad 007 El Secreto",
+   "anyo": 1976,
+   "idioma": "es",
+   "origen": "VHS",
+   "genero": "Animación",
+   "caratula": null
+  },
+  {
+   "id": "street-fighter-ii-the-animated-movie-1994-esp-bdrip",
+   "titulo": "Street Fighter II La pelicula animada",
+   "anyo": 1994,
+   "idioma": "es",
+   "origen": "VHS",
+   "genero": "Aventuras",
+   "caratula": "https://archive.org/download/street-fighter-ii-the-animated-movie-1994-esp-bdrip/81HbN40ZfQL._AC_UF894%2C1000_QL80_.jpg"
+  },
+  {
+   "id": "tarzan-en-manhattan",
+   "titulo": "Tarzan En Manhattan",
+   "anyo": 1989,
+   "idioma": "es",
+   "origen": "VHS",
+   "genero": "Aventuras",
+   "caratula": null
+  },
+  {
+   "id": "terminator_202403",
+   "titulo": "Terminator",
+   "anyo": 1984,
+   "idioma": "es",
+   "origen": "VHS",
+   "genero": "Ciencia ficción",
+   "caratula": null
+  },
+  {
+   "id": "terminator-1-1984-espanol-latino-redoblaje-ldrip-fullscreen",
+   "titulo": "Terminator",
+   "anyo": 1984,
+   "idioma": "es-419",
+   "origen": "VHS",
+   "genero": "Acción",
+   "caratula": null
+  },
+  {
+   "id": "terreno-salvaje-1994-espanol-latino-vhs-tv-rip-fullscreen",
+   "titulo": "Terreno Salvaje",
+   "anyo": 1994,
+   "idioma": "es-419",
+   "origen": "VHS",
+   "genero": "Acción",
+   "caratula": null
+  },
+  {
+   "id": "terrorificamente-muertos",
+   "titulo": "Terrorificamente Muertos",
+   "anyo": 1987,
+   "idioma": "es",
+   "origen": "VHS",
+   "genero": "Terror",
+   "caratula": null
+  },
+  {
+   "id": "american-way-edicion-videoclub",
+   "titulo": "The American Way",
+   "anyo": 1987,
+   "idioma": "es",
+   "origen": "VHS de videoclub",
+   "genero": "Acción",
+   "caratula": null
+  },
+  {
+   "id": "the-blob_202402",
+   "titulo": "The Blob",
+   "anyo": 1988,
+   "idioma": "es",
+   "origen": "VHS",
+   "genero": "Terror",
+   "caratula": null
+  },
+  {
+   "id": "the-infiltrator-john-mackenzie-1995",
+   "titulo": "The Infiltrator ( John Mackenzie, 1995)",
+   "anyo": 1995,
+   "idioma": "es",
+   "origen": "VHS",
+   "genero": "Acción",
+   "caratula": null
+  },
+  {
+   "id": "tonto-y-retonto-1994-fullscreen-espanol-latino-dvd-rip",
+   "titulo": "Tonto Y Retonto",
+   "anyo": 1994,
+   "idioma": "es-419",
+   "origen": "VHS",
+   "genero": "Comedia",
+   "caratula": null
+  },
+  {
+   "id": "tornado-1996-espanol-latino-vhs-rip-fullscreen",
+   "titulo": "Tornado",
+   "anyo": 1996,
+   "idioma": "es-419",
+   "origen": "VHS",
+   "genero": "Acción",
+   "caratula": null
+  },
+  {
+   "id": "tortugas-ninja_202403",
+   "titulo": "Tortugas Ninja",
+   "anyo": 1990,
+   "idioma": "es",
+   "origen": "VHS",
+   "genero": "Acción",
+   "caratula": null
+  },
+  {
+   "id": "trashin-patinar-o-morir",
+   "titulo": "Trashin': patinar o morir",
+   "anyo": 1986,
+   "idioma": "es",
+   "origen": "VHS",
+   "genero": "Acción",
+   "caratula": null
+  },
+  {
+   "id": "tres-reyes-1999-fullscreen-espanol-latino-vhs-rip",
+   "titulo": "Tres Reyes",
+   "anyo": 1999,
+   "idioma": "es-419",
+   "origen": "VHS",
+   "genero": "Acción",
+   "caratula": null
+  },
+  {
+   "id": "tron-videoclub-1982-60fps-3000kps",
+   "titulo": "Tron",
+   "anyo": 1982,
+   "idioma": "es",
+   "origen": "VHS de videoclub",
+   "genero": "Ciencia ficción",
+   "caratula": null
+  },
+  {
+   "id": "un-hombre-entre-sombras-1996-fullscreen-espanol-latino-vhs-rip",
+   "titulo": "Un Hombre Entre Sombras",
+   "anyo": 1996,
+   "idioma": "es-419",
+   "origen": "VHS",
+   "genero": "Acción",
+   "caratula": null
+  },
+  {
+   "id": "un-hombre-lobo-americano-en-londres-videoclub-1982-60fps-3000kps",
+   "titulo": "Un Hombre Lobo Americano En Londres",
+   "anyo": 1982,
+   "idioma": "es",
+   "origen": "VHS de videoclub",
+   "genero": "Terror",
+   "caratula": null
+  },
+  {
+   "id": "un-hombre-y-su-sueno",
+   "titulo": "Un Hombre Y Su Sueño",
+   "anyo": 1988,
+   "idioma": "es",
+   "origen": "VHS",
+   "genero": "Drama y suspense",
+   "caratula": null
+  },
+  {
+   "id": "un-lugar-llamado-nothing-hill-1999-espanol-latino-vhs-rip-fullscreen",
+   "titulo": "Un Lugar Llamado Nothing Hill",
+   "anyo": 1999,
+   "idioma": "es-419",
+   "origen": "VHS",
+   "genero": "Drama y suspense",
+   "caratula": null
+  },
+  {
+   "id": "un-papa-genial-1999-fullscreen-espanol-latino-tv-rip",
+   "titulo": "Un Papa Genial",
+   "anyo": 1999,
+   "idioma": "es-419",
+   "origen": "VHS",
+   "genero": "Comedia",
+   "caratula": null
+  },
+  {
+   "id": "un-parking-muy-especial",
+   "titulo": "Un Parking Muy Especial",
+   "anyo": 1987,
+   "idioma": "es",
+   "origen": "VHS",
+   "genero": "Comedia",
+   "caratula": null
+  },
+  {
+   "id": "caratula-una-mentira_caratula-dvd-full-vhsrip",
+   "titulo": "Una mentira cochina",
+   "anyo": 1987,
+   "idioma": "es",
+   "origen": "VHS",
+   "genero": "Comedia",
+   "caratula": "https://archive.org/download/caratula-una-mentira_caratula-dvd-full-vhsrip/CARATULA_UNA_MENTIRA_COCHINA_VHS.jpg"
+  },
+  {
+   "id": "una-pandilla-alucinante-videoclub-1987-60fps-3000kps",
+   "titulo": "Una Pandilla Alucinante",
+   "anyo": 1987,
+   "idioma": "es",
+   "origen": "VHS de videoclub",
+   "genero": "Terror",
+   "caratula": null
+  },
+  {
+   "id": "veredicto-de-sangre-videoclub-1986-60fps-3000kps",
+   "titulo": "Veredicto De Sangre",
+   "anyo": 1986,
+   "idioma": "es",
+   "origen": "VHS de videoclub",
+   "genero": "Terror",
+   "caratula": null
+  },
+  {
+   "id": "viernes-13_202404",
+   "titulo": "Viernes 13",
+   "anyo": 1980,
+   "idioma": "es",
+   "origen": "VHS",
+   "genero": "Terror",
+   "caratula": null
+  },
+  {
+   "id": "viernes-13-parte-3-venta-1982-25fps-2500kps",
+   "titulo": "Viernes 13 Parte 3",
+   "anyo": 1982,
+   "idioma": "es",
+   "origen": "VHS de venta",
+   "genero": "Terror",
+   "caratula": null
+  },
+  {
+   "id": "viernes-13-terror-en-la-casa-iv-videoclub-25fps-2500kps",
+   "titulo": "Viernes 13 Terror En La Casa IV",
+   "anyo": 1987,
+   "idioma": "es",
+   "origen": "VHS de videoclub",
+   "genero": "Terror",
+   "caratula": null
+  },
+  {
+   "id": "zona-de-impacto-1993-espanol-latino-vhs-rip-fullscreen",
+   "titulo": "Zona De Impacto",
+   "anyo": 1993,
+   "idioma": "es-419",
+   "origen": "VHS",
+   "genero": "Acción",
+   "caratula": null
+  }
+ ],
+ "trailers": [
+  {
+   "id": "PLV6RRVqW1ROmvhav0WT0V-PjeaQTZsuU1",
+   "titulo": "Tráilers en castellano (años 80)",
+   "idioma": "es",
+   "n": 9
+  },
+  {
+   "id": "PLxARvl8pPDO8qW9OFu8o_n5oe5Y5KISNK",
+   "titulo": "Tráilers originales de los 80",
+   "idioma": "en",
+   "n": 366
+  },
+  {
+   "id": "PLxARvl8pPDO-T7QuuQlNUMCadqyXr_OBW",
+   "titulo": "Tráilers originales de los 90",
+   "idioma": "en",
+   "n": 409
+  }
+ ]
+};
