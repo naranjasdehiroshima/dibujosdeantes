@@ -190,7 +190,8 @@ window.CATALOGO = [
         nombre: "Doblatge TV3 (recuperat per una biblioteca municipal)",
         idioma: ["ca"], soporte: "DVD",
         tipo: "archive", ids: ["tintin_catala"]
-      }
+      },
+      {"nombre": "Castellano (Zona Retro)", "idioma": ["es"], "soporte": "TV", "calidad": "13 capítulos", "tipo": "archive", "ids": ["Retrocanal"], "nota": "Copia de Zona Retro en archive.org: no sé si el doblaje es el de España o el latino."}
     ]
   },
   {
@@ -526,6 +527,131 @@ window.CATALOGO = [
     ]
   },
   {
+    "id": "bravestarr",
+    "emision": 1988,
+    "titulo": "BraveStarr",
+    "original": "BraveStarr",
+    "anyo": 1987,
+    "pais": "Estados Unidos",
+    "estudio": "Filmation",
+    "sinopsis": "Un marshal con poderes animales mantiene el orden en un planeta del Lejano Oeste espacial.",
+    "fuentes": [
+      {
+        "nombre": "Zona Retro (archive.org)",
+        "idioma": [
+          "es"
+        ],
+        "soporte": "TV",
+        "calidad": "16 capítulos",
+        "tipo": "archive",
+        "ids": [
+          "BraveStar"
+        ],
+        "nota": "Copia de Zona Retro en archive.org: no sé si el doblaje es el de España o el latino."
+      }
+    ]
+  },
+  {
+    "id": "centuriones",
+    "emision": 1987,
+    "titulo": "Los Centuriones",
+    "original": "The Centurions",
+    "anyo": 1986,
+    "pais": "Estados Unidos",
+    "estudio": "Ruby-Spears",
+    "sinopsis": "Tres héroes que se acoplan armaduras y armas desde una estación orbital para frenar al doctor Terror.",
+    "fuentes": [
+      {
+        "nombre": "Zona Retro (archive.org)",
+        "idioma": [
+          "es"
+        ],
+        "soporte": "TV",
+        "calidad": "50 capítulos",
+        "tipo": "archive",
+        "ids": [
+          "los-centuriones_202305"
+        ],
+        "nota": "Copia de Zona Retro en archive.org: no sé si el doblaje es el de España o el latino."
+      }
+    ]
+  },
+  {
+    "id": "sankuokai",
+    "emision": 1984,
+    "titulo": "Sankuokai",
+    "original": "San Ku Kai",
+    "anyo": 1978,
+    "pais": "Japón",
+    "estudio": "Toei",
+    "sinopsis": "Serie japonesa de imagen real: rebeldes espaciales contra el imperio de los Stressos. Ciencia ficción de efectos de cartón piedra.",
+    "fuentes": [
+      {
+        "nombre": "Zona Retro (archive.org)",
+        "idioma": [
+          "es"
+        ],
+        "soporte": "TV",
+        "calidad": "23 capítulos",
+        "tipo": "archive",
+        "ids": [
+          "20230627_20230627_1947"
+        ],
+        "nota": "Copia de Zona Retro en archive.org: no sé si el doblaje es el de España o el latino."
+      }
+    ]
+  },
+  {
+    "id": "spiderman-94",
+    "emision": 1995,
+    "titulo": "Spider-Man: la serie animada",
+    "original": "Spider-Man: The Animated Series",
+    "anyo": 1994,
+    "pais": "Estados Unidos",
+    "estudio": "Marvel Films Animation",
+    "sinopsis": "Peter Parker contra el Duende Verde, el Doctor Octopus, Venom y compañía, en la serie de los 90.",
+    "fuentes": [
+      {
+        "nombre": "Zona Retro (archive.org)",
+        "idioma": [
+          "es"
+        ],
+        "soporte": "TV",
+        "calidad": "13 capítulos",
+        "tipo": "archive",
+        "ids": [
+          "spiderman_202307"
+        ],
+        "nota": "Copia de Zona Retro en archive.org: no sé si el doblaje es el de España o el latino."
+      }
+    ]
+  },
+  {
+    "id": "reboot",
+    "emision": 1996,
+    "titulo": "ReBoot",
+    "original": "ReBoot",
+    "anyo": 1994,
+    "pais": "Canadá",
+    "estudio": "Mainframe Entertainment",
+    "sinopsis": "Dentro de un ordenador, el guardián Bob defiende la ciudad de Mainframe de los virus Megabyte y Hexadecimal. La primera serie hecha entera por ordenador.",
+    "fuentes": [
+      {
+        "nombre": "Zona Retro (archive.org)",
+        "idioma": [
+          "es"
+        ],
+        "soporte": "TV",
+        "calidad": "39 capítulos",
+        "tipo": "archive",
+        "ids": [
+          "no-tiene"
+        ],
+        "nota": "Copia de Zona Retro en archive.org: no sé si el doblaje es el de España o el latino."
+      }
+    ]
+  },
+  {
     id: "musculman",
     portada: "https://i.ytimg.com/vi/G4tyZLo06Zw/hqdefault.jpg",
     emision: 1991,
@@ -651,6 +777,7 @@ window.CATALOGO = [
     "titulo": "Candy Candy",
     "anyo": 1976,
     "fuentes": [
+      {"nombre": "Serie (Zona Retro)", "idioma": ["es"], "soporte": "TV", "calidad": "81 + 23 capítulos", "tipo": "archive", "ids": ["20230517_20230517_1940", "20230628_20230628_1426"], "nota": "Copia de Zona Retro en archive.org: no sé si el doblaje es el de España o el latino."},
       {
         "nombre": "Buscar en YouTube",
         "idioma": [
@@ -827,7 +954,8 @@ window.CATALOGO = [
         "nota": "Lista encontrada automáticamente en YouTube: comprueba que sea el doblaje que recuerdas.",
         "tipo": "youtube-lista",
         "id": "PL9l0u6jVrDr4vfkQgWtAS8HDhFIrYRv5u"
-      }
+      },
+      {"nombre": "Archive.org (Zona Retro)", "idioma": ["es"], "soporte": "TV", "calidad": "20 capítulos", "tipo": "archive", "ids": ["ulises31"], "nota": "Copia de Zona Retro en archive.org: no sé si el doblaje es el de España o el latino."}
     ]
   },
   {
@@ -880,7 +1008,8 @@ window.CATALOGO = [
         "ids": [
           "mazinger-z-33-love-stoorey-210.net-lovestoorey-210.blogspot.com-stoorey-210-dram"
         ]
-      }
+      },
+      {"nombre": "Archive.org (Zona Retro)", "idioma": ["es"], "soporte": "TV", "calidad": "20 capítulos", "tipo": "archive", "ids": ["mazingerz_202307"], "nota": "Copia de Zona Retro en archive.org: no sé si el doblaje es el de España o el latino."}
     ]
   },
   {
@@ -1191,7 +1320,8 @@ window.CATALOGO = [
         "soporte": "Web",
         "tipo": "youtube-busqueda",
         "q": "Mofli, el último koala capítulo completo castellano"
-      }
+      },
+      {"nombre": "Castellano (Zona Retro)", "idioma": ["es"], "soporte": "TV", "calidad": "12 capítulos", "tipo": "archive", "ids": ["1_20230515_20230515_2019"], "nota": "Copia de Zona Retro en archive.org: no sé si el doblaje es el de España o el latino."}
     ]
   },
   {
@@ -1644,6 +1774,7 @@ window.CATALOGO = [
     "original": "Batman: The Animated Series",
     "anyo": 1992,
     "fuentes": [
+      {"nombre": "Capítulos sueltos en archive.org", "idioma": ["es"], "soporte": "TV", "calidad": "de momento, capítulos 1 y 2", "tipo": "archive", "ids": ["BatmanLaSerieAnimada1992Capitulo01AlasDePiel", "BatmanLaSerieAnimada1992Capitulo02CoraznDeHielo"], "nota": "De momento solo están subidos estos dos capítulos. «Buscar más partes» encontrará los nuevos si aparecen."},
       {
         "nombre": "Buscar en YouTube",
         "idioma": [
@@ -1663,6 +1794,7 @@ window.CATALOGO = [
     "original": "X-Men: The Animated Series",
     "anyo": 1992,
     "fuentes": [
+      {"nombre": "Serie animada 1992 (Zona Retro)", "idioma": ["es"], "soporte": "TV", "calidad": "13 capítulos", "tipo": "archive", "ids": ["20230516_20230516_2048"], "nota": "Copia de Zona Retro en archive.org: no sé si el doblaje es el de España o el latino."},
       {
         "nombre": "Buscar en YouTube",
         "idioma": [
