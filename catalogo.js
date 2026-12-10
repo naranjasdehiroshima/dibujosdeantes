@@ -13138,6 +13138,36 @@ window.CATALOGO = [
     ]
   },
   {
+    "id": "pajarito-pio-pio",
+    "emision": 1990,
+    "portada": "https://i.ytimg.com/vi/Lxj4laFcp88/hqdefault.jpg",
+    "titulo": "Pajarito Pío Pío",
+    "original": "Pío Pío the Little Bird",
+    "anyo": 1989,
+    "pais": "",
+    "fuentes": [
+      {
+        "nombre": "Cinta VHS (castellano)",
+        "idioma": [
+          "es"
+        ],
+        "soporte": "TV",
+        "calidad": "3 vídeos",
+        "tipo": "youtube-videos",
+        "ids": [
+          "Lxj4laFcp88",
+          "3cLQZvT6ywY",
+          "TjEm39iMJG8"
+        ],
+        "titulos": [
+          "Pío Pío the Little Bird 1x01 A Nest of One's Own",
+          "pajarito pío pío 1x02 la cosecha de heno",
+          "pajarito pío pío 1x03 el huevo de cuco"
+        ]
+      }
+    ]
+  },
+  {
     "real": true,
     "id": "parker-lewis",
     "emision": 1992,

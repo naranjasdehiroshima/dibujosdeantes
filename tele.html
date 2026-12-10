@@ -358,9 +358,9 @@ body.es-tv .tv:not(.sin-crt) .screen{border-radius:0!important}
 <main id="app"></main>
 <button class="salir-fs" onclick="salirPseudo()">✕ Salir de pantalla completa</button>
 
-<script src="catalogo.js?v=20261209q"></script>
-<script src="cine.js?v=20261209q"></script>
-<script src="nucleo.js?v=20261209q"></script>
+<script src="catalogo.js?v=20261209s"></script>
+<script src="cine.js?v=20261209s"></script>
+<script src="nucleo.js?v=20261209s"></script>
 <script>
 "use strict";
 const app = $("#app");
@@ -394,7 +394,11 @@ const canalSimple = (c, soporte) => ({id: c.id, titulo: c.titulo, sub: c.sub, em
     : {nombre: c.titulo, idioma: c.idioma || ["en"], soporte, tipo: "archive", ids: c.ids, minMB: 0}]});
 const POSTERS_CP = Object.assign({}, ...(CINE.canalplus || []).map(c => c.posters || {}));
 const CANALPLUS = (CINE.canalplus || []).map(c => ({id: c.id, titulo: c.titulo, sub: c.sub, emision: c.anyo, anyo: c.anyo, portada: c.portada,
-  fuentes: [{nombre: c.titulo, idioma: ["es"], soporte: "TV", calidad: c.ids.length + " películas", tipo: "okru-videos", ids: c.ids, titulos: c.titulos}]}));
+  fuentes: [c.archive && c.archive.length
+    ? {nombre: c.titulo, idioma: ["es"], soporte: "TV", tipo: "archive", ids: c.archive, minMB: 0}
+    : c.yt && c.yt.length
+    ? {nombre: c.titulo, idioma: ["es"], soporte: "TV", tipo: "youtube-videos", ids: c.yt.map(x => x[0]), titulos: c.yt.map(x => x[1])}
+    : {nombre: c.titulo, idioma: ["es"], soporte: "TV", calidad: c.ids.length + " películas", tipo: "okru-videos", ids: c.ids, titulos: c.titulos}]}));
 const LASERDISC = (CINE.laserdisc || []).map(c => canalSimple(c, "LaserDisc"));
 const CLASICOS = (CINE.clasicos || []).map(c => canalSimple(c, "Cine"));
 const NAVIDAD = (CINE.navidad || []).map(t => ({id: "nav-" + t.id, titulo: t.titulo, emision: 1985, n: t.n, portada: t.portada,
@@ -693,6 +697,7 @@ function quitarCodificado() {
   if (!T || !T.codif) return;
   cancelAnimationFrame(T.codif.raf); clearTimeout(T.codif.fin);
   try { T.codif.sonido && T.codif.sonido.stop(); } catch {}
+  if (T.codif.desmutar) T.codif.desmutar.muted = false;
   T.codif.cv.remove(); T.codif = null;
 }
 function codificar(seg = 7) {
@@ -702,7 +707,7 @@ function codificar(seg = 7) {
   scr.appendChild(cv);
   const ctx = cv.getContext("2d"), off = document.createElement("canvas"); off.width = W; off.height = H; const oc = off.getContext("2d");
   const epA = T.datos && T.datos.eps && T.datos.eps[T.epIdx];
-  const img = new Image(); img.src = (epA && epA.ok && POSTERS_CP[epA.ok]) || portada(T.serie) || "";
+  const img = new Image(); img.src = (epA && epA.ok && POSTERS_CP[epA.ok]) || (epA && epA.yt && `https://i.ytimg.com/vi/${epA.yt}/hqdefault.jpg`) || portada(T.serie) || "";
   const tabla = Array.from({length: 1024}, () => Math.floor(Math.random() * 3));   // tres retardos de línea, como el Discret
   let f = 0;
   const pinta = () => {
@@ -729,6 +734,7 @@ function codificar(seg = 7) {
     if (T.codif) T.codif.raf = requestAnimationFrame(pinta);
   };
   T.codif = {cv, raf: 0, fin: 0, sonido: null};
+  const vOrig = $("#medio video"); if (vOrig && !vOrig.muted) { vOrig.muted = true; T.codif.desmutar = vOrig; }   // sin decodificador, el sonido tampoco se oye bien
   try {                                                           // el zumbido de la señal codificada
     const ac = T.audio || (T.audio = new (window.AudioContext || window.webkitAudioContext)());
     const o = ac.createOscillator(), lfo = ac.createOscillator(), lg = ac.createGain(), g = ac.createGain(), bp = ac.createBiquadFilter();
@@ -741,6 +747,7 @@ function codificar(seg = 7) {
   pinta();
   T.codif.fin = setTimeout(() => {                                  // se decodifica
     if (!T.codif) return; const c = T.codif; c.cv.classList.add("fuera"); try { c.sonido && c.sonido.stop(); } catch {}
+    if (c.desmutar) { c.desmutar.muted = false; c.desmutar = null; }
     setMsg(""); setTimeout(() => { if (T.codif === c) quitarCodificado(); }, 900);
   }, seg * 1000);
 }
