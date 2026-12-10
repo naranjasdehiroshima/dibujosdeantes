@@ -198,9 +198,9 @@ footer{color:var(--dim);font-size:13px;padding:40px 0 30px;border-top:1px solid 
   <div class="controles"><button class="btn pri" id="dlg-copy">Copiar</button><button class="btn" onclick="dlg.close()">Cerrar</button></div>
 </dialog>
 
-<script src="catalogo.js?v=20261209s"></script>
-<script src="cine.js?v=20261209s"></script>
-<script src="nucleo.js?v=20261209s"></script>
+<script src="catalogo.js?v=20261209t"></script>
+<script src="cine.js?v=20261209t"></script>
+<script src="nucleo.js?v=20261209t"></script>
 <script>
 "use strict";
 const app = $("#app");
@@ -501,6 +501,9 @@ function pseudoCat(p) {
 }
 function salirPseudoCat() { const p = $("#pantalla"); if (p) p.classList.remove("pseudo-fs"); document.body.classList.remove("con-pseudo-fs"); const b = $("#salir-fs"); if (b) b.remove(); }
 document.addEventListener("keydown", e => { if (e.key === "Escape" || e.key === "Backspace" && document.body.classList.contains("con-pseudo-fs")) salirPseudoCat(); });
+document.addEventListener("keydown", e => {                           // tecla C: efecto CRT sí/no
+  if ((e.key === "c" || e.key === "C") && !/INPUT|TEXTAREA|SELECT/.test(e.target.tagName || "") && $("#c-crt")) $("#c-crt").click();
+});
 function pintarControles(ep, actual) {
   const pant = $("#pantalla");
   if (pant && !$(".crt", pant)) pant.insertAdjacentHTML("beforeend", '<div class="crt p"></div><div class="crt s"></div><div class="crt g"></div>');

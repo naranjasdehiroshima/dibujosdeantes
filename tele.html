@@ -358,9 +358,9 @@ body.es-tv .tv:not(.sin-crt) .screen{border-radius:0!important}
 <main id="app"></main>
 <button class="salir-fs" onclick="salirPseudo()">✕ Salir de pantalla completa</button>
 
-<script src="catalogo.js?v=20261209s"></script>
-<script src="cine.js?v=20261209s"></script>
-<script src="nucleo.js?v=20261209s"></script>
+<script src="catalogo.js?v=20261209t"></script>
+<script src="cine.js?v=20261209t"></script>
+<script src="nucleo.js?v=20261209t"></script>
 <script>
 "use strict";
 const app = $("#app");
@@ -907,8 +907,12 @@ document.body.classList.toggle("sin-mezcla", SIN_MEZCLA || ES_TV);
 const crtOn = () => store.get("dda:crt:tele2", false);   // apagado por defecto: en algunas teles cualquier capa encima tapa el vídeo
 const parpadeoOn = () => store.get("dda:tele:parpadeo", false);
 function aplicarCRT() { const tv = $("#tv"); if (tv) { tv.classList.toggle("sin-crt", !crtOn() || T.modo === "gramola" || T.modo === "clasicos");   /* la gramola es cine: sin efecto de tele */ tv.classList.toggle("sin-parpadeo", !parpadeoOn()); } }
-function botonParpadeo() { return T && esDial(T.era) && T.modo !== "clasicos" ? `<button id="a-parp" title="Parpadeo de la imagen">Parpadeo: ${parpadeoOn() ? "sí" : "no"}</button>` : ""; }
-function enlazarParpadeo() { const b = $("#a-parp"); if (b) b.onclick = () => { store.set("dda:tele:parpadeo", !parpadeoOn()); aplicarCRT(); ahora(); }; }
+const bnOn = () => store.get("dda:tele:bn", !(ES_TV || SIN_MEZCLA)) && !(ES_TV || SIN_MEZCLA);
+function botonBN() { return T && T.era === 70 && T.modo !== "clasicos" ? `<button id="a-bn" title="Blanco y negro">B/N: ${bnOn() ? "sí" : "no"}</button>` : ""; }
+function botonParpadeo() { return botonBN() + (T && esDial(T.era) && T.modo !== "clasicos" ? `<button id="a-parp" title="Parpadeo de la imagen">Parpadeo: ${parpadeoOn() ? "sí" : "no"}</button>` : ""); }
+function enlazarParpadeo() { const b = $("#a-parp"); if (b) b.onclick = () => { store.set("dda:tele:parpadeo", !parpadeoOn()); aplicarCRT(); ahora(); }; 
+  const n = $("#a-bn"); if (n) n.onclick = () => { const v = !bnOn(); store.set("dda:tele:bn", v); $("#tv").classList.toggle("bn", v); ahora(); };
+}
 
 /* ---------- textos en pantalla ---------- */
 let tOsd = 0, tOsd2 = 0;
