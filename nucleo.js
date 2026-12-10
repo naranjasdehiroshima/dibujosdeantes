@@ -7,13 +7,13 @@ const CLAVE_SHA256 = "282b826c468f0808bc45e081007ba24229219bee835a1082a8518bc289
 const CANDADO = false;                                            // true: modo niños por defecto y contraseña para lo demás (desactivado por ahora)
 const MAYORES = !CANDADO || (() => { try { return localStorage.getItem("dda:mayores") === CLAVE_SHA256; } catch { return false; } })();
 const PARA_NINOS = e => !e || e === "TP" || e === "7";
-const SALAS_MAYORES = ["canalplus", "mtv", "gramola", "laserdisc", "clasicos", "trailers"];
+const SALAS_MAYORES = ["canalplus", "mtv", "gramola", "scopitone", "laserdisc", "clasicos", "trailers"];
 if (!MAYORES) {
   window.CATALOGO = (window.CATALOGO || []).filter(s => PARA_NINOS(s.edad));
   if (window.CINE) {
     const K = window.CINE;
     K.pelis = (K.pelis || []).filter(p => PARA_NINOS(p.edad));
-    for (const k of ["trailers", "musica", "laserdisc", "clasicos", "canalplus"]) K[k] = [];
+    for (const k of ["trailers", "musica", "gramola", "laserdisc", "clasicos", "canalplus"]) K[k] = [];
     K.tele = (K.tele || []).filter(c => /anuncios|ejercicio/.test(c.id));
   }
 }
@@ -166,6 +166,7 @@ async function cargarEpisodios(serie, fi) {
   if (f.tipo === "youtube-lista") return {tipo: "ytlista", lista: f.id, eps: []};
   if (f.tipo === "okru-videos") return {tipo: "ok", eps: (f.ids || []).map((id, i) => ({key: "ok:" + id, ok: id, titulo: (f.titulos && f.titulos[i]) || "Vídeo " + (i + 1), item: "ok.ru"}))};
   if (f.tipo === "dailymotion-videos") return {tipo: "dm", eps: (f.ids || []).map((id, i) => ({key: "dm:" + id, dm: id, titulo: (f.titulos && f.titulos[i]) || "Vídeo " + (i + 1), item: "Dailymotion"}))};
+  if (f.tipo === "mixto") return {tipo: "mixto", eps: (f.items || []).map((x, i) => x.ok ? {key: "ok:" + x.ok, ok: x.ok, titulo: x.titulo || "Vídeo " + (i + 1), item: "ok.ru"} : {key: "yt:" + x.yt, yt: x.yt, titulo: x.titulo || "Vídeo " + (i + 1), item: "YouTube"})};
   if (f.tipo === "youtube-videos") return {tipo: "yt", eps: (f.ids || []).map((id, i) => ({key: "yt:" + id, yt: id, titulo: (f.titulos && f.titulos[i]) || "Vídeo " + (i + 1), item: "YouTube"}))};
   if (f.tipo === "youtube-busqueda") return {tipo: "nada", eps: []};
   let ids = f.tipo === "archive-busqueda" ? (await iaSearch(f.q, 500)).map(d => d.identifier).sort(nat) : [...(f.ids || [])];
