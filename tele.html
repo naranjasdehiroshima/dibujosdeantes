@@ -48,7 +48,7 @@ button{font:inherit;color:inherit;cursor:pointer}
 .tv90 .screen .fx.calido,.tv90 .screen .fx.parpadeo,.tv90 .screen .fx.salto{display:none}
 .screen .scan{background:repeating-linear-gradient(0deg,#0000 0 2px,rgba(0,0,0,.22) 2px 3px)}
 .screen .glass{background:radial-gradient(120% 90% at 30% 20%,#ffffff1f,transparent 45%),radial-gradient(130% 120% at 50% 50%,transparent 55%,#000c 100%)}
-.screen canvas.ruido{position:absolute;inset:0;width:100%;height:100%;z-index:5;opacity:0;transition:opacity .15s;image-rendering:pixelated}
+.screen canvas.ruido{pointer-events:none;position:absolute;inset:0;width:100%;height:100%;z-index:5;opacity:0;transition:opacity .15s;image-rendering:pixelated}
 .screen.estatica canvas.ruido{opacity:1}
 .screen .osd{position:absolute;z-index:6;pointer-events:none;opacity:0;transition:opacity .4s}
 .screen .osd.on{opacity:1}
@@ -56,6 +56,7 @@ button{font:inherit;color:inherit;cursor:pointer}
 .screen .apagada button{background:none;border:0;color:#7d8a86;font:22px var(--vt);letter-spacing:2px}
 .screen.encendiendo .linea{position:absolute;left:0;right:0;top:50%;height:2px;background:#fff;z-index:8;box-shadow:0 0 18px #fff;animation:linea .55s ease-out forwards}
 @keyframes linea{0%{transform:scaleX(0);opacity:1}45%{transform:scaleX(1);height:2px;opacity:1}100%{transform:scaleX(1) scaleY(200);opacity:0}}
+.screen .msg:empty{pointer-events:none}
 .screen .msg{position:absolute;inset:0;z-index:3;display:grid;place-items:center;text-align:center;padding:24px;color:#cfd;font:24px/1.2 var(--vt)}
 .tv:fullscreen,.tv.pseudo-fs{background:#000!important;display:grid!important;place-items:center;width:100vw!important;height:100vh;padding:0!important;border-radius:0!important;box-shadow:none!important;margin:0!important;transform:none!important}
 .tv.pseudo-fs{position:fixed!important;inset:0;z-index:1000}
@@ -255,7 +256,7 @@ body.es-tv .tv .screen .fx.glass{display:none!important}
 @keyframes tracking{0%,86%,100%{opacity:0;transform:translateY(0)}88%{opacity:.9;transform:translateY(-10%)}90%{opacity:.5;transform:translateY(-60%)}92%{opacity:.8;transform:translateY(-20%)}94%{opacity:0}}
 
 /* ===== Canal+ ===== */
-.screen canvas.codif{position:absolute;inset:0;width:100%;height:100%;z-index:6;image-rendering:pixelated;transition:opacity .8s}
+.screen canvas.codif{pointer-events:none;position:absolute;inset:0;width:100%;height:100%;z-index:6;image-rendering:pixelated;transition:opacity .8s}
 .screen canvas.codif.fuera{opacity:0}
 .video90.deco{background:linear-gradient(#1b1b1d,#0c0c0d)}
 .video90.deco .boca{visibility:hidden}
@@ -358,9 +359,9 @@ body.es-tv .tv:not(.sin-crt) .screen{border-radius:0!important}
 <main id="app"></main>
 <button class="salir-fs" onclick="salirPseudo()">✕ Salir de pantalla completa</button>
 
-<script src="catalogo.js?v=20261210a"></script>
-<script src="cine.js?v=20261210a"></script>
-<script src="nucleo.js?v=20261210a"></script>
+<script src="catalogo.js?v=20261210b"></script>
+<script src="cine.js?v=20261210b"></script>
+<script src="nucleo.js?v=20261210b"></script>
 <script>
 "use strict";
 const app = $("#app");
@@ -637,7 +638,7 @@ function apagar() {
   T.on = false; T.token++;
   $("#tv").classList.remove("on");
   ruido(false);
-  $("#medio").innerHTML = ""; setMsg("");
+  setMedio(""); setMsg("");
   const a = $("#apagada"); a.style.display = ""; a.style.opacity = 1;
   if ($("#vcr")) { $("#vcr").classList.remove("carga"); }
   ahora();
@@ -661,7 +662,7 @@ async function sintonizar(n, epForzado) {
   const s = T.lista[n - 1];
   if (esDial(T.era)) girarDial(); else osd90("CH " + String(n).padStart(2, "0"));
   pintarGuia();
-  $("#medio").innerHTML = ""; setMsg("");
+  setMedio(""); setMsg("");
   ruido(true);
   if ($("#vcr")) { $("#vcr").classList.remove("carga"); vfd("SEARCH ▸▸"); }
   const fi = fuenteDe(s);
@@ -675,7 +676,7 @@ async function sintonizar(n, epForzado) {
     T.ytPausado = false;
     const idx = store.get("dda:tele:ytidx", {})[s.id] || 1;
     T.ytIdx = idx;
-    $("#medio").innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/videoseries?list=${encodeURIComponent(datos.lista)}&index=${idx - 1}&autoplay=1&rel=0&modestbranding=1&enablejsapi=1&cc_load_policy=0&iv_load_policy=3" referrerpolicy="strict-origin-when-cross-origin" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>`;
+    setMedio(`<iframe src="https://www.youtube-nocookie.com/embed/videoseries?list=${encodeURIComponent(datos.lista)}&index=${idx - 1}&autoplay=1&rel=0&modestbranding=1&enablejsapi=1&cc_load_policy=0&iv_load_policy=3" referrerpolicy="strict-origin-when-cross-origin" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>`);
     escucharYT();
     titular(s, "Capítulo " + idx);
     ahora(); return;
@@ -751,34 +752,46 @@ function codificar(seg = 7) {
     setMsg(""); setTimeout(() => { if (T.codif === c) quitarCodificado(); }, 900);
   }, seg * 1000);
 }
+/* cambia lo que hay en la pantalla parando de verdad lo anterior (un <video> quitado de la página puede seguir sonando) */
+function setMedio(html) {
+  const m = $("#medio"); if (!m) return;
+  clearTimeout(T && T.tSig);
+  for (const v of m.querySelectorAll("video")) {
+    v.onloadedmetadata = v.onplaying = v.onerror = v.onended = v.ontimeupdate = v.onpause = v.onclick = null;
+    v.dataset.fuera = "1";
+    try { v.pause(); v.removeAttribute("src"); v.load(); } catch {}
+  }
+  for (const f of m.querySelectorAll("iframe")) { try { f.src = "about:blank"; } catch {} }
+  m.innerHTML = html;
+}
 function ponerCap(i) {
   T.ytPausado = false;
   if (T.modo === "canalplus") setTimeout(() => codificar(7), 50); else quitarCodificado();
   const {datos, serie: s} = T; const ep = datos.eps[i]; if (!ep) return;
   T.epIdx = i;
   if (ep.dm) {
-    $("#medio").innerHTML = `<iframe src="https://geo.dailymotion.com/player.html?video=${encodeURIComponent(ep.dm)}&autoplay=1" allow="autoplay; fullscreen" allowfullscreen></iframe>`;
+    setMedio(`<iframe src="https://geo.dailymotion.com/player.html?video=${encodeURIComponent(ep.dm)}&autoplay=1" allow="autoplay; fullscreen" allowfullscreen></iframe>`);
     ruido(false); setMsg("");
     titular(s, ep.titulo); ahora(); return;
   }
   if (ep.ok) {
-    $("#medio").innerHTML = `<iframe src="https://ok.ru/videoembed/${encodeURIComponent(ep.ok)}?autoplay=1" allow="autoplay; fullscreen" allowfullscreen></iframe>`;
+    setMedio(`<iframe src="https://ok.ru/videoembed/${encodeURIComponent(ep.ok)}?autoplay=1" allow="autoplay; fullscreen" allowfullscreen></iframe>`);
     ruido(false); setMsg("");
     titular(s, ep.titulo); ahora(); return;
   }
   if (ep.yt) {
-    $("#medio").innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${encodeURIComponent(ep.yt)}?autoplay=1&rel=0&enablejsapi=1&cc_load_policy=0&iv_load_policy=3" referrerpolicy="strict-origin-when-cross-origin" allow="autoplay; encrypted-media; fullscreen" allowfullscreen></iframe>`;
+    setMedio(`<iframe src="https://www.youtube-nocookie.com/embed/${encodeURIComponent(ep.yt)}?autoplay=1&rel=0&enablejsapi=1&cc_load_policy=0&iv_load_policy=3" referrerpolicy="strict-origin-when-cross-origin" allow="autoplay; encrypted-media; fullscreen" allowfullscreen></iframe>`);
     escucharYT();
     titular(s, ep.titulo); ahora(); return;
   }
   const cands = candidatosDe(ep, store.get("dda:tele:calidad", "ligera"));
-  $("#medio").innerHTML = `<video playsinline preload="auto"></video>`;
+  setMedio(`<video playsinline preload="auto"></video>`);
   const v = $("#medio video"); v.volume = Math.max(0, Math.min(1, T.vol));
   let k = 0;
   const probar = () => { if (k >= cands.length) { setMsg("FORMATO NO COMPATIBLE"); return; } v.src = cands[k].url; };
-  v.onerror = () => { k++; probar(); };
+  v.onerror = () => { if (v.dataset.fuera) return; k++; probar(); };
   const prev = progreso()[ep.key];
-  v.addEventListener("loadedmetadata", () => { if (T.serie && T.serie.zapping && v.duration > 300) v.currentTime = Math.random() * (v.duration - 240); else if (prev && prev.t > 15 && prev.d && prev.t / prev.d < 0.95) v.currentTime = prev.t; v.play().catch(() => { setMsg("Toca la pantalla para empezar"); }); }, {once: true});
+  v.addEventListener("loadedmetadata", () => { if (v.dataset.fuera || !v.isConnected) return; if (T.serie && T.serie.zapping && v.duration > 300) v.currentTime = Math.random() * (v.duration - 240); else if (prev && prev.t > 15 && prev.d && prev.t / prev.d < 0.95) v.currentTime = prev.t; v.play().catch(() => { setMsg("Toca la pantalla para empezar"); }); }, {once: true});
   // mientras carga: nieve y «buscando señal»; si tarda, zapping a otra cinta o aviso
   const tokCarga = T.token, epCarga = i;
   clearTimeout(T.tCarga); clearTimeout(T.tAviso);
@@ -791,7 +804,7 @@ function ponerCap(i) {
   let ult = 0;
   const ctx = {serie: s, fi: T.fi};
   v.ontimeupdate = () => { if (Date.now() - ult > 4000 && v.duration) { ult = Date.now(); guardarProg(ep, v.currentTime, v.duration, ctx); } if (T.era >= 90) vfdTiempo(v.currentTime); };
-  v.onended = () => { guardarProg(ep, v.duration, v.duration, ctx); siguienteCap(); };
+  v.onended = () => { if (v.dataset.fuera) return; guardarProg(ep, v.duration, v.duration, ctx); siguienteCap(); };
   v.onclick = pausa;
   v.onpause = () => { if (v.duration && v.currentTime < v.duration - 0.5) marcarPausa(); };
   v.addEventListener("play", marcarPausa);
@@ -805,8 +818,11 @@ function siguienteCap() {
     const m = store.get("dda:tele:ytidx", {}); m[T.serie.id] = (T.ytIdx || 1) + 1; store.set("dda:tele:ytidx", m);
     return sintonizar(T.canal);
   }
-  ruido(true);
-  setTimeout(() => { ruido(false); ponerCap(T.serie && T.serie.zapping ? azar(T.datos.eps.length) : (T.epIdx + 1) % T.datos.eps.length); }, 400);
+  const n = T.serie && T.serie.zapping ? azar(T.datos.eps.length) : (T.epIdx + 1) % T.datos.eps.length;
+  T.epIdx = n;                                                     // si se pulsa otra vez antes de que cargue, avanza desde aquí
+  setMedio(""); ruido(true); titular(T.serie, T.datos.eps[n].titulo);
+  clearTimeout(T.tSig);
+  T.tSig = setTimeout(() => { ruido(false); ponerCap(n); }, 400);
 }
 function capAnterior() {
   if (!T.on || !T.datos) return;
@@ -814,6 +830,7 @@ function capAnterior() {
     const m = store.get("dda:tele:ytidx", {}); m[T.serie.id] = Math.max(1, (T.ytIdx || 1) - 1); store.set("dda:tele:ytidx", m);
     return sintonizar(T.canal);
   }
+  clearTimeout(T.tSig);
   ponerCap((T.epIdx - 1 + T.datos.eps.length) % T.datos.eps.length);
 }
 function estaPausado() { const v = $("#medio video"); return v ? v.paused : !!T.ytPausado; }
@@ -822,6 +839,10 @@ function pausa() {
   const v = $("#medio video");
   if (v) { v.paused ? v.play() : v.pause(); return; }   // los eventos play/pause actualizan el botón
   const f = $("#medio iframe");
+  if (f && !/youtube/.test(f.src)) {                              // ok.ru y Dailymotion no dejan pausar desde fuera: se pausa tocando la imagen
+    const o = $("#osd"); if (o) { o.className = "osd on " + (T.era >= 90 ? "osd90" : "osd-pausa"); o.textContent = "Toca la imagen para pausar"; clearTimeout(tOsd); tOsd = setTimeout(() => o.classList.remove("on"), 2500); }
+    return;
+  }
   if (f) {
     T.ytPausado = !T.ytPausado;
     f.contentWindow.postMessage(JSON.stringify({event: "command", func: T.ytPausado ? "pauseVideo" : "playVideo", args: []}), "*");
