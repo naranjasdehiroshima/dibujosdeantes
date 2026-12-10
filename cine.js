@@ -6572,5 +6572,56 @@ window.CINE = {
     "casper-the-friendly-ghost-the-complete-collection-1950-59"
    ]
   }
+ ],
+ "canalplus": [
+  {
+   "id": "canalplus-cine",
+   "titulo": "Canal+ · Cine de estreno",
+   "sub": "Películas grabadas de la emisión de Canal+ España, 1991–1993",
+   "anyo": 1992,
+   "ids": [
+    "8691364399692",
+    "8668207909452",
+    "8650230860364",
+    "8607582128716",
+    "8583170034252",
+    "8582108351052",
+    "8541435202124",
+    "8524516231756",
+    "8507558267468",
+    "8501405747788",
+    "8479242586700",
+    "8479213881932"
+   ],
+   "titulos": [
+    "De repente, un extraño (1990)",
+    "Robin Hood, principe de los ladrones (1991)",
+    "Frio como el acero (1990)",
+    "Sepultado vivo (1990)",
+    "Communion (1989)",
+    "Cariño, he encogido a los niños",
+    "Cyrano de Bergerac (1990)",
+    "Los inmortales 2 (1991)",
+    "Darkman (1990)",
+    "Aguila de acero 2 (1988)",
+    "Psicosis IV (1990)",
+    "Memphis Belle (1992)"
+   ],
+   "posters": {
+    "8691364399692": "https://iv.okcdn.ru/i?r=BDFSTM1h2o92P_v-s8DgGlgYmTkGGrpdFUDCdv9MeJ80pEZyDmawe0rLPhkhGH4Y3Qo&fn=external_8",
+    "8668207909452": "https://iv.okcdn.ru/i?r=BDFSTM1h2o92P_v-s8DgGlgYSostrDksRCbhTBvcZx8UmMyaFOaYyzaZi7_k7_MTztw&fn=external_8",
+    "8650230860364": "https://iv.okcdn.ru/i?r=BDFSTM1h2o92P_v-s8DgGlgYcY-N19bmJ1EoRU--jRWMCPJF5FR-Ashf5ztr1Ld4i-s&fn=external_8",
+    "8607582128716": "https://iv.okcdn.ru/i?r=BDFSTM1h2o92P_v-s8DgGlgYFdDKQE6SzG1GoOdjPNlMcFztqdGcJguilwEkj66qU1U&fn=external_8",
+    "8583170034252": "https://iv.okcdn.ru/i?r=BDFSTM1h2o92P_v-s8DgGlgY6I9cCwJigH_s7ZLhPapAg0nj69S3tuWwUYMrKI3KIkI&fn=external_8",
+    "8582108351052": "https://iv.okcdn.ru/i?r=BDFSTM1h2o92P_v-s8DgGlgYA0gYNXNZiDn8lEmR_Geren377LyQ_kix2tKYm87m21w&fn=external_8",
+    "8541435202124": "https://iv.okcdn.ru/i?r=BDFSTM1h2o92P_v-s8DgGlgYALr4crHv3MnrI-r4-7M4EahSAfhMGtVFRVFrh1SCcBQ&fn=external_8",
+    "8524516231756": "https://iv.okcdn.ru/i?r=BDFSTM1h2o92P_v-s8DgGlgY6jzqX_j7bJ_iM8s3fMmVJ_SJivHnRgN9Z3jabCMe1L8&fn=external_8",
+    "8507558267468": "https://iv.okcdn.ru/i?r=BDFSTM1h2o92P_v-s8DgGlgYR41ec1Cudmluh2royakxwG1NeqdAXZDu7rLDf4voHQk&fn=external_8",
+    "8501405747788": "https://iv.okcdn.ru/i?r=BDFSTM1h2o92P_v-s8DgGlgYlSHsqJbrC5QHlRI50ywMUmul65maf-oGi1n2p1GBzwE&fn=external_8",
+    "8479242586700": "https://iv.okcdn.ru/i?r=BDFSTM1h2o92P_v-s8DgGlgY5wray6_04g6up0CKeH1vVg8ejfWV4d5zf8-uCKFRaDQ&fn=external_8",
+    "8479213881932": "https://iv.okcdn.ru/i?r=BDFSTM1h2o92P_v-s8DgGlgYrgSw_RzUmYbWhINHFNaThZfEbFwIAYSeYXHFWmCPjxk&fn=external_8"
+   },
+   "portada": "https://iv.okcdn.ru/i?r=BDFSTM1h2o92P_v-s8DgGlgYmTkGGrpdFUDCdv9MeJ80pEZyDmawe0rLPhkhGH4Y3Qo&fn=external_8"
+  }
  ]
 };
