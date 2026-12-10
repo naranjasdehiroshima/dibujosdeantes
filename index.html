@@ -117,7 +117,7 @@ dialog textarea{width:100%;min-height:260px;background:#120d0a;color:var(--ink);
 #fondo{position:fixed;inset:0;z-index:-2;pointer-events:none;background:
   radial-gradient(circle at 25px 25px,#e8a33d33 6px,transparent 7px) 0 0/50px 50px,
   repeating-linear-gradient(90deg,#6b3f1d 0 18px,#7a4a22 18px 22px,#8d5a2b 22px 46px,#7a4a22 46px 50px),#6b3f1d}   /* papel pintado de los 80 */
-#fondo.estanteria{background:url("fondo-estanteria.webp?v=2") center/cover no-repeat,url("fondo-estanteria.png?v=2") center/cover no-repeat,url("fondo-estanteria.jpeg?v=2") center/cover no-repeat,url("fondo-estanteria.jpg?v=2") center/cover no-repeat,
+#fondo.estanteria{background:var(--est-img,none) center/cover no-repeat,
   repeating-linear-gradient(90deg,#6b3f1d 0 18px,#7a4a22 18px 22px,#8d5a2b 22px 46px,#7a4a22 46px 50px),#6b3f1d}
 #fondo.textura{background:
   radial-gradient(ellipse at 50% 35%,#0000 0,#0000 45%,#0008 100%),
@@ -171,6 +171,7 @@ footer{color:var(--dim);font-size:13px;padding:40px 0 30px;border-top:1px solid 
       <a href="#/" data-tab="inicio">Dibujos</a>
       <a href="#/series" data-tab="series">📺 Series</a>
       <a href="#/peliculas" data-tab="peliculas">🎬 Películas</a>
+      <a href="#/scifi" data-tab="scifi">🚀 Ciencia ficción</a>
       <a href="tele.html">📺 La tele</a>
       <a href="tele.html#videoclub">📼 Videoclub</a>
       <a href="tele.html#tv/1">📡 Televisión</a>
@@ -198,9 +199,9 @@ footer{color:var(--dim);font-size:13px;padding:40px 0 30px;border-top:1px solid 
   <div class="controles"><button class="btn pri" id="dlg-copy">Copiar</button><button class="btn" onclick="dlg.close()">Cerrar</button></div>
 </dialog>
 
-<script src="catalogo.js?v=20261209v"></script>
-<script src="cine.js?v=20261209v"></script>
-<script src="nucleo.js?v=20261209v"></script>
+<script src="catalogo.js?v=20261210a"></script>
+<script src="cine.js?v=20261210a"></script>
+<script src="nucleo.js?v=20261210a"></script>
 <script>
 "use strict";
 const app = $("#app");
@@ -300,6 +301,20 @@ function pintarPelis() {
   $("#lista-pelis").innerHTML = `<h2 class="sec">${ls.length} películas</h2><div class="grid">${ls.map(p => `<a class="card" href="#/serie/${esc(p.id)}">${thumbHTML(p)}<div class="meta">
     <div class="t">${esc(p.titulo)}</div><div class="s">${[p.anyo, p.genero].filter(Boolean).map(esc).join(" · ")}</div>
     ${badges(p.fuentes[0].idioma, [p.origen])}</div></a>`).join("") || `<p class="carga">No hay nada con esos filtros.</p>`}</div>`;
+}
+
+/* ---------- vista: ciencia ficción (series, dibujos y películas con genero "Ciencia ficción") ---------- */
+const ES_SF = s => /ciencia ficci/i.test(s.genero || "");
+function vistaScifi() {
+  const orden = (a, b) => (a.anyo || 9999) - (b.anyo || 9999) || nat(a.titulo, b.titulo);
+  const tarjeta = s => `<a class="card" href="#/serie/${esc(s.id)}">${thumbHTML(s)}<div class="meta">
+      <div class="t">${esc(s.titulo)}</div><div class="s">${[s.anyo, s.peli ? "" : s.pais].filter(Boolean).map(esc).join(" · ")}</div>
+      ${s.peli ? badges(s.fuentes[0].idioma, [s.origen]) : badges(idiomasDe(s), soportesDe(s))}</div></a>`;
+  const bloque = (tit, ls) => ls.length ? `<section><h2 class="sec">${tit} <span>${ls.length}</span></h2><div class="grid">${ls.sort(orden).map(tarjeta).join("")}</div></section>` : "";
+  app.innerHTML = `<section><h2 class="sec" style="margin-top:22px">🚀 Ciencia ficción <span>naves, robots, viajes en el tiempo y otros planetas · ordenado por año</span></h2></section>
+    ${bloque("Series de tele", SERIES_REAL.filter(s => ES_SF(s) && sintonizable(s)))}
+    ${bloque("Dibujos", CAT.filter(s => ES_SF(s) && sintonizable(s)))}
+    ${bloque("Películas", PELIS.filter(ES_SF))}`;
 }
 
 function vistaSerie(sid, fi = 0, epKey = null) {
@@ -652,6 +667,23 @@ function mostrar(t, p, txt) {
 
 const MODOS_FONDO = [["papel", "🟫 Papel pintado de los 80"], ["estanteria", "📼 Estantería de videoclub"], ["textura", "🟤 Color con textura"], ["no", "⬛ Sin fondo"]];
 const ES_TV = /SMART-TV|SmartTV|Tizen|Web0S|webOS|NetCast|HbbTV|BRAVIA|AFT[A-Z]|CrKey|Android ?TV|GoogleTV|Roku|PhilipsTV|VIDAA|Hisense|Viera|Opera TV/i.test(navigator.userAgent);
+/* la foto de la estantería: se busca con varios nombres y formatos (en GitHub importan mayúsculas y extensión) */
+const EST_NOMBRES = ["fondo-estanteria", "Fondo-estanteria", "Fondo-Estanteria", "fondo_estanteria", "fondo-estantería", "estanteria", "Estanteria", "estantería", "fondo"];
+const EST_EXT = ["jpg", "jpeg", "png", "webp", "JPG", "JPEG", "PNG", "WEBP"];
+let estUrl = null;
+function cargaImg(u) { return new Promise(r => { const i = new Image(); i.onload = () => r(i.naturalWidth > 0); i.onerror = () => r(false); i.src = u; }); }
+async function buscarEstanteria() {
+  const prev = store.get("dda:fondo:url", null);
+  if (prev && await cargaImg(prev + "?v=" + Date.now().toString(36).slice(0, 5))) return prev;
+  for (const n of EST_NOMBRES) for (const x of EST_EXT) { const u = `${n}.${x}`; if (await cargaImg(u + "?v=3")) { store.set("dda:fondo:url", u); return u; } }
+  store.set("dda:fondo:url", null); return null;
+}
+buscarEstanteria().then(u => {
+  estUrl = u;
+  if (u) document.documentElement.style.setProperty("--est-img", `url("${encodeURI(u)}?v=3")`);
+  if (u && localStorage.getItem("dda:fondo2") == null) store.set("dda:fondo2", "estanteria");   // si hay foto y no has elegido otra cosa, sale por defecto
+  aplicarFondo();
+});
 function aplicarFondo() {
   let m = store.get("dda:fondo2", "papel");
   if (!MODOS_FONDO.some(x => x[0] === m)) m = "papel";
@@ -659,7 +691,7 @@ function aplicarFondo() {
   const f = $("#fondo"); if (f) { f.classList.toggle("textura", m === "textura"); f.classList.toggle("estanteria", m === "estanteria"); }
   const c = $("#ctl-fondo"); if (!c) return;
   const i = MODOS_FONDO.findIndex(x => x[0] === m);
-  c.innerHTML = `<a href="#" style="color:var(--mut)">${MODOS_FONDO[i][1]} · cambiar</a>`;
+  c.innerHTML = `<a href="#" style="color:var(--mut)">${MODOS_FONDO[i][1]} · cambiar</a>` + (m === "estanteria" && !estUrl ? ` <small style="color:var(--mut)">(no encuentro la foto: súbela como <code>fondo-estanteria.jpg</code> junto a index.html)</small>` : "");
   c.firstChild.onclick = e => { e.preventDefault(); store.set("dda:fondo2", MODOS_FONDO[(i + 1) % MODOS_FONDO.length][0]); aplicarFondo(); };
 }
 aplicarFondo();
@@ -691,7 +723,7 @@ window.addEventListener("message", e => {
 function ruta() {
   const h = location.hash.replace(/^#\/?/, "");
   const [a, b, c, ...d] = h.split("/");
-  const tab = a === "buscar" ? "buscar" : (a === "series" || (a === "serie" && SERIES_REAL.some(s => s.id === b))) ? "series" : (a === "peliculas" || (a === "serie" && (b || "").startsWith("cine-"))) ? "peliculas" : "inicio";
+  const tab = a === "scifi" ? "scifi" : a === "buscar" ? "buscar" : (a === "series" || (a === "serie" && SERIES_REAL.some(s => s.id === b))) ? "series" : (a === "peliculas" || (a === "serie" && (b || "").startsWith("cine-"))) ? "peliculas" : "inicio";
   document.querySelectorAll("nav.tabs a[data-tab]").forEach(x => x.classList.toggle("on", x.dataset.tab === tab));
   if (a === "serie" && b) {
     if (CTX && CTX.serie.id === b && String(CTX.fi) === String(+c || 0) && d.length) {
@@ -703,6 +735,7 @@ function ruta() {
   } else if (a === "buscar") vistaBuscar();
   else if (a === "peliculas") vistaPeliculas();
   else if (a === "series") vistaInicio(true);
+  else if (a === "scifi") vistaScifi();
   else vistaInicio(false);
   window.scrollTo(0, 0);
 }
