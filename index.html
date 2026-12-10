@@ -205,9 +205,9 @@ footer{color:var(--dim);font-size:13px;padding:40px 0 30px;border-top:1px solid 
   <div class="controles"><button class="btn pri" id="dlg-copy">Copiar</button><button class="btn" onclick="dlg.close()">Cerrar</button></div>
 </dialog>
 
-<script src="catalogo.js?v=20261210d"></script>
-<script src="cine.js?v=20261210d"></script>
-<script src="nucleo.js?v=20261210d"></script>
+<script src="catalogo.js?v=20261210g"></script>
+<script src="cine.js?v=20261210g"></script>
+<script src="nucleo.js?v=20261210g"></script>
 <script>
 /* modo niños: se esconden las salas para mayores y aparece el candado */
 (() => {
@@ -216,7 +216,7 @@ footer{color:var(--dim);font-size:13px;padding:40px 0 30px;border-top:1px solid 
     if (!enIndex && SALAS_MAYORES.some(m => location.hash.replace(/^#/, "").split("/").includes(m))) location.replace("index.html#/mayores");
     document.querySelectorAll("nav a").forEach(a => { const h = a.getAttribute("href") || ""; if (SALAS_MAYORES.some(m => h.includes("#" + m) || h.includes("/" + m))) a.remove(); });
   }
-  const n = document.querySelector("nav.tabs, nav.eras"); if (!n) return;
+  const n = document.querySelector("nav.tabs, nav.eras"); if (!n || !CANDADO) return;
   const a = document.createElement("a");
   a.href = (enIndex ? "" : "index.html") + "#/mayores";
   a.className = "candado"; a.textContent = MAYORES ? "🔓 Salir de mayores" : "🔒 Mayores";

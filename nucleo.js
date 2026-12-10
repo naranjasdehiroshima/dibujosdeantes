@@ -4,7 +4,8 @@
    Para cambiar la contraseña: calcula el SHA-256 de la nueva (p. ej. en https://emn178.github.io/online-tools/sha256.html)
    y pon el resultado en CLAVE_SHA256. Es un candado sencillo para la familia, no una protección de verdad. */
 const CLAVE_SHA256 = "282b826c468f0808bc45e081007ba24229219bee835a1082a8518bc2897b76ca";
-const MAYORES = (() => { try { return localStorage.getItem("dda:mayores") === CLAVE_SHA256; } catch { return false; } })();
+const CANDADO = false;                                            // true: modo niños por defecto y contraseña para lo demás (desactivado por ahora)
+const MAYORES = !CANDADO || (() => { try { return localStorage.getItem("dda:mayores") === CLAVE_SHA256; } catch { return false; } })();
 const PARA_NINOS = e => !e || e === "TP" || e === "7";
 const SALAS_MAYORES = ["canalplus", "mtv", "gramola", "laserdisc", "clasicos", "trailers"];
 if (!MAYORES) {
