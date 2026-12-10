@@ -359,9 +359,25 @@ body.es-tv .tv:not(.sin-crt) .screen{border-radius:0!important}
 <main id="app"></main>
 <button class="salir-fs" onclick="salirPseudo()">✕ Salir de pantalla completa</button>
 
-<script src="catalogo.js?v=20261210c"></script>
-<script src="cine.js?v=20261210c"></script>
-<script src="nucleo.js?v=20261210c"></script>
+<script src="catalogo.js?v=20261210d"></script>
+<script src="cine.js?v=20261210d"></script>
+<script src="nucleo.js?v=20261210d"></script>
+<script>
+/* modo niños: se esconden las salas para mayores y aparece el candado */
+(() => {
+  const enIndex = !/tele\.html/.test(location.pathname);
+  if (!MAYORES) {
+    if (!enIndex && SALAS_MAYORES.some(m => location.hash.replace(/^#/, "").split("/").includes(m))) location.replace("index.html#/mayores");
+    document.querySelectorAll("nav a").forEach(a => { const h = a.getAttribute("href") || ""; if (SALAS_MAYORES.some(m => h.includes("#" + m) || h.includes("/" + m))) a.remove(); });
+  }
+  const n = document.querySelector("nav.tabs, nav.eras"); if (!n) return;
+  const a = document.createElement("a");
+  a.href = (enIndex ? "" : "index.html") + "#/mayores";
+  a.className = "candado"; a.textContent = MAYORES ? "🔓 Salir de mayores" : "🔒 Mayores";
+  if (MAYORES) a.onclick = e => { e.preventDefault(); salirMayores(); };
+  n.appendChild(a);
+})();
+</script>
 <script>
 "use strict";
 const app = $("#app");

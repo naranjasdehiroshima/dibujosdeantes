@@ -205,9 +205,25 @@ footer{color:var(--dim);font-size:13px;padding:40px 0 30px;border-top:1px solid 
   <div class="controles"><button class="btn pri" id="dlg-copy">Copiar</button><button class="btn" onclick="dlg.close()">Cerrar</button></div>
 </dialog>
 
-<script src="catalogo.js?v=20261210c"></script>
-<script src="cine.js?v=20261210c"></script>
-<script src="nucleo.js?v=20261210c"></script>
+<script src="catalogo.js?v=20261210d"></script>
+<script src="cine.js?v=20261210d"></script>
+<script src="nucleo.js?v=20261210d"></script>
+<script>
+/* modo niños: se esconden las salas para mayores y aparece el candado */
+(() => {
+  const enIndex = !/tele\.html/.test(location.pathname);
+  if (!MAYORES) {
+    if (!enIndex && SALAS_MAYORES.some(m => location.hash.replace(/^#/, "").split("/").includes(m))) location.replace("index.html#/mayores");
+    document.querySelectorAll("nav a").forEach(a => { const h = a.getAttribute("href") || ""; if (SALAS_MAYORES.some(m => h.includes("#" + m) || h.includes("/" + m))) a.remove(); });
+  }
+  const n = document.querySelector("nav.tabs, nav.eras"); if (!n) return;
+  const a = document.createElement("a");
+  a.href = (enIndex ? "" : "index.html") + "#/mayores";
+  a.className = "candado"; a.textContent = MAYORES ? "🔓 Salir de mayores" : "🔒 Mayores";
+  if (MAYORES) a.onclick = e => { e.preventDefault(); salirMayores(); };
+  n.appendChild(a);
+})();
+</script>
 <script>
 "use strict";
 const app = $("#app");
@@ -312,6 +328,22 @@ function pintarPelis() {
   $("#lista-pelis").innerHTML = `<h2 class="sec">${ls.length} películas</h2><div class="grid">${ls.map(p => `<a class="card" href="#/serie/${esc(p.id)}">${thumbHTML(p)}<div class="meta">
     <div class="t">${esc(p.titulo)}</div><div class="s">${[p.anyo, p.genero].filter(Boolean).map(esc).join(" · ")}</div>
     ${badges(p.fuentes[0].idioma, [p.origen])}</div></a>`).join("") || `<p class="carga">No hay nada con esos filtros.</p>`}</div>`;
+}
+
+/* ---------- vista: entrar en modo mayores ---------- */
+function vistaMayores() {
+  if (MAYORES) { app.innerHTML = `<div class="card" style="max-width:520px;margin:40px auto;padding:24px;text-align:center"><h2>🔓 Estás en modo mayores</h2><p>Se ve todo el catálogo: series y películas para mayores, Canal+, RetroMTV, Gramola, LaserDisc, Clásicos y Tráilers.</p><button class="btn" id="m-salir">Volver al modo niños</button></div>`; $("#m-salir").onclick = salirMayores; return; }
+  app.innerHTML = `<form id="m-form" class="card" style="max-width:520px;margin:40px auto;padding:24px;text-align:center">
+    <h2>🔒 Contenido para mayores</h2>
+    <p style="color:var(--dim)">La entrada principal solo enseña dibujos, series y películas para niños de hasta 10 años. Para ver todo lo demás, escribe la contraseña.</p>
+    <input id="m-clave" type="password" autocomplete="current-password" placeholder="Contraseña" style="font-size:18px;padding:10px;width:70%;margin:10px 0">
+    <div><button class="btn" type="submit">Entrar</button></div><p id="m-err" style="color:#e0573b;min-height:1.2em"></p></form>`;
+  $("#m-clave").focus();
+  $("#m-form").onsubmit = async e => {
+    e.preventDefault();
+    if (await entrarMayores($("#m-clave").value)) { location.hash = "#/"; location.reload(); }
+    else { $("#m-err").textContent = "Contraseña incorrecta"; $("#m-clave").select(); }
+  };
 }
 
 /* ---------- vista: ciencia ficción (series, dibujos y películas con genero "Ciencia ficción") ---------- */
@@ -734,7 +766,7 @@ window.addEventListener("message", e => {
 function ruta() {
   const h = location.hash.replace(/^#\/?/, "");
   const [a, b, c, ...d] = h.split("/");
-  const tab = a === "scifi" ? "scifi" : a === "buscar" ? "buscar" : (a === "series" || (a === "serie" && SERIES_REAL.some(s => s.id === b))) ? "series" : (a === "peliculas" || (a === "serie" && (b || "").startsWith("cine-"))) ? "peliculas" : "inicio";
+  const tab = a === "mayores" ? "mayores" : a === "scifi" ? "scifi" : a === "buscar" ? "buscar" : (a === "series" || (a === "serie" && SERIES_REAL.some(s => s.id === b))) ? "series" : (a === "peliculas" || (a === "serie" && (b || "").startsWith("cine-"))) ? "peliculas" : "inicio";
   document.querySelectorAll("nav.tabs a[data-tab]").forEach(x => x.classList.toggle("on", x.dataset.tab === tab));
   if (a === "serie" && b) {
     if (CTX && CTX.serie.id === b && String(CTX.fi) === String(+c || 0) && d.length) {
@@ -747,6 +779,7 @@ function ruta() {
   else if (a === "peliculas") vistaPeliculas();
   else if (a === "series") vistaInicio(true);
   else if (a === "scifi") vistaScifi();
+  else if (a === "mayores") vistaMayores();
   else vistaInicio(false);
   window.scrollTo(0, 0);
 }

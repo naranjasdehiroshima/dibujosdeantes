@@ -1,5 +1,28 @@
 /* Núcleo compartido: red, archive.org, episodios, progreso. Lo usan index.html y tele.html */
 "use strict";
+/* ---------- modo niños (hasta 10 años) y modo mayores con contraseña ----------
+   Para cambiar la contraseña: calcula el SHA-256 de la nueva (p. ej. en https://emn178.github.io/online-tools/sha256.html)
+   y pon el resultado en CLAVE_SHA256. Es un candado sencillo para la familia, no una protección de verdad. */
+const CLAVE_SHA256 = "282b826c468f0808bc45e081007ba24229219bee835a1082a8518bc2897b76ca";
+const MAYORES = (() => { try { return localStorage.getItem("dda:mayores") === CLAVE_SHA256; } catch { return false; } })();
+const PARA_NINOS = e => !e || e === "TP" || e === "7";
+const SALAS_MAYORES = ["canalplus", "mtv", "gramola", "laserdisc", "clasicos", "trailers"];
+if (!MAYORES) {
+  window.CATALOGO = (window.CATALOGO || []).filter(s => PARA_NINOS(s.edad));
+  if (window.CINE) {
+    const K = window.CINE;
+    K.pelis = (K.pelis || []).filter(p => PARA_NINOS(p.edad));
+    for (const k of ["trailers", "musica", "laserdisc", "clasicos", "canalplus"]) K[k] = [];
+    K.tele = (K.tele || []).filter(c => /anuncios|ejercicio/.test(c.id));
+  }
+}
+async function entrarMayores(clave) {
+  const h = [...new Uint8Array(await crypto.subtle.digest("SHA-256", new TextEncoder().encode(clave.trim())))].map(b => b.toString(16).padStart(2, "0")).join("");
+  if (h !== CLAVE_SHA256) return false;
+  try { localStorage.setItem("dda:mayores", h); } catch {}
+  return true;
+}
+function salirMayores() { try { localStorage.removeItem("dda:mayores"); } catch {} location.href = "index.html"; }
 const CAT_TODO = (window.CATALOGO || []);
 const CAT = CAT_TODO.filter(s => !s.real);            // animación
 const SERIES_REAL = CAT_TODO.filter(s => s.real);    // series de imagen real (sección aparte)
