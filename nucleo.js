@@ -115,6 +115,7 @@ const soportesDe = s => [...new Set(s.fuentes.map(f => f.soporte).filter(Boolean
 function primerArchive(s) { for (const f of s.fuentes) if (f.tipo === "archive" && f.ids && f.ids[0]) return f.ids[0]; return null; }
 function primerYT(s) { for (const f of s.fuentes) { if (f.tipo === "youtube-videos" && f.ids?.[0]) return f.ids[0]; } return null; }
 function portada(s) {
+  if (s.cartel) return s.cartel;                                  // cartel o carátula con el título (Wikipedia)
   if (s.portada) return s.portada;
   const a = primerArchive(s); if (a) return iaImg(a);
   const y = primerYT(s); if (y) return `https://i.ytimg.com/vi/${y}/hqdefault.jpg`;
@@ -122,9 +123,13 @@ function portada(s) {
 }
 const COLORES = ["#f2b134","#e0573b","#5fb3c9","#8cc265","#d98bb5","#e8925a"];
 function color(t) { let h = 0; for (const c of t) h = (h * 31 + c.charCodeAt(0)) >>> 0; return COLORES[h % COLORES.length]; }
+const EDADES = {TP: "Para todos los públicos", "7": "No recomendada para menores de 7 años", "12": "No recomendada para menores de 12 años", "16": "No recomendada para menores de 16 años", "18": "No recomendada para menores de 18 años"};
+const edadNum = e => e === "TP" ? 0 : +e || 0;
+function edadHTML(s) { return s.edad ? `<span class="edad e${esc(s.edad)}" title="${esc(EDADES[s.edad] || "")}">${s.edad === "TP" ? "TP" : esc(s.edad)}</span>` : ""; }
 function thumbHTML(s, cls = "thumb") {
   const p = portada(s);
-  return `<div class="${cls}" style="background-color:${color(s.titulo)}${p ? `;background-image:url('${esc(p)}')` : ""}">${p ? "" : `<div class="ph">${esc(s.titulo)}</div>`}</div>`;
+  const rotulo = p && !s.cartel ? `<div class="rotulo">${esc(s.titulo)}</div>` : "";   // fotograma suelto: se le pone el título encima
+  return `<div class="${cls}${s.cartel ? " cartel" : ""}" style="background-color:${color(s.titulo)}${p ? `;background-image:url('${esc(p)}')` : ""}">${p ? rotulo : `<div class="ph">${esc(s.titulo)}</div>`}${edadHTML(s)}</div>`;
 }
 function badges(langs, sops) {
   return `<div class="badges">${langs.map(l => `<span class="b ${esc(l)}">${esc(IDIOMAS[l] || l)}</span>`).join("")}${sops.map(x => `<span class="b sop">${esc(x)}</span>`).join("")}</div>`;

@@ -46,6 +46,12 @@ h2.sec span{color:var(--dim);font:400 14px var(--sans);margin-left:8px}
 .card{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;cursor:pointer;text-decoration:none;color:inherit;display:flex;flex-direction:column;transition:transform .15s,border-color .15s}
 .card:hover{transform:translateY(-3px);border-color:var(--sol)}
 .thumb{aspect-ratio:4/3;background:#120d0a center/cover no-repeat;position:relative}
+.thumb.cartel{background-size:contain!important;background-color:#120d0a!important}
+.thumb .rotulo{position:absolute;left:0;right:0;bottom:0;padding:16px 10px 7px;font:800 15px/1.1 var(--serif);color:#fff6d6;text-shadow:1px 1px 0 #000,0 0 6px #000;
+  background:linear-gradient(transparent,rgba(0,0,0,.82));letter-spacing:.3px;text-transform:uppercase;overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
+.serie-head .thumb .rotulo{font-size:20px}
+.thumb .edad{position:absolute;top:7px;right:7px;min-width:26px;height:26px;padding:0 4px;border-radius:50%;display:grid;place-items:center;font:800 12px/1 system-ui,sans-serif;color:#fff;border:2px solid #fff;box-shadow:0 1px 4px #0008}
+.thumb .edad.eTP{background:#2f9e44;font-size:10px}.thumb .edad.e7{background:#1c7ed6}.thumb .edad.e12{background:#f2b134;color:#2a1c00}.thumb .edad.e16{background:#e8590c}.thumb .edad.e18{background:#c92a2a}
 .thumb .ph{position:absolute;inset:0;display:grid;place-items:center;padding:14px;text-align:center;font:700 20px/1.15 var(--serif);color:#251a14}
 .card .meta{padding:11px 13px 13px;display:flex;flex-direction:column;gap:6px;flex:1}
 .card .t{font-weight:650;line-height:1.25}
@@ -199,9 +205,9 @@ footer{color:var(--dim);font-size:13px;padding:40px 0 30px;border-top:1px solid 
   <div class="controles"><button class="btn pri" id="dlg-copy">Copiar</button><button class="btn" onclick="dlg.close()">Cerrar</button></div>
 </dialog>
 
-<script src="catalogo.js?v=20261210b"></script>
-<script src="cine.js?v=20261210b"></script>
-<script src="nucleo.js?v=20261210b"></script>
+<script src="catalogo.js?v=20261210c"></script>
+<script src="cine.js?v=20261210c"></script>
+<script src="nucleo.js?v=20261210c"></script>
 <script>
 "use strict";
 const app = $("#app");
@@ -226,12 +232,14 @@ function vistaInicio(real = REAL) {
     <div class="filters">
       ${chips.map(([v, l]) => `<button class="chip ${F.idioma === v ? "on" : ""}" data-idioma="${v}">${l}</button>`).join("")}
       <select id="f-sop"><option value="">Cualquier soporte</option>${SOPORTES.map(x => `<option ${F.soporte === x ? "selected" : ""}>${x}</option>`).join("")}</select>
+      <select id="f-edad"><option value="">Cualquier edad</option>${[["0","Para todos"],["7","Hasta 7 años"],["12","Hasta 12 años"],["16","Hasta 16 años"]].map(([v, l]) => `<option value="${v}" ${String(F.edad ?? "") === v ? "selected" : ""}>${l}</option>`).join("")}</select>
       <select id="f-ord"><option value="titulo">Orden alfabético</option><option value="anyo" ${F.orden === "anyo" ? "selected" : ""}>Por año</option></select>
       <input id="f-txt" type="search" placeholder="Buscar serie, estudio, año…" value="${esc(F.texto)}">
     </div>
     <div id="lista-series"></div>`;
   app.querySelectorAll("[data-idioma]").forEach(b => b.onclick = () => { F.idioma = b.dataset.idioma; guardarF(); vistaInicio(); });
   $("#f-sop").onchange = e => { F.soporte = e.target.value; guardarF(); pintarSeries(); };
+  $("#f-edad").onchange = e => { F.edad = e.target.value; guardarF(); pintarSeries(); };
   $("#f-ord").onchange = e => { F.orden = e.target.value; guardarF(); pintarSeries(); };
   $("#f-txt").oninput = e => { F.texto = e.target.value; guardarF(); pintarSeries(); };
   pintarSeries();
@@ -247,6 +255,7 @@ function pintarSeries() {
     if (F.idioma === "ca" && !L.includes("ca") && !L.includes("va")) return false;
     if (F.idioma === "otros" && !L.some(l => !["es","ca","va"].includes(l))) return false;
     if (F.soporte && !soportesDe(s).includes(F.soporte)) return false;
+    if (F.edad !== undefined && F.edad !== "" && edadNum(s.edad) > +F.edad) return false;
     if (t && ![s.titulo, s.original, s.estudio, s.pais, s.anyo, s.sinopsis].join(" ").toLowerCase().includes(t)) return false;
     return true;
   });
@@ -264,7 +273,7 @@ let CTX = null;
 /* ---------- películas (cine.js) ---------- */
 const decadaPeli = y => { y = y || 1985; return y >= 2000 ? 100 : y < 1980 ? 70 : (Math.floor(y / 10) * 10) % 100; };
 const PELIS = ((window.CINE && window.CINE.pelis) || []).map(p => ({
-  id: "cine-" + p.id, peli: true, titulo: p.titulo, anyo: p.anyo, genero: p.genero || "Otras", origen: p.origen,
+  id: "cine-" + p.id, peli: true, titulo: p.titulo, anyo: p.anyo, genero: p.genero || "Otras", origen: p.origen, edad: p.edad, cartel: p.cartel,
   portada: p.caratula || (p.yt ? `https://i.ytimg.com/vi/${p.yt}/hqdefault.jpg` : iaImg(p.id)), pais: "", sinopsis: "",
   fuentes: [p.okru ? {nombre: p.origen, idioma: [p.idioma], soporte: "Web", tipo: "okru-videos", ids: [p.okru], titulos: [p.titulo]}
           : p.yt ? {nombre: p.origen, idioma: [p.idioma], soporte: "Web", tipo: "youtube-videos", ids: [p.yt], titulos: [p.titulo]}
@@ -284,19 +293,21 @@ function vistaPeliculas() {
       ${[["todos","Todas"],["es","Castellano"],["ca","Català"],["es-419","Latino"]].map(([v, l]) => `<button class="chip ${FP.idioma === v ? "on" : ""}" data-pi="${v}">${l}</button>`).join("")}
       <select id="p-gen"><option value="">Todos los géneros</option>${generos.map(g => `<option ${FP.genero === g ? "selected" : ""}>${esc(g)}</option>`).join("")}</select>
       <select id="p-dec"><option value="">Cualquier década</option>${[70, 80, 90, 100].map(d => `<option value="${d}" ${String(FP.decada) === String(d) ? "selected" : ""}>Años ${nombreDecada(d)}</option>`).join("")}</select>
+      <select id="p-edad"><option value="">Cualquier edad</option>${[["0","Para todos"],["7","Hasta 7 años"],["12","Hasta 12 años"],["16","Hasta 16 años"]].map(([v, l]) => `<option value="${v}" ${String(FP.edad ?? "") === v ? "selected" : ""}>${l}</option>`).join("")}</select>
       <input id="p-txt" type="search" placeholder="Buscar película…" value="${esc(FP.texto)}">
     </div>
     <div id="lista-pelis"></div>`;
   app.querySelectorAll("[data-pi]").forEach(b => b.onclick = () => { FP.idioma = b.dataset.pi; store.set("dda:filtrosPelis", FP); vistaPeliculas(); });
   $("#p-gen").onchange = e => { FP.genero = e.target.value; store.set("dda:filtrosPelis", FP); pintarPelis(); };
   $("#p-dec").onchange = e => { FP.decada = e.target.value; store.set("dda:filtrosPelis", FP); pintarPelis(); };
+  $("#p-edad").onchange = e => { FP.edad = e.target.value; store.set("dda:filtrosPelis", FP); pintarPelis(); };
   $("#p-txt").oninput = e => { FP.texto = e.target.value; store.set("dda:filtrosPelis", FP); pintarPelis(); };
   pintarPelis();
 }
 function pintarPelis() {
   const t = FP.texto.trim().toLowerCase();
   const ls = PELIS.filter(p => (FP.idioma === "todos" || p.fuentes[0].idioma.includes(FP.idioma)) && (!FP.genero || p.genero === FP.genero)
-    && (!FP.decada || decadaPeli(p.anyo) === +FP.decada) && (!t || (p.titulo + " " + (p.anyo || "")).toLowerCase().includes(t)))
+    && (!FP.decada || decadaPeli(p.anyo) === +FP.decada) && (FP.edad === undefined || FP.edad === "" || edadNum(p.edad) <= +FP.edad) && (!t || (p.titulo + " " + (p.anyo || "")).toLowerCase().includes(t)))
     .sort((a, b) => nat(a.titulo, b.titulo));
   $("#lista-pelis").innerHTML = `<h2 class="sec">${ls.length} películas</h2><div class="grid">${ls.map(p => `<a class="card" href="#/serie/${esc(p.id)}">${thumbHTML(p)}<div class="meta">
     <div class="t">${esc(p.titulo)}</div><div class="s">${[p.anyo, p.genero].filter(Boolean).map(esc).join(" · ")}</div>
