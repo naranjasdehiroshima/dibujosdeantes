@@ -1318,6 +1318,16 @@ window.CINE = {
    "caratula": null
   },
   {
+   "id": "yt-aNFhnjitQ1w",
+   "yt": "aNFhnjitQ1w",
+   "titulo": "Gulliver en el país de los enanos",
+   "anyo": null,
+   "idioma": "es",
+   "origen": "YouTube",
+   "genero": "Aventuras",
+   "caratula": null
+  },
+  {
    "id": "habia-una-vez-un-circo-1972",
    "titulo": "Habia Una Vez Un Circo",
    "anyo": 1972,

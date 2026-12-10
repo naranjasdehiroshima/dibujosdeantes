@@ -152,6 +152,11 @@ footer{color:var(--dim);font-size:13px;padding:40px 0 30px;border-top:1px solid 
   .serie-head .thumb{max-width:320px}
   .serie-head h1{font-size:30px}
 }
+#pantalla:fullscreen,#pantalla:-webkit-full-screen{width:100vw;height:100vh;max-width:none;border-radius:0;background:#000}
+#pantalla:fullscreen video,#pantalla:fullscreen iframe{width:100%;height:100%;object-fit:contain}
+#pantalla.pseudo-fs{position:fixed!important;inset:0!important;z-index:9999;width:100vw!important;height:100vh!important;max-width:none!important;border-radius:0!important;background:#000;margin:0!important}
+#pantalla.pseudo-fs video,#pantalla.pseudo-fs iframe{width:100%;height:100%;object-fit:contain}
+#salir-fs{position:fixed;top:14px;right:14px;z-index:10000}
 </style>
 </head>
 <body>
@@ -192,9 +197,9 @@ footer{color:var(--dim);font-size:13px;padding:40px 0 30px;border-top:1px solid 
   <div class="controles"><button class="btn pri" id="dlg-copy">Copiar</button><button class="btn" onclick="dlg.close()">Cerrar</button></div>
 </dialog>
 
-<script src="catalogo.js?v=20261209m"></script>
-<script src="cine.js?v=20261209m"></script>
-<script src="nucleo.js?v=20261209m"></script>
+<script src="catalogo.js?v=20261209o"></script>
+<script src="cine.js?v=20261209o"></script>
+<script src="nucleo.js?v=20261209o"></script>
 <script>
 "use strict";
 const app = $("#app");
@@ -476,6 +481,25 @@ function reproducir(i, auto) {
   history.replaceState(null, "", `#/serie/${CTX.serie.id}/${CTX.fi}/${encodeURIComponent(ep.key)}`);
 }
 function marcarVisto(i) { const li = $("#ep-" + i); if (li && !$(".ok", li)) li.insertAdjacentHTML("beforeend", '<span class="ok">✓</span>'); }
+/* pantalla completa del reproductor del catálogo (con alternativa para navegadores de tele sin la API) */
+function pantallaCompletaCat() {
+  const p = $("#pantalla"); if (!p) return;
+  const fsEl = document.fullscreenElement || document.webkitFullscreenElement;
+  if (fsEl) { (document.exitFullscreen || document.webkitExitFullscreen).call(document); return; }
+  if (p.classList.contains("pseudo-fs")) { salirPseudoCat(); return; }
+  const v = p.querySelector("video");
+  const pedir = p.requestFullscreen || p.webkitRequestFullscreen;
+  if (pedir) { try { const r = pedir.call(p); if (r && r.catch) r.catch(() => pseudoCat(p)); return; } catch {} }
+  if (v && v.webkitEnterFullscreen) { try { v.webkitEnterFullscreen(); return; } catch {} }
+  pseudoCat(p);
+}
+function pseudoCat(p) {
+  p.classList.add("pseudo-fs"); document.body.classList.add("con-pseudo-fs");
+  if (!$("#salir-fs")) document.body.insertAdjacentHTML("beforeend", `<button id="salir-fs" class="btn">✕ Salir de pantalla completa</button>`);
+  $("#salir-fs").onclick = salirPseudoCat;
+}
+function salirPseudoCat() { const p = $("#pantalla"); if (p) p.classList.remove("pseudo-fs"); document.body.classList.remove("con-pseudo-fs"); const b = $("#salir-fs"); if (b) b.remove(); }
+document.addEventListener("keydown", e => { if (e.key === "Escape" || e.key === "Backspace" && document.body.classList.contains("con-pseudo-fs")) salirPseudoCat(); });
 function pintarControles(ep, actual) {
   const pant = $("#pantalla");
   if (pant && !$(".crt", pant)) pant.insertAdjacentHTML("beforeend", '<div class="crt p"></div><div class="crt s"></div><div class="crt g"></div>');
@@ -488,6 +512,7 @@ function pintarControles(ep, actual) {
     <button class="btn" id="c-next" ${i >= CTX.eps.length - 1 ? "disabled" : ""}>Siguiente ⏭</button>
     ${variasCal ? `<button class="btn" id="c-cal" title="Cambiar entre el archivo original y la copia ligera de archive.org">Calidad: ${CTX.calidad === "alta" ? "original" : "ligera"}</button>` : ""}
     <button class="btn" id="c-seg">${seguido ? "▶︎ Seguido: sí" : "▶︎ Seguido: no"}</button>
+    <button class="btn pri" id="c-fs" title="Pantalla completa">⛶ Pantalla completa</button>
     <button class="btn" id="c-crt" title="Efecto de tele de tubo">📺 CRT: ${crt ? "sí" : "no"}</button>
     ${actual ? `<span style="color:var(--dim);font-size:13px">${esc(actual.fmt || actual.name.split(".").pop())} · ${actual.size >= 1073741824 ? (actual.size / 1073741824).toFixed(1) + " GB" : Math.round(actual.size / 1048576) + " MB"}</span>` : ""}
     <span style="flex:1"></span>
@@ -496,6 +521,7 @@ function pintarControles(ep, actual) {
     ${ep.yt ? `<a class="btn" href="https://www.youtube.com/watch?v=${encodeURIComponent(ep.yt)}" target="_blank" rel="noopener">YouTube ↗</a>` : ""}
     ${ep.dm ? `<a class="btn" href="https://www.dailymotion.com/video/${encodeURIComponent(ep.dm)}" target="_blank" rel="noopener">Dailymotion ↗</a>` : ""}
     ${ep.ok ? `<a class="btn" href="https://ok.ru/video/${encodeURIComponent(ep.ok)}" target="_blank" rel="noopener">ok.ru ↗</a>` : ""}`;
+  $("#c-fs").onclick = pantallaCompletaCat;
   $("#c-prev").onclick = () => reproducir(i - 1, true);
   $("#c-next").onclick = () => reproducir(i + 1, true);
   $("#c-seg").onclick = () => { store.set("dda:seguido", !seguido); pintarControles(ep, actual); };
