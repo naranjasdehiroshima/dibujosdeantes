@@ -117,7 +117,7 @@ dialog textarea{width:100%;min-height:260px;background:#120d0a;color:var(--ink);
 #fondo{position:fixed;inset:0;z-index:-2;pointer-events:none;background:
   radial-gradient(circle at 25px 25px,#e8a33d33 6px,transparent 7px) 0 0/50px 50px,
   repeating-linear-gradient(90deg,#6b3f1d 0 18px,#7a4a22 18px 22px,#8d5a2b 22px 46px,#7a4a22 46px 50px),#6b3f1d}   /* papel pintado de los 80 */
-#fondo.estanteria{background:url("fondo-estanteria.jpg?v=1") center/cover no-repeat,
+#fondo.estanteria{background:url("fondo-estanteria.webp?v=2") center/cover no-repeat,url("fondo-estanteria.png?v=2") center/cover no-repeat,url("fondo-estanteria.jpeg?v=2") center/cover no-repeat,url("fondo-estanteria.jpg?v=2") center/cover no-repeat,
   repeating-linear-gradient(90deg,#6b3f1d 0 18px,#7a4a22 18px 22px,#8d5a2b 22px 46px,#7a4a22 46px 50px),#6b3f1d}
 #fondo.textura{background:
   radial-gradient(ellipse at 50% 35%,#0000 0,#0000 45%,#0008 100%),
@@ -163,7 +163,8 @@ footer{color:var(--dim);font-size:13px;padding:40px 0 30px;border-top:1px solid 
       <span><b>Dibujos de Antes</b><small>Dibujos, series y cine en VHS · castellano i català</small></span>
     </a>
     <nav class="tabs">
-      <a href="#/" data-tab="inicio">Series</a>
+      <a href="#/" data-tab="inicio">Dibujos</a>
+      <a href="#/series" data-tab="series">📺 Series</a>
       <a href="#/peliculas" data-tab="peliculas">🎬 Películas</a>
       <a href="tele.html">📺 La tele</a>
       <a href="tele.html#videoclub">📼 Videoclub</a>
@@ -180,7 +181,7 @@ footer{color:var(--dim);font-size:13px;padding:40px 0 30px;border-top:1px solid 
   <footer>
     <span id="ctl-fondo" style="float:right"></span>Uso privado y familiar, sin ánimo de lucro. Esta web no aloja ningún vídeo: solo enlaza y reproduce material público de
     <a href="https://archive.org" target="_blank" rel="noopener">Internet Archive</a> y YouTube, que sigue en su sitio original.
-    Si eres titular de derechos y quieres que se quite un enlace, escribe a <a href="mailto:kinoluiggi@gmail.com">kinoluiggi@gmail.com</a>.
+    Si eres titular de derechos y quieres que se quite un enlace, escribe a <a href="mailto:naranjasdehiroshima@gmail.com">naranjasdehiroshima@gmail.com</a>.
   </footer>
 </div>
 
@@ -191,24 +192,28 @@ footer{color:var(--dim);font-size:13px;padding:40px 0 30px;border-top:1px solid 
   <div class="controles"><button class="btn pri" id="dlg-copy">Copiar</button><button class="btn" onclick="dlg.close()">Cerrar</button></div>
 </dialog>
 
-<script src="catalogo.js?v=20261209e"></script>
-<script src="cine.js?v=20261209e"></script>
-<script src="nucleo.js?v=20261209e"></script>
+<script src="catalogo.js?v=20261209m"></script>
+<script src="cine.js?v=20261209m"></script>
+<script src="nucleo.js?v=20261209m"></script>
 <script>
 "use strict";
 const app = $("#app");
 const dlg = $("#dlg");
 /* ---------- vista: catálogo ---------- */
 const F = store.get("dda:filtros", {idioma: "todos", soporte: "", texto: "", orden: "titulo"});
-function vistaInicio() {
+let REAL = false;                                   // true: sección de series de imagen real
+const LISTA = () => REAL ? SERIES_REAL : CAT;
+function vistaInicio(real = REAL) {
+  REAL = real;
   const p = progreso();
   const seguir = Object.entries(p).filter(([, v]) => v.d && v.t / v.d < 0.92 && v.t > 30).sort((a, b) => b[1].ts - a[1].ts).slice(0, 10);
   const chips = [["todos","Todos"],["es","Castellano"],["ca","Català"],["otros","Otros idiomas"]];
   app.innerHTML = `
-    ${PELIS.length ? `<a href="#/peliculas" class="card" style="flex-direction:row;align-items:center;gap:14px;padding:12px 16px;margin-top:18px;text-decoration:none">
+    ${REAL ? `<h2 class="sec" style="margin-top:22px">📺 Series de los 80 y 90 <span>de imagen real, aparte de los dibujos · también en <a href="tele.html#series/1">la tele</a></span></h2>` : ""}
+    ${!REAL && PELIS.length ? `<a href="#/peliculas" class="card" style="flex-direction:row;align-items:center;gap:14px;padding:12px 16px;margin-top:18px;text-decoration:none">
       <span style="font-size:30px">🎬</span><span><b>${PELIS.length} películas en VHS</b><br><span class="s" style="color:var(--dim)">Cine de los 70, 80 y 90: videoclub, venta y grabaciones de la tele</span></span><span style="margin-left:auto" class="btn">Ver películas →</span></a>` : ""}
     ${seguir.length ? `<h2 class="sec">Seguir viendo</h2><div class="cont">${seguir.map(([k, v]) => {
-      const s = CAT.find(x => x.id === v.serie); if (!s) return "";
+      const s = LISTA().find(x => x.id === v.serie); if (!s) return "";
       return `<a class="card" href="#/serie/${esc(s.id)}/${v.fuente}/${encodeURIComponent(k)}">${thumbHTML(s)}<div class="bar"><i style="width:${Math.round(100 * v.t / v.d)}%"></i></div><div class="meta"><div class="t">${esc(s.titulo)}</div><div class="s">${esc(v.titulo)}</div></div></a>`;
     }).join("")}</div>` : ""}
     <div class="filters">
@@ -227,8 +232,8 @@ function vistaInicio() {
 function guardarF() { store.set("dda:filtros", F); }
 function pintarSeries() {
   const t = F.texto.trim().toLowerCase();
-  const pend = CAT.filter(s => !sintonizable(s)).length;
-  let ls = CAT.filter(s => {
+  const pend = LISTA().filter(s => !sintonizable(s)).length;
+  let ls = LISTA().filter(s => {
     if (!F.pendientes && !sintonizable(s)) return false;
     const L = idiomasDe(s);
     if (F.idioma === "es" && !L.includes("es")) return false;
@@ -239,7 +244,7 @@ function pintarSeries() {
     return true;
   });
   ls.sort(F.orden === "anyo" ? (a, b) => (a.anyo || 9999) - (b.anyo || 9999) || nat(a.titulo, b.titulo) : (a, b) => nat(a.titulo, b.titulo));
-  $("#lista-series").innerHTML = `<h2 class="sec">Series <span>${ls.length} ${F.pendientes ? "" : "con vídeo"}${pend ? ` · <a href="#" id="ver-pend">${F.pendientes ? "ocultar" : "mostrar también"} las ${pend} pendientes de encontrar</a>` : ""}</span></h2>
+  $("#lista-series").innerHTML = `<h2 class="sec">${REAL ? "Series de tele" : "Series de dibujos"} <span>${ls.length} ${F.pendientes ? "" : "con vídeo"}${pend ? ` · <a href="#" id="ver-pend">${F.pendientes ? "ocultar" : "mostrar también"} las ${pend} pendientes de encontrar</a>` : ""}</span></h2>
     <div class="grid">${ls.map(s => `<a class="card" href="#/serie/${esc(s.id)}">${thumbHTML(s)}<div class="meta">
       <div class="t">${esc(s.titulo)}</div>
       <div class="s">${[s.anyo, s.pais].filter(Boolean).map(esc).join(" · ")}</div>
@@ -292,9 +297,12 @@ function pintarPelis() {
 }
 
 function vistaSerie(sid, fi = 0, epKey = null) {
-  const s = CAT.find(x => x.id === sid) || PELIS.find(x => x.id === sid);
+  const s = CAT_TODO.find(x => x.id === sid) || PELIS.find(x => x.id === sid);
   if (!s) { app.innerHTML = `<p class="carga">No encuentro esa serie. <a href="#/">Volver</a></p>`; return; }
   fi = Math.min(+fi || 0, s.fuentes.length - 1);
+  if (!+fi && s.fuentes[0] && s.fuentes[0].tipo === "youtube-busqueda") {   // siempre primero una versión que se pueda ver
+    const k = s.fuentes.findIndex(x => x.tipo !== "youtube-busqueda"); if (k > 0) fi = k;
+  }
   const f = s.fuentes[fi];
   app.innerHTML = `
     <section class="serie-head">
@@ -642,7 +650,7 @@ window.addEventListener("message", e => {
 function ruta() {
   const h = location.hash.replace(/^#\/?/, "");
   const [a, b, c, ...d] = h.split("/");
-  const tab = a === "buscar" ? "buscar" : (a === "peliculas" || (a === "serie" && (b || "").startsWith("cine-"))) ? "peliculas" : "inicio";
+  const tab = a === "buscar" ? "buscar" : (a === "series" || (a === "serie" && SERIES_REAL.some(s => s.id === b))) ? "series" : (a === "peliculas" || (a === "serie" && (b || "").startsWith("cine-"))) ? "peliculas" : "inicio";
   document.querySelectorAll("nav.tabs a[data-tab]").forEach(x => x.classList.toggle("on", x.dataset.tab === tab));
   if (a === "serie" && b) {
     if (CTX && CTX.serie.id === b && String(CTX.fi) === String(+c || 0) && d.length) {
@@ -653,7 +661,8 @@ function ruta() {
     vistaSerie(b, c, d.length ? decodeURIComponent(d.join("/")) : null);
   } else if (a === "buscar") vistaBuscar();
   else if (a === "peliculas") vistaPeliculas();
-  else vistaInicio();
+  else if (a === "series") vistaInicio(true);
+  else vistaInicio(false);
   window.scrollTo(0, 0);
 }
 window.addEventListener("hashchange", ruta);

@@ -84,6 +84,16 @@ window.CINE = {
    "caratula": null
   },
   {
+   "id": "okru-abracadabra",
+   "okru": "13387922475572",
+   "titulo": "Abracadabra (primer doblaje)",
+   "anyo": 1993,
+   "idioma": "es-419",
+   "origen": "ok.ru",
+   "genero": "Fantástico",
+   "caratula": "https://iv.okcdn.ru/i?r=BDFSTM1h2o92P_v-s8DgGlgY-llvXqsSsLzNdcJjmBk9pzeHssjNGeQoUMcR1MDn1Zo&fn=external_8"
+  },
+  {
    "id": "academia-mortuoria-edicion-videoclub",
    "titulo": "Academia Mortuoria",
    "anyo": 1988,
@@ -264,6 +274,16 @@ window.CINE = {
    "caratula": "https://iiif.archive.org/image/iiif/3/coleccion-de-caratula-de-vhs-beta%2FATERRIZA_COMO_PUEDAS_BETA.jpg/full/420,/0/default.jpg"
   },
   {
+   "id": "okru-atlantis",
+   "okru": "15547469662960",
+   "titulo": "Atlantis: el imperio perdido",
+   "anyo": 2001,
+   "idioma": "es-419",
+   "origen": "ok.ru",
+   "genero": "Animación",
+   "caratula": "https://iv.okcdn.ru/videoPreview?id=17748280019696&type=37&idx=2&scl=4&tkn=Os1CuvijpYIYrvNHOr06VDGMT0Y&fn=external_8"
+  },
+  {
    "id": "atraccion-diabolica-videoclub-1988-50fps-2000kps",
    "titulo": "Atraccion Diabolica",
    "anyo": 1988,
@@ -288,6 +308,16 @@ window.CINE = {
    "idioma": "es-419",
    "origen": "VHS",
    "genero": "Acción",
+   "caratula": null
+  },
+  {
+   "id": "yt-1nETx9VM6ys",
+   "yt": "1nETx9VM6ys",
+   "titulo": "Babar a la selva",
+   "anyo": 1989,
+   "idioma": "ca",
+   "origen": "TV",
+   "genero": "Animación",
    "caratula": null
   },
   {
@@ -370,6 +400,16 @@ window.CINE = {
    "origen": "VHS",
    "genero": "Terror",
    "caratula": null
+  },
+  {
+   "id": "okru-cancion-del-sur",
+   "okru": "5781761624637",
+   "titulo": "Canción del sur",
+   "anyo": 1946,
+   "idioma": "es-419",
+   "origen": "ok.ru",
+   "genero": "Animación",
+   "caratula": "https://iv.okcdn.ru/videoPreview?id=4843301112381&type=37&idx=3&tkn=tA4ijaqn77tebwhnm5z-y_P810Y&fn=external_8"
   },
   {
    "id": "casino-1995-espanol-latino-tv-rip-fullscreen",
@@ -687,6 +727,16 @@ window.CINE = {
    "caratula": null
   },
   {
+   "id": "yt-0YFeCg_dP_M",
+   "yt": "0YFeCg_dP_M",
+   "titulo": "Dos anys de vacances",
+   "anyo": 1982,
+   "idioma": "ca",
+   "origen": "TV",
+   "genero": "Animación",
+   "caratula": null
+  },
+  {
    "id": "dos-policias-rebeldes-1995-espanol-latino-doblaje-original-tv-rip-fullscreen",
    "titulo": "Dos Policías Rebeldes",
    "anyo": 1995,
@@ -750,6 +800,16 @@ window.CINE = {
    "caratula": null
   },
   {
+   "id": "okru-caldero-4k",
+   "okru": "14406783929070",
+   "titulo": "El caldero mágico (4K, doblaje latino)",
+   "anyo": 1985,
+   "idioma": "es-419",
+   "origen": "ok.ru",
+   "genero": "Animación",
+   "caratula": "https://archive.org/services/img/chernij.-kotel.-1985.-divx.-dvdrip-kinozal.-tv_202602"
+  },
+  {
    "id": "el-caso-de-la-viuda-negra-edicion-videoclub",
    "titulo": "El Caso De La Viuda Negra",
    "anyo": 1987,
@@ -786,6 +846,16 @@ window.CINE = {
    "caratula": null
   },
   {
+   "id": "okru-dragon-chiflado",
+   "okru": "2711987620568",
+   "titulo": "El dragón chiflado",
+   "anyo": 1941,
+   "idioma": "es-419",
+   "origen": "ok.ru",
+   "genero": "Animación",
+   "caratula": "https://iv.okcdn.ru/videoPreview?id=1692036106968&type=32&idx=15&tkn=S11A4EJqNLnmrZ5A39fgSoXV5Gc&fn=external_8"
+  },
+  {
    "id": "el-experimento-filadelfia-videoclub-1984-60fps-3000kps",
    "titulo": "El Experimento Filadelfia",
    "anyo": 1984,
@@ -802,6 +872,16 @@ window.CINE = {
    "origen": "VHS",
    "genero": "Acción",
    "caratula": "https://iiif.archive.org/image/iiif/3/coleccion-de-caratula-de-vhs-beta%2FEL_FUGITIVO.JPG/full/420,/0/default.jpg"
+  },
+  {
+   "id": "yt-DfTO_mJmeJ4",
+   "yt": "DfTO_mJmeJ4",
+   "titulo": "El gat amb botes",
+   "anyo": 1969,
+   "idioma": "ca",
+   "origen": "TV",
+   "genero": "Animación",
+   "caratula": null
   },
   {
    "id": "okru-el-gato-que-vino-del-espacio",
@@ -973,6 +1053,16 @@ window.CINE = {
    "idioma": "es",
    "origen": "VHS de videoclub",
    "genero": "Terror",
+   "caratula": null
+  },
+  {
+   "id": "yt-XVEBXu7Ages",
+   "yt": "XVEBXu7Ages",
+   "titulo": "El rei lleó",
+   "anyo": 1966,
+   "idioma": "ca",
+   "origen": "TV",
+   "genero": "Animación",
    "caratula": null
   },
   {
@@ -1273,6 +1363,16 @@ window.CINE = {
    "caratula": null
   },
   {
+   "id": "yt-QpkpGmR1QEs",
+   "yt": "QpkpGmR1QEs",
+   "titulo": "Històries d'Andròmeda",
+   "anyo": 1982,
+   "idioma": "ca",
+   "origen": "TV",
+   "genero": "Animación",
+   "caratula": null
+  },
+  {
    "id": "house-ii",
    "titulo": "House II",
    "anyo": 1987,
@@ -1342,6 +1442,16 @@ window.CINE = {
    "idioma": "es",
    "origen": "VHS",
    "genero": "Aventuras",
+   "caratula": null
+  },
+  {
+   "id": "yt-eO7ekUkcXQA",
+   "yt": "eO7ekUkcXQA",
+   "titulo": "L'ocell blau",
+   "anyo": 1980,
+   "idioma": "ca",
+   "origen": "TV",
+   "genero": "Animación",
    "caratula": null
   },
   {
@@ -1567,6 +1677,16 @@ window.CINE = {
    "idioma": "es-419",
    "origen": "VHS",
    "genero": "Acción",
+   "caratula": null
+  },
+  {
+   "id": "yt-vrNtC8G6hjs",
+   "yt": "vrNtC8G6hjs",
+   "titulo": "Les aventures de Tom Sawyer",
+   "anyo": 1980,
+   "idioma": "ca",
+   "origen": "TV",
+   "genero": "Animación",
    "caratula": null
   },
   {
@@ -2093,6 +2213,16 @@ window.CINE = {
    "caratula": null
   },
   {
+   "id": "okru-ritmo-y-melodia",
+   "okru": "2615686793944",
+   "titulo": "Ritmo y melodía",
+   "anyo": 1948,
+   "idioma": "es-419",
+   "origen": "ok.ru",
+   "genero": "Animación",
+   "caratula": "https://iv.okcdn.ru/i?r=BDFSTM1h2o92P_v-s8DgGlgYrU6DQGOg1RtrmeP7P0r5BePp2LQ0wuLLf2FQH2QdMQA&fn=external_8"
+  },
+  {
    "id": "rh-1973-open-matte-35mm",
    "titulo": "Robin Hood (copia en 35 mm)",
    "anyo": 1973,
@@ -2497,6 +2627,16 @@ window.CINE = {
    "idioma": "es",
    "origen": "VHS de videoclub",
    "genero": "Terror",
+   "caratula": null
+  },
+  {
+   "id": "yt-oshsVqTzIls",
+   "yt": "oshsVqTzIls",
+   "titulo": "VIP, el meu germà superhome",
+   "anyo": 1968,
+   "idioma": "ca",
+   "origen": "TV",
+   "genero": "Animación",
    "caratula": null
   },
   {

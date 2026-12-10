@@ -1,6 +1,8 @@
 /* Núcleo compartido: red, archive.org, episodios, progreso. Lo usan index.html y tele.html */
 "use strict";
-const CAT = (window.CATALOGO || []);
+const CAT_TODO = (window.CATALOGO || []);
+const CAT = CAT_TODO.filter(s => !s.real);            // animación
+const SERIES_REAL = CAT_TODO.filter(s => s.real);    // series de imagen real (sección aparte)
 const $ = (s, el = document) => el.querySelector(s);
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const nat = (a, b) => String(a).localeCompare(String(b), "es", {numeric: true, sensitivity: "base"});
