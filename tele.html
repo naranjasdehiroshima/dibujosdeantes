@@ -358,9 +358,9 @@ body.es-tv .tv:not(.sin-crt) .screen{border-radius:0!important}
 <main id="app"></main>
 <button class="salir-fs" onclick="salirPseudo()">✕ Salir de pantalla completa</button>
 
-<script src="catalogo.js?v=20261209t"></script>
-<script src="cine.js?v=20261209t"></script>
-<script src="nucleo.js?v=20261209t"></script>
+<script src="catalogo.js?v=20261209v"></script>
+<script src="cine.js?v=20261209v"></script>
+<script src="nucleo.js?v=20261209v"></script>
 <script>
 "use strict";
 const app = $("#app");
@@ -872,13 +872,13 @@ function vigilarYT() {                                                    // si 
   T.ytEstado = null;
   T.tYT = setTimeout(() => { if (T && T.on && T.token === tok && !T.ytOk && !T.ytPausado && T.ytEstado === 3) saltarYT(); }, 20000);   // atascado cargando
 }
-function sinSubtitulos(win) {                                              // subtítulos desactivados por defecto
-  if (T) T.ccFuera = true;
-  for (const m of [{func: "unloadModule", args: ["captions"]}, {func: "unloadModule", args: ["cc"]}])
-    try { win.postMessage(JSON.stringify({event: "command", ...m}), "*"); } catch {}
+function sinSubtitulos(win) {                                              // subtítulos desactivados: YouTube los vuelve a cargar en cada vídeo, así que se insiste
+  const env = m => { try { win.postMessage(JSON.stringify({event: "command", ...m}), "*"); } catch {} };
+  const quitar = () => { env({func: "setOption", args: ["captions", "track", {}]}); env({func: "unloadModule", args: ["captions"]}); env({func: "unloadModule", args: ["cc"]}); };
+  quitar(); for (const ms of [800, 2500, 6000]) setTimeout(quitar, ms);
 }
 function escucharYT() {
-  if (T) T.ccFuera = false;
+  if (T) { T.ccVideo = null; T.ccEstado = null; }
   const f = $("#medio iframe"); if (!f) return;
   vigilarYT();
   f.addEventListener("load", () => { try { f.contentWindow.postMessage(JSON.stringify({event: "listening", id: 1, channel: "widget"}), "*"); } catch {} });
@@ -886,7 +886,16 @@ function escucharYT() {
 window.addEventListener("message", e => {
   if (!/youtube(-nocookie)?\.com$/.test(new URL(e.origin).hostname)) return;
   let d; try { d = typeof e.data === "string" ? JSON.parse(e.data) : e.data; } catch { return; }
-  if (d && (d.event === "onReady" || (d.info && d.info.playerState === 1 && !T.ccFuera))) sinSubtitulos(e.source);
+  if (d && T) {                                                           // al estar listo, al cambiar de vídeo y cada vez que empieza a reproducir
+    const inf0 = d.info && typeof d.info === "object" ? d.info : {};
+    const vid = (inf0.videoData && inf0.videoData.video_id) || (typeof inf0.playlistIndex === "number" ? "i" + inf0.playlistIndex : null);
+    const est = typeof inf0.playerState === "number" ? inf0.playerState : (d.event === "onStateChange" ? d.info : null);
+    let toca = d.event === "onReady" || d.event === "onApiChange";
+    if (vid && vid !== T.ccVideo) { T.ccVideo = vid; toca = true; }
+    if (est === 1 && T.ccEstado !== 1) toca = true;
+    if (est !== null && est !== undefined) T.ccEstado = est;
+    if (toca) sinSubtitulos(e.source);
+  }
   if (!T || !T.on) return;
   if (d && d.event === "onError") { saltarYT(); return; }
   const inf = d && d.info && typeof d.info === "object" ? d.info : null;

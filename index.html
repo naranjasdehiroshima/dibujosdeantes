@@ -198,9 +198,9 @@ footer{color:var(--dim);font-size:13px;padding:40px 0 30px;border-top:1px solid 
   <div class="controles"><button class="btn pri" id="dlg-copy">Copiar</button><button class="btn" onclick="dlg.close()">Cerrar</button></div>
 </dialog>
 
-<script src="catalogo.js?v=20261209t"></script>
-<script src="cine.js?v=20261209t"></script>
-<script src="nucleo.js?v=20261209t"></script>
+<script src="catalogo.js?v=20261209v"></script>
+<script src="cine.js?v=20261209v"></script>
+<script src="nucleo.js?v=20261209v"></script>
 <script>
 "use strict";
 const app = $("#app");
@@ -669,11 +669,22 @@ document.addEventListener("load", e => {
   const f = e.target; if (!(f instanceof HTMLIFrameElement) || !/youtube/.test(f.src)) return;
   try { f.contentWindow.postMessage(JSON.stringify({event: "listening", id: 1, channel: "widget"}), "*"); } catch {}
 }, true);
+const CC_YT = new WeakMap();
 window.addEventListener("message", e => {
   if (!/youtube(-nocookie)?\.com$/.test(new URL(e.origin).hostname)) return;
   let d; try { d = typeof e.data === "string" ? JSON.parse(e.data) : e.data; } catch { return; }
-  if (d && (d.event === "onReady" || (d.info && d.info.playerState === 1)))
-    for (const m of ["captions", "cc"]) try { e.source.postMessage(JSON.stringify({event: "command", func: "unloadModule", args: [m]}), "*"); } catch {}
+  if (!d || !e.source) return;
+  const inf = d && d.info && typeof d.info === "object" ? d.info : {};
+  const vid = (inf.videoData && inf.videoData.video_id) || (typeof inf.playlistIndex === "number" ? "i" + inf.playlistIndex : null);
+  const src = e.source; if (!CC_YT.has(src)) CC_YT.set(src, {}); const cc = CC_YT.get(src);
+  let toca = d && (d.event === "onReady" || d.event === "onApiChange");
+  if (vid && vid !== cc.v) { cc.v = vid; toca = true; }
+  if (inf.playerState === 1 && cc.e !== 1) toca = true;
+  if (typeof inf.playerState === "number") cc.e = inf.playerState;
+  if (!toca) return;
+  const env = m => { try { src.postMessage(JSON.stringify({event: "command", ...m}), "*"); } catch {} };
+  const quitar = () => { env({func: "setOption", args: ["captions", "track", {}]}); env({func: "unloadModule", args: ["captions"]}); env({func: "unloadModule", args: ["cc"]}); };
+  quitar(); for (const ms of [800, 2500, 6000]) setTimeout(quitar, ms);
 });
 
 /* ---------- rutas ---------- */
