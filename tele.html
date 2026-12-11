@@ -346,6 +346,7 @@ body.es-tv .tv .screen .fx.glass{display:none!important}
 .gramola .g-panel{margin-top:16px;background:#f3ead3;border-radius:12px;padding:12px;box-shadow:inset 0 0 0 3px #c9b88f,0 4px 10px #0006;color:#2a1a10}
 .gramola .g-discos{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px}
 .gramola .g-discos button{flex:1 1 auto;background:#2a1a10;color:#ffe9b0;border:0;border-radius:6px;padding:8px 10px;font:600 13px var(--sans);cursor:pointer}
+.gramola .g-discos select{flex:1 1 140px;padding:8px;border-radius:6px;border:0;font:600 13px var(--sans);background:#ffe9b0;color:#2a1a10;cursor:pointer}
 .gramola .g-discos button.on{background:#d8202c;color:#fff}
 .gramola .g-titulos{display:grid;grid-template-columns:1fr 1fr;gap:5px;max-height:250px;overflow:auto;padding:2px}
 .gramola .g-titulos input{grid-column:1/-1;padding:7px 10px;border:1px solid #c9b88f;border-radius:6px;font:14px var(--sans);background:#fffdf6}
@@ -408,9 +409,9 @@ body.es-tv .tv:not(.sin-crt) .screen{border-radius:0!important}
 <main id="app"></main>
 <button class="salir-fs" onclick="salirPseudo()">✕ Salir de pantalla completa</button>
 
-<script src="catalogo.js?v=20261210m"></script>
-<script src="cine.js?v=20261210m"></script>
-<script src="nucleo.js?v=20261210m"></script>
+<script src="catalogo.js?v=20261210n"></script>
+<script src="cine.js?v=20261210n"></script>
+<script src="nucleo.js?v=20261210n"></script>
 <script>
 /* modo niños: se esconden las salas para mayores y aparece el candado */
 (() => {
@@ -577,7 +578,7 @@ function vistaTele(era, canalInicial, modo = "dibujos") {
         <div class="g-corona">${modo === "scopitone" ? `<span class="g-neon">SCOPITONE</span><small>gramola de películas · 16 mm</small>` : `<span class="g-neon">GRAMOLA</span><small>videoclips · elige década y canción</small>`}</div>
         <div class="screen-wrap">${pantallaHTML()}</div>
         <div class="g-panel">
-          <div class="g-discos">${lista.map((s, i) => `<button data-c="${i + 1}" class="${i + 1 === T.canal ? "on" : ""}">${esc(s.titulo)}</button>`).join("")}</div>
+          <div class="g-discos">${lista.map((s, i) => `<button data-c="${i + 1}" class="${i + 1 === T.canal ? "on" : ""}">${esc(s.titulo)}</button>`).join("")}${modo === "gramola" ? selectorAnyos() : ""}</div>
           <div class="g-titulos" id="g-titulos"><p>Pulsa ⏻ o elige un disco para ver las canciones.</p></div>
           <div class="g-mandos"><button id="b-chm" title="Disco anterior">◀</button><button id="b-chp" title="Disco siguiente">▶</button><button id="b-vm">VOL −</button><button id="b-vp">VOL +</button><button id="b-pp">⏯</button><button id="b-fs" title="Pantalla completa">⛶</button><button id="b-azar" class="${gramAzar() ? "on" : ""}" title="Aleatorio (tecla R)">🔀 Aleatorio</button><button id="b-pwr" class="g-pwr">⏻</button></div>
           <div class="g-moneda"><i></i><span>INSERTE MONEDA · 1 PTA</span></div>
@@ -622,7 +623,8 @@ function vistaTele(era, canalInicial, modo = "dibujos") {
   </section>`;
   pintarGuia();
   aplicarCRT();
-  document.querySelectorAll(".g-discos [data-c]").forEach(el => el.onclick = () => { if (!T.on) { T.canal = +el.dataset.c; encender(); } else sintonizar(+el.dataset.c); });
+  document.querySelectorAll(".g-discos [data-c]").forEach(el => el.onclick = () => { T.lista = T.lista.filter(c => !c.esAnyo); T.gAnyo = null; const sa = $("#g-anyo"); if (sa) sa.value = ""; if (!T.on) { T.canal = +el.dataset.c; encender(); } else sintonizar(+el.dataset.c); });
+  if ($("#g-anyo")) $("#g-anyo").onchange = e => ponerAnyo(+e.target.value || null);
   $("#btn-on").onclick = encender;
   $("#msg").onclick = () => { if (T.on) { setMsg(""); pausa(); } };
   $("#screen").ondblclick = e => { e.preventDefault(); pantallaCompleta(); };
@@ -652,6 +654,27 @@ function vistaTele(era, canalInicial, modo = "dibujos") {
   }
   ahora();
   if (!lista.length) setMsg(modo === "navidad" ? "No hay canales de Navidad: falta subir el cine.js nuevo (o recarga la página)." : "No hay canales de esta década todavía.");
+}
+
+/* gramola: elegir un año concreto (junta las canciones de ese año de todos los discos) */
+function anyosGramola() {
+  const n = {}; for (const c of (CINE.gramola || [])) for (const it of c.items) if (it.y) n[it.y] = (n[it.y] || 0) + 1;
+  return Object.keys(n).map(Number).filter(y => n[y] >= 3).sort((a, b) => a - b).map(y => [y, n[y]]);
+}
+function selectorAnyos() {
+  return `<select id="g-anyo" title="Solo canciones de un año"><option value="">📅 Elegir año…</option>${anyosGramola().map(([y, k]) => `<option value="${y}" ${T && T.gAnyo === y ? "selected" : ""}>${y} (${k})</option>`).join("")}</select>`;
+}
+function ponerAnyo(y) {
+  T.lista = T.lista.filter(c => !c.esAnyo);
+  if (!y) { T.gAnyo = null; return sintonizar(1); }
+  const items = []; const vistos = new Set();
+  for (const c of (CINE.gramola || [])) for (const it of c.items) if (it.y === y && !vistos.has(it.ok || it.yt)) { vistos.add(it.ok || it.yt); items.push(it); }
+  items.sort((a, b) => a.titulo.localeCompare(b.titulo));
+  T.gAnyo = y;
+  T.lista.push({id: "gram-anyo-" + y, esAnyo: true, titulo: "Año " + y, anyo: y, emision: y,
+    fuentes: [{nombre: "Año " + y, idioma: ["en"], soporte: "Vídeo", calidad: items.length + " canciones", tipo: "mixto", items}]});
+  T.gFiltro = "";
+  if (!T.on) { T.canal = T.lista.length; encender(); } else sintonizar(T.lista.length);
 }
 
 function pintarSelector() {
