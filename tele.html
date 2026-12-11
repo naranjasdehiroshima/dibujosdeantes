@@ -409,9 +409,9 @@ body.es-tv .tv:not(.sin-crt) .screen{border-radius:0!important}
 <main id="app"></main>
 <button class="salir-fs" onclick="salirPseudo()">✕ Salir de pantalla completa</button>
 
-<script src="catalogo.js?v=20261210o"></script>
-<script src="cine.js?v=20261210o"></script>
-<script src="nucleo.js?v=20261210o"></script>
+<script src="catalogo.js?v=20261210s"></script>
+<script src="cine.js?v=20261210s"></script>
+<script src="nucleo.js?v=20261210s"></script>
 <script>
 /* modo niños: se esconden las salas para mayores y aparece el candado */
 (() => {
@@ -858,7 +858,7 @@ function codificar(seg = 7) {
 /* cambia lo que hay en la pantalla parando de verdad lo anterior (un <video> quitado de la página puede seguir sonando) */
 function setMedio(html) {
   const m = $("#medio"); if (!m) return;
-  clearTimeout(T && T.tSig);
+  clearTimeout(T && T.tSig); if (T) { clearTimeout(T.okVig); T.ytFin = false; }
   for (const v of m.querySelectorAll("video")) {
     v.onloadedmetadata = v.onplaying = v.onerror = v.onended = v.ontimeupdate = v.onpause = v.onclick = null;
     v.dataset.fuera = "1";
@@ -993,10 +993,12 @@ function vistaMusica() {
 window.addEventListener("message", e => {
   let h = ""; try { h = new URL(e.origin).hostname; } catch {} if (!/(^|\.)ok\.ru$/.test(h)) return;
   if (!T || !T.on || T.okFin) return;
-  const f = $("#medio iframe"); if (!f || e.source !== f.contentWindow) return;
+  const f = $("#medio iframe"); if (!f || !/ok\.ru/.test(f.src)) return;   // (los avisos pueden venir de un marco interior del reproductor, p. ej. durante un anuncio)
   let d; try { d = typeof e.data === "string" ? JSON.parse(e.data) : e.data; } catch { return; }
   if (!d || !d.event) return;
-  const acabado = /^(ended|end|completed|complete|finish(ed)?)$/i.test(d.event) || (d.event === "timeupdate" && d.duration > 20 && d.time >= d.duration - 0.8);
+  if (d.event === "timeupdate" && d.duration > 20) { T.okUlt = {t: d.time, dur: d.duration, cuando: Date.now()}; clearTimeout(T.okVig);
+    if (d.time >= d.duration - 1.5) T.okVig = setTimeout(() => { if (T && T.on && !T.okFin) { T.okFin = true; siguienteCap(); } }, 3500); }   // por si no llega el aviso de fin
+  const acabado = /^(ended|end|completed|complete|finish(ed)?)$/i.test(d.event) || (d.event === "timeupdate" && d.duration > 20 && d.time >= d.duration - 0.3);
   if (acabado) { T.okFin = true; setTimeout(() => { if (T && T.on) siguienteCap(); }, 700); }
 });
 
@@ -1048,7 +1050,8 @@ window.addEventListener("message", e => {
   if (inf && (inf.playerState === 1 || inf.currentTime > 0.5)) { T.ytOk = true; T.saltos = 0; }
   const st = d && d.info && typeof d.info === "object" ? d.info.playerState : (d && d.event === "onStateChange" ? d.info : undefined);
   if (st === undefined || !T || !T.on) return;
-  if (st === 0 && T.datos && T.datos.tipo === "yt") siguienteCap();          // vídeo suelto terminado: siguiente
+  const epAct = T.datos && T.datos.eps && T.datos.eps[T.epIdx];
+  if (st === 0 && T.datos && (T.datos.tipo === "yt" || (epAct && epAct.yt)) && !T.ytFin) { T.ytFin = true; setTimeout(() => { if (T && T.on) siguienteCap(); }, 500); }   // vídeo suelto terminado: siguiente
   else if (st === 2 && !T.ytPausado) { T.ytPausado = true; marcarPausa(); }
   else if (st === 1 && T.ytPausado) { T.ytPausado = false; marcarPausa(); }
 });
