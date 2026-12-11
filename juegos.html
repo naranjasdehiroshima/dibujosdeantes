@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Videojuegos · Dibujos de Antes</title>
+<style>
+:root{--sans:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;--pix:"Courier New",ui-monospace,monospace}
+*{box-sizing:border-box}
+html,body{margin:0;min-height:100%;color:#f4ecff;font:16px/1.45 var(--sans);background:#0a0614}
+/* fondo: moqueta de salón recreativo */
+body{background:
+  radial-gradient(circle at 20% 30%,#ff2bd61f 0 2px,transparent 3px) 0 0/34px 34px,
+  radial-gradient(circle at 70% 70%,#24e1ff22 0 3px,transparent 4px) 0 0/52px 52px,
+  conic-gradient(from 45deg at 50% 50%,#ffe14d14 0 25%,transparent 0 50%,#ff2bd614 0 75%,transparent 0) 0 0/90px 90px,
+  linear-gradient(160deg,#170a2e,#0b0618 55%,#06030c)}
+a{color:inherit}
+.top{display:flex;align-items:center;gap:14px;flex-wrap:wrap;padding:12px 18px;background:#06030cdd;border-bottom:1px solid #ffffff1a;position:sticky;top:0;z-index:5}
+.top .volver{text-decoration:none;opacity:.8}
+.top h1{margin:0;font:900 26px var(--pix);letter-spacing:.08em;color:#ffe14d;text-shadow:0 0 8px #ff8a00,3px 3px 0 #ff2bd6}
+.sist{display:flex;gap:6px;flex-wrap:wrap}
+.sist button{border:2px solid #ffffff33;background:#140b26;color:#e9ddff;border-radius:999px;padding:6px 12px;font:600 14px var(--sans);cursor:pointer}
+.sist button.on{background:#ffe14d;color:#1a0d00;border-color:#ffe14d;box-shadow:0 0 12px #ffe14d88}
+.sist button:focus-visible{outline:3px solid #24e1ff}
+main{display:grid;grid-template-columns:minmax(0,1fr) 360px;gap:22px;padding:22px;max-width:1500px;margin:auto}
+@media (max-width:1000px){main{grid-template-columns:1fr}}
+/* ---- máquinas ---- */
+.maquina{position:relative;margin:auto;width:min(900px,100%)}
+.pantalla{position:relative;background:#000;aspect-ratio:4/3;overflow:hidden}
+.pantalla iframe{position:absolute;inset:0;width:100%;height:100%;border:0;background:#000}
+.pantalla .lineas{position:absolute;inset:0;pointer-events:none;background:repeating-linear-gradient(0deg,#0000 0 2px,rgba(0,0,0,.25) 2px 3px);z-index:2}
+.pantalla.sin-lineas .lineas{display:none}
+.pantalla .portada{position:absolute;inset:0;display:grid;place-items:center;text-align:center;padding:20px;background:radial-gradient(#1b1040,#000);font:700 22px var(--pix);color:#9ff;cursor:pointer}
+.pantalla .portada b{display:block;font-size:28px;color:#ffe14d;margin-bottom:10px;text-shadow:0 0 10px #ff8a00}
+.pantalla .portada small{display:block;margin-top:14px;font:14px var(--sans);color:#ccc}
+.parpadea{animation:parp 1s steps(2) infinite}@keyframes parp{50%{opacity:0}}
+/* recreativa */
+.m-recreativa{padding:0 60px 40px;background:linear-gradient(90deg,#120a2c,#2a1660 12%,#2a1660 88%,#120a2c);border-radius:16px 16px 6px 6px;box-shadow:0 20px 40px #000c,inset 0 0 0 4px #000}
+.m-recreativa .marquesina{margin:0 -60px 18px;padding:16px 10px;text-align:center;font:900 30px var(--pix);letter-spacing:.06em;color:#fff;background:linear-gradient(#ff2bd6,#7a2bff);border-radius:16px 16px 0 0;text-shadow:0 0 10px #fff,3px 3px 0 #2b0050;box-shadow:inset 0 -6px 0 #0006,0 0 26px #ff2bd666;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.m-recreativa .bisel{padding:22px;background:#000;border-radius:10px;box-shadow:inset 0 0 0 3px #333,inset 0 0 30px #000}
+.m-recreativa .panel{margin:18px -30px 0;height:80px;border-radius:8px;background:linear-gradient(#3a3a46,#1b1b22);position:relative;box-shadow:inset 0 3px 0 #fff2}
+.m-recreativa .panel::before{content:"";position:absolute;left:18%;top:14px;width:22px;height:44px;border-radius:11px 11px 4px 4px;background:linear-gradient(90deg,#222,#666,#222);box-shadow:0 -14px 0 4px #e02020 inset}
+.m-recreativa .panel::after{content:"";position:absolute;right:16%;top:22px;width:34px;height:34px;border-radius:50%;background:#ffe14d;box-shadow:48px 0 0 #24e1ff,96px 0 0 #ff2bd6,0 0 0 3px #0006}
+.m-recreativa .ranura{margin:16px auto 0;width:170px;padding:6px;text-align:center;font:700 12px var(--pix);color:#ff4040;background:#111;border-radius:4px;box-shadow:inset 0 0 0 2px #444;text-shadow:0 0 6px #f00}
+/* consola: tele de tubo + consola debajo */
+.m-consola .tele{padding:26px 26px 30px;border-radius:26px;background:linear-gradient(#4a3420,#2c1d10);box-shadow:inset 0 0 0 6px #1a1008,0 20px 40px #000c}
+.m-consola .tele .pantalla{border-radius:26px/20px;box-shadow:0 0 0 10px #111,0 0 0 12px #555}
+.m-consola .marca{margin-top:12px;text-align:right;font:700 13px var(--sans);letter-spacing:.3em;color:#d9c39a}
+.m-consola .caja{margin:18px auto 0;width:62%;height:70px;border-radius:8px;position:relative;background:linear-gradient(#222,#0d0d0d);box-shadow:0 10px 20px #000a}
+.m-consola .caja::after{content:attr(data-n);position:absolute;left:16px;bottom:12px;font:800 14px var(--sans);letter-spacing:.2em;color:#ddd}
+.m-consola .caja.atari{background:repeating-linear-gradient(90deg,#5a3214 0 5px,#6e3e1a 5px 9px),#5a3214;box-shadow:inset 0 -26px 0 #111,0 10px 20px #000a}
+.m-consola .caja.sega::before{content:"";position:absolute;right:20%;top:18px;width:90px;height:34px;border-radius:50%;background:radial-gradient(#333,#111);box-shadow:inset 0 0 0 2px #c00}
+/* ordenador: monitor beige + teclado */
+.m-ordenador .monitor{padding:30px 30px 46px;border-radius:14px;background:linear-gradient(#e7dcc3,#c9bb98);box-shadow:inset 0 0 0 3px #a89a78,0 20px 40px #000c}
+.m-ordenador .monitor .pantalla{border-radius:10px;box-shadow:0 0 0 8px #2b2b2b}
+.m-ordenador .monitor::after{content:attr(data-n);display:block;margin-top:14px;font:700 13px var(--sans);letter-spacing:.25em;color:#6b5f44}
+.m-ordenador .teclado{margin:16px auto 0;width:92%;height:60px;border-radius:6px;background:
+  repeating-linear-gradient(90deg,#3d3424 0 26px,#5a4d36 26px 28px) 10px 10px/calc(100% - 20px) 18px no-repeat,
+  repeating-linear-gradient(90deg,#3d3424 0 26px,#5a4d36 26px 28px) 22px 32px/calc(100% - 44px) 18px no-repeat,linear-gradient(#cbbd99,#a6977a);box-shadow:0 10px 20px #000a}
+.m-ordenador.c64 .monitor{background:linear-gradient(#d8cdb2,#b5a681)}.m-ordenador.c64 .teclado{background:
+  repeating-linear-gradient(90deg,#3a2a22 0 26px,#5e4a3c 26px 28px) 10px 10px/calc(100% - 20px) 18px no-repeat,
+  repeating-linear-gradient(90deg,#3a2a22 0 26px,#5e4a3c 26px 28px) 22px 32px/calc(100% - 44px) 18px no-repeat,linear-gradient(#a8977a,#7c6c52)}
+/* portátil */
+.m-portatil{width:min(760px,100%);padding:30px 120px 40px;border-radius:60px;background:linear-gradient(#2a2a2e,#121214);box-shadow:0 20px 40px #000c}
+.m-portatil .pantalla{border-radius:8px;box-shadow:0 0 0 14px #444}
+@media (max-width:700px){.m-portatil{padding:24px}.m-recreativa{padding:0 18px 30px}.m-recreativa .marquesina{margin:0 -18px 14px}}
+.bajo{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;margin:16px 0 4px}
+.bajo button{border:1px solid #ffffff33;background:#1a0f33;color:#efe6ff;border-radius:8px;padding:8px 12px;font:600 14px var(--sans);cursor:pointer}
+.bajo button:hover,.bajo button:focus-visible{border-color:#ffe14d;outline:none}
+.ayuda{max-width:900px;margin:6px auto 0;text-align:center;color:#cbb9ef;font-size:14px}
+.ayuda kbd{display:inline-block;padding:1px 6px;border-radius:4px;background:#2a1a4d;border:1px solid #ffffff2a;font:700 12px var(--pix);color:#ffe14d}
+/* lista */
+aside{background:#0c0720e6;border:1px solid #ffffff1a;border-radius:14px;padding:14px;max-height:calc(100vh - 120px);position:sticky;top:90px;display:flex;flex-direction:column}
+@media (max-width:1000px){aside{position:static;max-height:none}}
+aside input,aside select{width:100%;padding:9px 10px;border-radius:8px;border:1px solid #ffffff33;background:#160d2c;color:#fff;font:15px var(--sans);margin-bottom:8px}
+aside .cuenta{font-size:13px;color:#b9a8dd;margin:0 0 6px}
+.lista{overflow:auto;flex:1;display:flex;flex-direction:column;gap:4px}
+.lista button{display:flex;justify-content:space-between;gap:8px;text-align:left;border:0;border-radius:6px;background:#1a1033;color:#f0e8ff;padding:8px 10px;font:14px var(--sans);cursor:pointer}
+.lista button small{color:#a596c6;white-space:nowrap}
+.lista button.on{background:#ffe14d;color:#1a0d00}.lista button.on small{color:#5a4600}
+.lista button:hover,.lista button:focus-visible{outline:2px solid #24e1ff}
+.mas{margin-top:8px}
+.aviso{max-width:900px;margin:18px auto 0;font-size:13px;color:#9d8cc4;text-align:center}
+</style>
+</head>
+<body>
+<header class="top">
+  <a class="volver" href="index.html">← Catálogo</a>
+  <a class="volver" href="tele.html#80">📺 La tele</a>
+  <h1>🕹️ VIDEOJUEGOS</h1>
+  <div class="sist" id="sist"></div>
+</header>
+<main>
+  <section>
+    <div id="maquina"></div>
+    <div class="bajo">
+      <button id="b-jugar">▶ Jugar</button>
+      <button id="b-fs">⛶ Pantalla completa</button>
+      <button id="b-lin">Líneas CRT</button>
+      <button id="b-azar">🎲 Uno al azar</button>
+      <a class="bajo-a" id="b-ia" target="_blank" rel="noopener"><button>Ver en archive.org</button></a>
+    </div>
+    <p class="ayuda" id="ayuda"></p>
+    <p class="aviso">Los juegos se ejecutan en tu navegador con los emuladores de archive.org (Internet Arcade, Console Living Room y Software Library). Se juega con teclado; algunos tardan un poco en cargar.</p>
+  </section>
+  <aside>
+    <input id="q" type="search" placeholder="🔎 Buscar juego…">
+    <select id="dec"><option value="">Todas las épocas</option><option>1970</option><option>1980</option><option>1990</option><option>2000</option></select>
+    <p class="cuenta" id="cuenta"></p>
+    <div class="lista" id="lista"></div>
+    <button class="mas bajo" id="mas" hidden style="border:1px solid #ffffff33;background:#1a0f33;color:#fff;border-radius:8px;padding:8px">Ver más</button>
+  </aside>
+</main>
+<script src="juegos.js?v=20261210a"></script>
+<script>
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"}[c]));
+const store = {get: (k, d) => { try { const v = localStorage.getItem(k); return v == null ? d : JSON.parse(v); } catch { return d; } }, set: (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} }};
+const S = window.JUEGOS || [];
+const AYUDA = {
+  recreativa: "<kbd>5</kbd> echar moneda · <kbd>1</kbd> empezar · <kbd>←↑→↓</kbd> mover · <kbd>Ctrl</kbd> <kbd>Alt</kbd> <kbd>Espacio</kbd> botones · haz clic en la pantalla antes de jugar",
+  consola: "<kbd>Enter</kbd> Start · <kbd>←↑→↓</kbd> mover · <kbd>Ctrl</kbd> / <kbd>Z</kbd> <kbd>X</kbd> botones · haz clic en la pantalla antes de jugar",
+  portatil: "<kbd>Enter</kbd> Start · <kbd>←↑→↓</kbd> mover · <kbd>Z</kbd> <kbd>X</kbd> botones · haz clic en la pantalla antes de jugar",
+  ordenador: "Usa el teclado como en el Commodore: <kbd>F1</kbd> suele empezar, el joystick va con las flechas y <kbd>Ctrl</kbd> · haz clic en la pantalla antes de jugar",
+  pc: "Teclado y ratón como en un PC de la época · haz clic en la pantalla antes de jugar"};
+let sis = store.get("dda:juegos:sis", "arcade"), sel = null, mostrar = 150, jugando = false;
+if (!S.find(s => s.id === sis)) sis = S[0].id;
+const sistema = () => S.find(s => s.id === sis);
+
+function pintarSistemas() {
+  $("#sist").innerHTML = S.map(s => `<button data-s="${s.id}" class="${s.id === sis ? "on" : ""}">${esc(s.nombre)}</button>`).join("");
+  $("#sist").querySelectorAll("button").forEach(b => b.onclick = () => { sis = b.dataset.s; store.set("dda:juegos:sis", sis); sel = null; mostrar = 150; jugando = false; pintarSistemas(); pintarLista(); pintarMaquina(); });
+}
+function filtrados() {
+  const q = $("#q").value.trim().toLowerCase(), d = +$("#dec").value || 0;
+  return sistema().juegos.filter(g => (!q || g[1].toLowerCase().includes(q)) && (!d || (g[2] && Math.floor(g[2] / 10) * 10 === d)));
+}
+function pintarLista() {
+  const L = filtrados();
+  $("#cuenta").textContent = `${L.length} juegos · ordenados por los más jugados`;
+  $("#lista").innerHTML = L.slice(0, mostrar).map(g => `<button data-id="${esc(g[0])}" class="${sel && sel[0] === g[0] ? "on" : ""}"><span>${esc(g[1])}</span><small>${g[2] || ""}</small></button>`).join("");
+  $("#mas").hidden = L.length <= mostrar;
+  $("#lista").querySelectorAll("button").forEach(b => b.onclick = () => { sel = sistema().juegos.find(g => g[0] === b.dataset.id); jugando = false; pintarMaquina(); pintarLista(); });
+}
+function pantallaHTML() {
+  const lin = store.get("dda:lineas", true) ? "" : " sin-lineas";
+  const dentro = !sel ? `<div class="portada"><div><b>INSERT COIN</b><span class="parpadea">Elige un juego de la lista</span></div></div>`
+    : jugando ? `<iframe src="https://archive.org/embed/${encodeURIComponent(sel[0])}" allow="autoplay; fullscreen; gamepad" allowfullscreen title="${esc(sel[1])}"></iframe>`
+    : `<div class="portada" id="arrancar"><div><b>${esc(sel[1])}</b><span class="parpadea">▶ PULSA PARA JUGAR</span><small>${esc(sistema().nombre)}${sel[2] ? " · " + sel[2] : ""}</small></div></div>`;
+  return `<div class="pantalla${lin}" id="pantalla">${dentro}<div class="lineas"></div></div>`;
+}
+function pintarMaquina() {
+  const s = sistema(), t = s.tipo, nombre = sel ? sel[1] : s.nombre;
+  let h;
+  if (t === "recreativa") h = `<div class="maquina m-recreativa"><div class="marquesina">${esc(nombre)}</div><div class="bisel">${pantallaHTML()}</div><div class="panel"></div><div class="ranura">INSERT COIN · 25¢</div></div>`;
+  else if (t === "consola") h = `<div class="maquina m-consola"><div class="tele">${pantallaHTML()}<div class="marca">TELEVISOR · COLOR</div></div><div class="caja ${/^a/.test(s.id) ? "atari" : "sega"}" data-n="${esc(s.nombre.toUpperCase())}"></div></div>`;
+  else if (t === "portatil") h = `<div class="maquina m-portatil">${pantallaHTML()}</div>`;
+  else h = `<div class="maquina m-ordenador ${s.id}"><div class="monitor" data-n="${esc(s.nombre.toUpperCase())}">${pantallaHTML()}</div><div class="teclado"></div></div>`;
+  $("#maquina").innerHTML = h;
+  $("#ayuda").innerHTML = AYUDA[t] || "";
+  const a = $("#arrancar"); if (a) a.onclick = jugar;
+  $("#b-ia").href = sel ? "https://archive.org/details/" + encodeURIComponent(sel[0]) : "https://archive.org/details/internetarcade";
+  $("#b-jugar").textContent = jugando ? "■ Parar" : "▶ Jugar";
+}
+function jugar() { if (!sel) { azar(); } jugando = !jugando; pintarMaquina(); if (jugando) setTimeout(() => { const f = $("#pantalla iframe"); if (f) f.focus(); }, 800); }
+function azar() { const L = filtrados().slice(0, 400); if (!L.length) return; sel = L[Math.floor(Math.random() * L.length)]; jugando = false; pintarMaquina(); pintarLista(); }
+$("#b-jugar").onclick = jugar;
+$("#b-azar").onclick = azar;
+$("#b-lin").onclick = () => { store.set("dda:lineas", !store.get("dda:lineas", true)); $("#pantalla").classList.toggle("sin-lineas", !store.get("dda:lineas", true)); };
+$("#b-fs").onclick = () => { const p = $("#pantalla"); (p.requestFullscreen || p.webkitRequestFullscreen || (() => {})).call(p); };
+$("#q").oninput = () => { mostrar = 150; pintarLista(); };
+$("#dec").onchange = () => { mostrar = 150; pintarLista(); };
+$("#mas").onclick = () => { mostrar += 300; pintarLista(); };
+pintarSistemas(); pintarLista(); pintarMaquina();
+</script>
+</body>
+</html>

@@ -297,6 +297,17 @@ body.es-tv .tv .screen .fx.glass{display:none!important}
 .ms:nth-child(2){background:linear-gradient(160deg,#1c3b4a,#0e1d26)}.ms:nth-child(3){background:linear-gradient(160deg,#2b2b55,#121227)}
 .ms b{font:700 26px Georgia,serif}.ms span{font:14px/1.4 var(--sans);opacity:.9}.ms small{font:12px var(--sans);letter-spacing:.15em;text-transform:uppercase;opacity:.7}
 .ms:hover,.ms:focus-visible{transform:translateY(-3px);box-shadow:inset 0 0 0 2px #ffd36a,0 12px 26px #000a;outline:none}
+/* ===== fondo de la sección Música: bar con discos de vinilo, notas y neón ===== */
+.room.sala-musica{background:
+  radial-gradient(60% 40% at 15% 10%,#ff2d7a33,transparent 70%),radial-gradient(50% 40% at 90% 20%,#22d3ee2e,transparent 70%),radial-gradient(70% 50% at 50% 110%,#ffb02040,transparent 70%),
+  repeating-radial-gradient(circle at 12% 78%,#0000 0 10px,#ffffff08 10px 11px),
+  linear-gradient(160deg,#1a0b1e,#120818 45%,#0b0610)!important}
+.room.sala-musica::before{content:"";position:absolute;inset:0;pointer-events:none;opacity:.55!important;background:
+  radial-gradient(circle,#000 0 9px,#d8202c 9px 16px,#111 16px 17px,#1b1b1b 17px 44px,#2a2a2a 44px 45px,#141414 45px 58px,transparent 59px) 0 0/260px 260px,
+  radial-gradient(circle,#000 0 7px,#f2b134 7px 13px,#111 13px 14px,#1b1b1b 14px 36px,#2a2a2a 36px 37px,#141414 37px 47px,transparent 48px) 130px 130px/260px 260px!important;
+  -webkit-mask:linear-gradient(#000,#0006);mask:linear-gradient(#000,#0006)}
+.room.sala-musica::after{content:"♪   ♫   ♬   ♩   ♪   ♫";position:absolute;left:0;right:0;top:10px;text-align:center;pointer-events:none;font:700 34px Georgia,serif;letter-spacing:.6em;color:#ff4fb0;text-shadow:0 0 10px #ff2d7a,0 0 24px #ff2d7a;opacity:.55}
+.room.sala-musica > *{position:relative;z-index:1}
 /* ===== Gramola de bar (tipo Wurlitzer 1015): madera, arco de luz con burbujas, rejilla cromada ===== */
 .tv.gramola.wurli{position:relative;width:min(700px,97vw);border-radius:340px 340px 26px 26px;padding:0 44px 20px;overflow:hidden;
   background:radial-gradient(120% 60% at 50% 0%,#ffcf6a22,transparent 60%),repeating-linear-gradient(92deg,#5a2e12 0 9px,#6e3a18 9px 15px,#4c260e 15px 22px),#5a2e12;
@@ -346,6 +357,7 @@ body.es-tv .tv .screen .fx.glass{display:none!important}
 .gramola .g-titulos button:focus-visible,.gramola .g-discos button:focus-visible,.gramola .g-mandos button:focus-visible{outline:3px solid #1a73e8}
 .gramola .g-mandos{display:flex;gap:6px;justify-content:center;flex-wrap:wrap;margin-top:12px}
 .gramola .g-mandos button{background:linear-gradient(#fafafa,#b9b9b9);border:1px solid #777;border-radius:20px;padding:7px 14px;font:700 13px var(--sans);color:#222;cursor:pointer}
+.gramola .g-mandos #b-azar.on{background:linear-gradient(#ffe08a,#e0a800);box-shadow:0 0 10px #ffc400}
 .gramola .g-mandos .g-pwr{background:linear-gradient(#ff6b6b,#b3121c);color:#fff}
 .gramola .g-moneda{display:flex;align-items:center;justify-content:center;gap:10px;margin-top:12px;font:11px var(--sans);letter-spacing:.2em;opacity:.75}
 .gramola .g-moneda i{width:8px;height:30px;border-radius:4px;background:#222;box-shadow:0 0 0 4px #c9c9c9}
@@ -357,6 +369,8 @@ body.es-tv .tv .screen .fx.glass{display:none!important}
 .tv.sin-crt .screen{border-radius:0!important;box-shadow:none!important}
 .tv.sin-crt .screen:not(.estatica) canvas.ruido,.tv.sin-crt .screen .osd:not(.on),.tv.sin-crt .screen .msg:empty,.tv.sin-crt .screen .linea{display:none!important}
 body.es-tv .screen:not(.estatica) canvas.ruido,body.es-tv .screen .osd:not(.on),body.es-tv .screen .msg:empty{display:none!important}
+.tv.con-lineas .screen .fx.scan,.tv.sin-crt.con-lineas .screen .fx.scan,.tv00.con-lineas .screen .fx.scan{display:block!important;opacity:1!important}
+.tv:not(.con-lineas):not(.sin-crt) .screen .fx.scan{display:none!important}
 body.es-tv .tv:not(.sin-crt) .screen{border-radius:0!important}
 @media (prefers-reduced-motion:reduce){.screen .fx,.screen .roll{animation:none!important}}
 
@@ -386,6 +400,7 @@ body.es-tv .tv:not(.sin-crt) .screen{border-radius:0!important}
     <a href="#canalplus/1" data-era="canalplus">🔒 Canal+</a>
     <a href="#navidad/1" data-era="navidad">🎄 Navidad</a>
     <a href="#musica" data-era="musica">🎵 Música</a>
+    <a href="juegos.html">🕹️ Videojuegos</a>
     <a href="#laserdisc/1" data-era="laserdisc">💿 LaserDisc</a>
     <a href="#clasicos/1" data-era="clasicos">🎞️ Clásicos</a>
   </nav>
@@ -393,9 +408,9 @@ body.es-tv .tv:not(.sin-crt) .screen{border-radius:0!important}
 <main id="app"></main>
 <button class="salir-fs" onclick="salirPseudo()">✕ Salir de pantalla completa</button>
 
-<script src="catalogo.js?v=20261210j"></script>
-<script src="cine.js?v=20261210j"></script>
-<script src="nucleo.js?v=20261210j"></script>
+<script src="catalogo.js?v=20261210m"></script>
+<script src="cine.js?v=20261210m"></script>
+<script src="nucleo.js?v=20261210m"></script>
 <script>
 /* modo niños: se esconden las salas para mayores y aparece el candado */
 (() => {
@@ -438,6 +453,9 @@ const MUSICA = (CINE.musica || []).map(c => ({id: "mus-" + c.id, titulo: c.titul
   fuentes: [c.videos
     ? {nombre: c.titulo, idioma: c.idioma || ["en"], soporte: c.soporte, calidad: c.videos.length + " canciones", tipo: "youtube-videos", ids: c.videos.map(v => v.id), titulos: c.videos.map(v => v.titulo)}
     : {nombre: c.titulo, idioma: ["en"], soporte: c.soporte, tipo: "archive", ids: c.ids, minMB: 0}]}));
+const gramAzar = () => store.get("dda:gram:azar", false);
+const aleatorio = () => !!(T && T.serie && (T.serie.zapping || (esGram(T.modo) && gramAzar())));
+function cambiarAzar() { store.set("dda:gram:azar", !gramAzar()); const b = $("#b-azar"); if (b) b.classList.toggle("on", gramAzar()); osd90(gramAzar() ? "ALEATORIO: SÍ" : "ALEATORIO: NO"); }
 const esGram = m => m === "gramola" || m === "scopitone";
 const GRAMOLA = (CINE.gramola || []).map(c => ({id: c.id, titulo: c.titulo, sub: c.sub, emision: c.anyo, anyo: c.anyo, portada: c.portada,
   fuentes: [{nombre: c.titulo, idioma: ["en"], soporte: "Vídeo", calidad: c.items.length + " canciones", tipo: "mixto", items: c.items}]}));
@@ -544,7 +562,7 @@ function vistaTele(era, canalInicial, modo = "dibujos") {
   const es00 = era === 100;
   const bn = era === 70 && store.get("dda:tele:bn", !(ES_TV || SIN_MEZCLA)) && !(ES_TV || SIN_MEZCLA);
   T = {era, modo, kc, lista, canal: Math.min(Math.max(canalInicial || store.get(kc, 1), 1), Math.max(lista.length, 1)), on: false, vol: store.get("dda:tele:vol", 0.9), token: 0};
-  app.innerHTML = `<section class="room r${era}${esCine ? " sala-cine" : ""}">
+  app.innerHTML = `<section class="room r${era}${esCine ? " sala-cine" : ""}${esGram(modo) || modo === "mtv" ? " sala-musica" : ""}">
     <div class="mueble">
       ${esCine ? `
       <div class="tv cine" id="tv">
@@ -561,7 +579,7 @@ function vistaTele(era, canalInicial, modo = "dibujos") {
         <div class="g-panel">
           <div class="g-discos">${lista.map((s, i) => `<button data-c="${i + 1}" class="${i + 1 === T.canal ? "on" : ""}">${esc(s.titulo)}</button>`).join("")}</div>
           <div class="g-titulos" id="g-titulos"><p>Pulsa ⏻ o elige un disco para ver las canciones.</p></div>
-          <div class="g-mandos"><button id="b-chm" title="Disco anterior">◀</button><button id="b-chp" title="Disco siguiente">▶</button><button id="b-vm">VOL −</button><button id="b-vp">VOL +</button><button id="b-pp">⏯</button><button id="b-fs" title="Pantalla completa">⛶</button><button id="b-pwr" class="g-pwr">⏻</button></div>
+          <div class="g-mandos"><button id="b-chm" title="Disco anterior">◀</button><button id="b-chp" title="Disco siguiente">▶</button><button id="b-vm">VOL −</button><button id="b-vp">VOL +</button><button id="b-pp">⏯</button><button id="b-fs" title="Pantalla completa">⛶</button><button id="b-azar" class="${gramAzar() ? "on" : ""}" title="Aleatorio (tecla R)">🔀 Aleatorio</button><button id="b-pwr" class="g-pwr">⏻</button></div>
           <div class="g-moneda"><i></i><span>INSERTE MONEDA · 1 PTA</span></div>
         </div>
         ${modo === "gramola" ? `<div class="w-rejilla"></div>` : ""}<div class="g-pie"></div>
@@ -611,6 +629,7 @@ function vistaTele(era, canalInicial, modo = "dibujos") {
   $("#b-pwr").onclick = () => T.on ? apagar() : encender();
   $("#b-fs").onclick = pantallaCompleta;
   if ($("#b-pp")) $("#b-pp").onclick = pausa;
+  if ($("#b-azar")) $("#b-azar").onclick = cambiarAzar;
   if (es80) {
     $("#perilla").onclick = () => cambiar(+1);
     $("#perilla").oncontextmenu = e => { e.preventDefault(); cambiar(-1); };
@@ -745,7 +764,7 @@ async function sintonizar(n, epForzado) {
   if (!datos.eps.length) { setMsg("SIN SEÑAL"); ahora(); return; }
   // qué capítulo toca: el que se estaba viendo o el siguiente al último terminado
   let i = epForzado;
-  if (i == null && s.zapping && datos.eps.length) i = azar(datos.eps.length);
+  if (i == null && (s.zapping || (esGram(T.modo) && gramAzar())) && datos.eps.length) i = azar(datos.eps.length);
   if (i == null && T.irA) { const k = datos.eps.findIndex(e => e.item === T.irA); if (k >= 0) i = k; T.irA = null; }
   if (i == null) {
     const p = progreso(); let best = null;
@@ -836,6 +855,7 @@ function ponerCap(i) {
     titular(s, ep.titulo); ahora(); return;
   }
   if (ep.ok) {
+    T.okFin = false;
     setMedio(`<iframe src="https://ok.ru/videoembed/${encodeURIComponent(ep.ok)}?autoplay=1" allow="autoplay; fullscreen" allowfullscreen></iframe>`);
     ruido(false); setMsg("");
     titular(s, ep.titulo); ahora(); return;
@@ -879,7 +899,7 @@ function siguienteCap() {
     const m = store.get("dda:tele:ytidx", {}); m[T.serie.id] = (T.ytIdx || 1) + 1; store.set("dda:tele:ytidx", m);
     return sintonizar(T.canal);
   }
-  const n = T.serie && T.serie.zapping ? azar(T.datos.eps.length) : (T.epIdx + 1) % T.datos.eps.length;
+  const n = aleatorio() ? azar(T.datos.eps.length) : (T.epIdx + 1) % T.datos.eps.length;
   T.epIdx = n;                                                     // si se pulsa otra vez antes de que cargue, avanza desde aquí
   setMedio(""); ruido(true); titular(T.serie, T.datos.eps[n].titulo);
   clearTimeout(T.tSig);
@@ -943,8 +963,19 @@ function vistaMusica() {
     ["#gramola/1", "🎶 Gramola", "Videoclips por décadas: elige el disco (años 60, 70, 80, 90…) y la canción en el selector, como en una máquina de bar.", (CINE.gramola || []).reduce((n, c) => n + c.items.length, 0) + " canciones"],
     ["#scopitone/1", "🎞️ Scopitone", "Las gramolas con pantalla de los años 40 a 60: Soundies en blanco y negro y Scopitones en color, filmados en 16 mm.", MUSICA.filter(c => c.sala === "gramola").length + " discos"],
     ["#mtv/1", "📺 RetroMTV", "Música en la tele: canales de videoclips y actuaciones como se veían en la MTV y en los programas musicales.", MUSICA.filter(c => c.sala !== "gramola").length + " canales"]];
-  $("#app").innerHTML = `<div class="musica-salas"><h2>🎵 Música</h2><p>Elige sala.</p><div class="ms-grid">${salas.map(([h, t, d, n]) => `<a class="ms" href="${h}"><b>${t}</b><span>${esc(d)}</span><small>${esc(n)}</small></a>`).join("")}</div></div>`;
+  $("#app").innerHTML = `<section class="room sala-musica" style="min-height:80vh"><div class="musica-salas"><h2>🎵 Música</h2><p>Elige sala.</p><div class="ms-grid">${salas.map(([h, t, d, n]) => `<a class="ms" href="${h}"><b>${t}</b><span>${esc(d)}</span><small>${esc(n)}</small></a>`).join("")}</div></div></section>`;
 }
+
+/* ---------- reproductor de ok.ru: avisa con mensajes (timeupdate…) y así sabemos cuándo acaba ---------- */
+window.addEventListener("message", e => {
+  let h = ""; try { h = new URL(e.origin).hostname; } catch {} if (!/(^|\.)ok\.ru$/.test(h)) return;
+  if (!T || !T.on || T.okFin) return;
+  const f = $("#medio iframe"); if (!f || e.source !== f.contentWindow) return;
+  let d; try { d = typeof e.data === "string" ? JSON.parse(e.data) : e.data; } catch { return; }
+  if (!d || !d.event) return;
+  const acabado = /^(ended|end|completed|complete|finish(ed)?)$/i.test(d.event) || (d.event === "timeupdate" && d.duration > 20 && d.time >= d.duration - 0.8);
+  if (acabado) { T.okFin = true; setTimeout(() => { if (T && T.on) siguienteCap(); }, 700); }
+});
 
 /* ---------- reproductor de YouTube: saber cuándo acaba o se pausa ---------- */
 function saltarYT() {
@@ -1005,8 +1036,9 @@ const SIN_MEZCLA = !(window.CSS && CSS.supports && CSS.supports("mix-blend-mode"
 document.body.classList.toggle("es-tv", ES_TV);
 document.body.classList.toggle("sin-mezcla", SIN_MEZCLA || ES_TV);
 const crtOn = () => store.get("dda:crt:tele2", false);   // apagado por defecto: en algunas teles cualquier capa encima tapa el vídeo
+const lineasOn = () => store.get("dda:lineas", true);   // líneas de barrido: disimulan el píxel del vídeo de baja resolución
 const parpadeoOn = () => store.get("dda:tele:parpadeo", false);
-function aplicarCRT() { const tv = $("#tv"); if (tv) { tv.classList.toggle("sin-crt", !crtOn() || esGram(T.modo) || T.modo === "clasicos");   /* la gramola es cine: sin efecto de tele */ tv.classList.toggle("sin-parpadeo", !parpadeoOn()); } }
+function aplicarCRT() { const tv = $("#tv"); if (tv) { tv.classList.toggle("con-lineas", lineasOn()); tv.classList.toggle("sin-crt", !crtOn() || esGram(T.modo) || T.modo === "clasicos");   /* la gramola es cine: sin efecto de tele */ tv.classList.toggle("sin-parpadeo", !parpadeoOn()); } }
 const bnOn = () => store.get("dda:tele:bn", !(ES_TV || SIN_MEZCLA)) && !(ES_TV || SIN_MEZCLA);
 function botonBN() { return T && T.era === 70 && T.modo !== "clasicos" ? `<button id="a-bn" title="Blanco y negro">B/N: ${bnOn() ? "sí" : "no"}</button>` : ""; }
 function botonParpadeo() { return botonBN() + (T && esDial(T.era) && T.modo !== "clasicos" ? `<button id="a-parp" title="Parpadeo de la imagen">Parpadeo: ${parpadeoOn() ? "sí" : "no"}</button>` : ""); }
@@ -1042,7 +1074,7 @@ function ytEnlace() {
 function ahora() {
   if (T && esGram(T.modo)) pintarSelector();
   const a = $("#ahora"); if (!a) return;
-  if (!T.on || !T.lista.length) { a.innerHTML = `<span>${T.lista.length} ${T.modo === "clasicos" ? "sesiones · pulsa Proyectar o elige una sesión en la cartelera" : "canales · pulsa encender o elige un programa en la " + (esDial(T.era) ? "programación" : "página de teletexto")}.</span><span class="ctrl"><button id="a-fs" class="fs">⛶ Pantalla completa</button>${T.modo === "clasicos" || esGram(T.modo) ? "" : `<button id="a-crt">Efecto CRT: ${crtOn() ? "sí" : "no"}</button>`}${botonParpadeo()}</span>`; $("#a-fs").onclick = pantallaCompleta; enlazarParpadeo(); if ($("#a-crt")) $("#a-crt").onclick = () => { store.set("dda:crt:tele2", !crtOn()); aplicarCRT(); ahora(); }; return; }
+  if (!T.on || !T.lista.length) { a.innerHTML = `<span>${T.lista.length} ${T.modo === "clasicos" ? "sesiones · pulsa Proyectar o elige una sesión en la cartelera" : "canales · pulsa encender o elige un programa en la " + (esDial(T.era) ? "programación" : "página de teletexto")}.</span><span class="ctrl"><button id="a-fs" class="fs">⛶ Pantalla completa</button><button id="a-lin" title="Líneas de tele de tubo (tecla L)">Líneas CRT: ${lineasOn() ? "sí" : "no"}</button>${T.modo === "clasicos" || esGram(T.modo) ? "" : `<button id="a-crt" title="Curvatura, viñeta, reflejos y demás (tecla C)">Efectos de tele: ${crtOn() ? "sí" : "no"}</button>`}${botonParpadeo()}</span>`; $("#a-fs").onclick = pantallaCompleta; enlazarParpadeo(); if ($("#a-lin")) $("#a-lin").onclick = () => { store.set("dda:lineas", !lineasOn()); aplicarCRT(); ahora(); }; if ($("#a-crt")) $("#a-crt").onclick = () => { store.set("dda:crt:tele2", !crtOn()); aplicarCRT(); ahora(); }; return; }
   const s = T.lista[T.canal - 1];
   const f = s.fuentes[T.fi ?? fuenteDe(s)] || {};
   const otras = s.fuentes.map((x, i) => ({x, i})).filter(o => o.x.tipo !== "youtube-busqueda");
@@ -1054,7 +1086,7 @@ function ahora() {
       ${otras.length > 1 ? `<button id="a-ver" title="Cambiar de idioma o de copia">Otra versión</button>` : ""}
       ${T.datos && T.datos.tipo === "archive" ? `<button id="a-cal">Calidad: ${store.get("dda:tele:calidad", "ligera") === "alta" ? "original" : "ligera"}</button>` : ""}
       <button id="a-fs" class="fs" title="Pantalla completa (tecla F o doble clic en la pantalla)">⛶ Pantalla completa</button>
-      ${esGram(T.modo) || T.modo === "clasicos" ? "" : `<button id="a-crt" title="Efecto de tele de tubo">Efecto CRT: ${crtOn() ? "sí" : "no"}</button>`}
+      <button id="a-lin" title="Líneas de tele de tubo (tecla L)">Líneas CRT: ${lineasOn() ? "sí" : "no"}</button>${esGram(T.modo) || T.modo === "clasicos" ? "" : `<button id="a-crt" title="Curvatura, viñeta, reflejos y demás (tecla C)">Efectos de tele: ${crtOn() ? "sí" : "no"}</button>`}
       ${botonParpadeo()}
       ${ytEnlace() ? `<a href="${esc(ytEnlace())}" target="_blank" rel="noopener" title="Ábrelo en YouTube (en la tele suele abrir la app, donde sí puedes saltar los anuncios con el mando)">▶ Abrir en YouTube</a>` : ""}
       <a href="index.html#/serie/${esc(s.id)}/${T.fi ?? 0}">Lista de capítulos</a>
@@ -1063,6 +1095,7 @@ function ahora() {
   if ($("#a-zap")) $("#a-zap").onclick = siguienteCap;
   if ($("#a-prev")) $("#a-prev").onclick = capAnterior; if ($("#a-next")) $("#a-next").onclick = siguienteCap;
   if ($("#a-crt")) $("#a-crt").onclick = () => { store.set("dda:crt:tele2", !crtOn()); aplicarCRT(); ahora(); };
+  if ($("#a-lin")) $("#a-lin").onclick = () => { store.set("dda:lineas", !lineasOn()); aplicarCRT(); ahora(); };
   $("#a-fs").onclick = pantallaCompleta;
   enlazarParpadeo();
   if ($("#a-ver")) $("#a-ver").onclick = () => {
@@ -1159,6 +1192,8 @@ document.addEventListener("keydown", e => {
   else if (k === "ArrowLeft") capAnterior();
   else if (k === " ") { e.preventDefault(); T.on ? pausa() : encender(); }
   else if (k === "f" || k === "F") pantallaCompleta();
+  else if ((k === "r" || k === "R") && T && esGram(T.modo)) cambiarAzar();
+  else if (k === "l" || k === "L") { store.set("dda:lineas", !lineasOn()); aplicarCRT(); ahora(); }
   else if (k === "c" || k === "C") { store.set("dda:crt:tele2", !crtOn()); aplicarCRT(); ahora(); }
   else if (k === "+") volumen(T.vol + 0.1);
   else if (k === "-") volumen(T.vol - 0.1);

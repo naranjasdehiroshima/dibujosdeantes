@@ -146,9 +146,9 @@ footer{color:var(--dim);font-size:13px;padding:40px 0 30px;border-top:1px solid 
 
 .pantalla .crt{position:absolute;inset:0;pointer-events:none;display:none;z-index:2}
 .pantalla.crt-on .crt{display:block}
-.pantalla.crt-on{border-radius:28px/24px}
+.pantalla.crt-on{}
 .pantalla .crt.s{background:repeating-linear-gradient(0deg,#0000 0 2px,rgba(0,0,0,.22) 2px 3px)}
-.pantalla .crt.g{background:radial-gradient(120% 90% at 30% 20%,#ffffff1c,transparent 45%),radial-gradient(130% 120% at 50% 50%,transparent 55%,#000c 100%)}
+.pantalla .crt.g{display:none!important;background:radial-gradient(120% 90% at 30% 20%,#ffffff1c,transparent 45%),radial-gradient(130% 120% at 50% 50%,transparent 55%,#000c 100%)}
 .pantalla .crt.p{display:none!important}
 @keyframes parpadeo{0%{opacity:0}50%{opacity:.07}}
 @media (prefers-reduced-motion:reduce){.pantalla .crt.p{animation:none}}
@@ -184,6 +184,7 @@ footer{color:var(--dim);font-size:13px;padding:40px 0 30px;border-top:1px solid 
       <a href="tele.html#canalplus/1">🔒 Canal+</a>
       <a href="tele.html#navidad/1">🎄 Navidad</a>
       <a href="tele.html#musica">🎵 Música</a>
+      <a href="juegos.html">🕹️ Videojuegos</a>
       <a href="tele.html#laserdisc/1">💿 LaserDisc</a>
       <a href="tele.html#clasicos/1">🎞️ Clásicos</a>
       <a href="#/buscar" data-tab="buscar">Buscar en archive.org</a>
@@ -204,9 +205,9 @@ footer{color:var(--dim);font-size:13px;padding:40px 0 30px;border-top:1px solid 
   <div class="controles"><button class="btn pri" id="dlg-copy">Copiar</button><button class="btn" onclick="dlg.close()">Cerrar</button></div>
 </dialog>
 
-<script src="catalogo.js?v=20261210j"></script>
-<script src="cine.js?v=20261210j"></script>
-<script src="nucleo.js?v=20261210j"></script>
+<script src="catalogo.js?v=20261210m"></script>
+<script src="cine.js?v=20261210m"></script>
+<script src="nucleo.js?v=20261210m"></script>
 <script>
 /* modo niños: se esconden las salas para mayores y aparece el candado */
 (() => {
@@ -458,7 +459,7 @@ function montarSala() {
   }
   $("#sala").innerHTML = `<div class="sala">
     <div>
-      <div class="pantalla ${store.get("dda:crt:cat", false) ? "crt-on" : ""}" id="pantalla"><div class="vacia">Elige un capítulo</div></div>
+      <div class="pantalla ${store.get("dda:lineas", true) ? "crt-on" : ""}" id="pantalla"><div class="vacia">Elige un capítulo</div></div>
       <div class="ahora" id="ahora"></div>
       <div class="controles" id="controles"></div>
     </div>
@@ -564,7 +565,7 @@ document.addEventListener("keydown", e => {                           // tecla C
 function pintarControles(ep, actual) {
   const pant = $("#pantalla");
   if (pant && !$(".crt", pant)) pant.insertAdjacentHTML("beforeend", '<div class="crt p"></div><div class="crt s"></div><div class="crt g"></div>');
-  const crt = store.get("dda:crt:cat", false);
+  const crt = store.get("dda:lineas", true);
   const c = $("#controles"); const i = CTX.idx;
   const seguido = store.get("dda:seguido", true);
   const variasCal = ep.jugables && ep.jugables.length > 1;
@@ -574,7 +575,7 @@ function pintarControles(ep, actual) {
     ${variasCal ? `<button class="btn" id="c-cal" title="Cambiar entre el archivo original y la copia ligera de archive.org">Calidad: ${CTX.calidad === "alta" ? "original" : "ligera"}</button>` : ""}
     <button class="btn" id="c-seg">${seguido ? "▶︎ Seguido: sí" : "▶︎ Seguido: no"}</button>
     <button class="btn pri" id="c-fs" title="Pantalla completa">⛶ Pantalla completa</button>
-    <button class="btn" id="c-crt" title="Efecto de tele de tubo">📺 CRT: ${crt ? "sí" : "no"}</button>
+    <button class="btn" id="c-crt" title="Líneas de tele de tubo (tecla C)">📺 Líneas CRT: ${crt ? "sí" : "no"}</button>
     ${actual ? `<span style="color:var(--dim);font-size:13px">${esc(actual.fmt || actual.name.split(".").pop())} · ${actual.size >= 1073741824 ? (actual.size / 1073741824).toFixed(1) + " GB" : Math.round(actual.size / 1048576) + " MB"}</span>` : ""}
     <span style="flex:1"></span>
     ${ep.original ? `<a class="btn" href="${esc(ep.original.url)}" target="_blank" rel="noopener">Descargar original</a>` : ""}
@@ -586,7 +587,7 @@ function pintarControles(ep, actual) {
   $("#c-prev").onclick = () => reproducir(i - 1, true);
   $("#c-next").onclick = () => reproducir(i + 1, true);
   $("#c-seg").onclick = () => { store.set("dda:seguido", !seguido); pintarControles(ep, actual); };
-  $("#c-crt").onclick = () => { store.set("dda:crt:cat", !crt); $("#pantalla").classList.toggle("crt-on", !crt); pintarControles(ep, actual); };
+  $("#c-crt").onclick = () => { store.set("dda:lineas", !crt); $("#pantalla").classList.toggle("crt-on", !crt); pintarControles(ep, actual); };
   if (variasCal) $("#c-cal").onclick = () => { CTX.calidad = CTX.calidad === "alta" ? "ligera" : "alta"; store.set("dda:calidad", CTX.calidad); reproducir(i, true); };
 }
 
