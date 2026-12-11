@@ -28,6 +28,9 @@ main{display:grid;grid-template-columns:minmax(0,1fr) 360px;gap:22px;padding:22p
 /* ---- máquinas ---- */
 .maquina{position:relative;margin:auto;width:min(900px,100%)}
 .pantalla{position:relative;background:#000;aspect-ratio:4/3;overflow:hidden}
+.pantalla canvas{position:absolute!important;left:50%!important;top:50%!important;transform:translate(-50%,-50%) scale(var(--k,1));transform-origin:center;image-rendering:pixelated;background:#000;outline:none}
+.m-portatil .pantalla{aspect-ratio:10/9;max-width:520px;margin:auto}
+.pantalla .cargando{position:absolute;left:0;right:0;bottom:10px;text-align:center;font:13px var(--pix);color:#9ff;z-index:3;pointer-events:none}
 .pantalla iframe{position:absolute;inset:0;width:100%;height:100%;border:0;background:#000}
 .pantalla .lineas{position:absolute;inset:0;pointer-events:none;background:repeating-linear-gradient(0deg,#0000 0 2px,rgba(0,0,0,.25) 2px 3px);z-index:2}
 .pantalla.sin-lineas .lineas{display:none}
@@ -112,25 +115,31 @@ aside .cuenta{font-size:13px;color:#b9a8dd;margin:0 0 6px}
     <button class="mas bajo" id="mas" hidden style="border:1px solid #ffffff33;background:#1a0f33;color:#fff;border-radius:8px;padding:8px">Ver más</button>
   </aside>
 </main>
-<script src="juegos.js?v=20261210a"></script>
+<script src="juegos.js?v=20261210b"></script>
+<script src="https://cdn.jsdelivr.net/npm/browserfs@1.4.3/dist/browserfs.min.js"></script>
+<script src="emularity-loader.js?v=1"></script>
 <script>
 const $ = s => document.querySelector(s);
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"}[c]));
 const store = {get: (k, d) => { try { const v = localStorage.getItem(k); return v == null ? d : JSON.parse(v); } catch { return d; } }, set: (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} }};
 const S = window.JUEGOS || [];
 const AYUDA = {
-  recreativa: "<kbd>5</kbd> echar moneda · <kbd>1</kbd> empezar · <kbd>←↑→↓</kbd> mover · <kbd>Ctrl</kbd> <kbd>Alt</kbd> <kbd>Espacio</kbd> botones · haz clic en la pantalla antes de jugar",
-  consola: "<kbd>Enter</kbd> Start · <kbd>←↑→↓</kbd> mover · <kbd>Ctrl</kbd> / <kbd>Z</kbd> <kbd>X</kbd> botones · haz clic en la pantalla antes de jugar",
-  portatil: "<kbd>Enter</kbd> Start · <kbd>←↑→↓</kbd> mover · <kbd>Z</kbd> <kbd>X</kbd> botones · haz clic en la pantalla antes de jugar",
-  ordenador: "Usa el teclado como en el Commodore: <kbd>F1</kbd> suele empezar, el joystick va con las flechas y <kbd>Ctrl</kbd> · haz clic en la pantalla antes de jugar",
-  pc: "Teclado y ratón como en un PC de la época · haz clic en la pantalla antes de jugar"};
-let sis = store.get("dda:juegos:sis", "arcade"), sel = null, mostrar = 150, jugando = false;
+  recreativa: "<kbd>5</kbd> echar moneda · <kbd>1</kbd> empezar · <kbd>←↑→↓</kbd> mover · <kbd>Ctrl</kbd> <kbd>Alt</kbd> <kbd>Espacio</kbd> botones · <kbd>Tab</kbd> abre y cierra el menú del emulador",
+  consola: "<kbd>1</kbd> Start (en algunos <kbd>Enter</kbd>) · <kbd>←↑→↓</kbd> mover · <kbd>Ctrl</kbd> <kbd>Alt</kbd> <kbd>Espacio</kbd> botones · en Atari 2600 <kbd>F2</kbd> es Reset · <kbd>Tab</kbd> menú del emulador",
+  portatil: "<kbd>1</kbd> Start · <kbd>←↑→↓</kbd> mover · <kbd>Ctrl</kbd> <kbd>Alt</kbd> botones · <kbd>Tab</kbd> menú del emulador",
+  ordenador: "Teclado como en el Commodore · el joystick va con las flechas y <kbd>Ctrl</kbd> · <kbd>F1</kbd> suele empezar",
+  pc: "Teclado y ratón como en un PC de la época"};
+const URLP = new URLSearchParams(location.search);
+let sis = URLP.get("s") || store.get("dda:juegos:sis", "arcade"), sel = null, mostrar = 150, jugando = false;
 if (!S.find(s => s.id === sis)) sis = S[0].id;
 const sistema = () => S.find(s => s.id === sis);
+if (URLP.get("g")) sel = sistema().juegos.find(g => g[0] === URLP.get("g")) || null;
+/* el emulador no se puede apagar del todo: para cambiar de juego o parar se recarga la página */
+const irA = (g, s2 = sis) => { location.search = "?s=" + encodeURIComponent(s2) + (g ? "&g=" + encodeURIComponent(g[0]) : ""); };
 
 function pintarSistemas() {
   $("#sist").innerHTML = S.map(s => `<button data-s="${s.id}" class="${s.id === sis ? "on" : ""}">${esc(s.nombre)}</button>`).join("");
-  $("#sist").querySelectorAll("button").forEach(b => b.onclick = () => { sis = b.dataset.s; store.set("dda:juegos:sis", sis); sel = null; mostrar = 150; jugando = false; pintarSistemas(); pintarLista(); pintarMaquina(); });
+  $("#sist").querySelectorAll("button").forEach(b => b.onclick = () => { store.set("dda:juegos:sis", b.dataset.s); if (jugando) return irA(null, b.dataset.s); sis = b.dataset.s; sel = null; mostrar = 150; pintarSistemas(); pintarLista(); pintarMaquina(); });
 }
 function filtrados() {
   const q = $("#q").value.trim().toLowerCase(), d = +$("#dec").value || 0;
@@ -141,12 +150,12 @@ function pintarLista() {
   $("#cuenta").textContent = `${L.length} juegos · ordenados por los más jugados`;
   $("#lista").innerHTML = L.slice(0, mostrar).map(g => `<button data-id="${esc(g[0])}" class="${sel && sel[0] === g[0] ? "on" : ""}"><span>${esc(g[1])}</span><small>${g[2] || ""}</small></button>`).join("");
   $("#mas").hidden = L.length <= mostrar;
-  $("#lista").querySelectorAll("button").forEach(b => b.onclick = () => { sel = sistema().juegos.find(g => g[0] === b.dataset.id); jugando = false; pintarMaquina(); pintarLista(); });
+  $("#lista").querySelectorAll("button").forEach(b => b.onclick = () => { const g = sistema().juegos.find(x => x[0] === b.dataset.id); if (jugando) return irA(g); sel = g; pintarMaquina(); pintarLista(); });
 }
 function pantallaHTML() {
   const lin = store.get("dda:lineas", true) ? "" : " sin-lineas";
   const dentro = !sel ? `<div class="portada"><div><b>INSERT COIN</b><span class="parpadea">Elige un juego de la lista</span></div></div>`
-    : jugando ? `<iframe src="https://archive.org/embed/${encodeURIComponent(sel[0])}" allow="autoplay; fullscreen; gamepad" allowfullscreen title="${esc(sel[1])}"></iframe>`
+    : jugando ? `<canvas id="canvas" tabindex="0"></canvas><div class="cargando" id="cargando">Cargando el juego desde archive.org…</div>`
     : `<div class="portada" id="arrancar"><div><b>${esc(sel[1])}</b><span class="parpadea">▶ PULSA PARA JUGAR</span><small>${esc(sistema().nombre)}${sel[2] ? " · " + sel[2] : ""}</small></div></div>`;
   return `<div class="pantalla${lin}" id="pantalla">${dentro}<div class="lineas"></div></div>`;
 }
@@ -163,11 +172,26 @@ function pintarMaquina() {
   $("#b-ia").href = sel ? "https://archive.org/details/" + encodeURIComponent(sel[0]) : "https://archive.org/details/internetarcade";
   $("#b-jugar").textContent = jugando ? "■ Parar" : "▶ Jugar";
 }
-function jugar() { if (!sel) { azar(); } jugando = !jugando; pintarMaquina(); if (jugando) setTimeout(() => { const f = $("#pantalla iframe"); if (f) f.focus(); }, 800); }
-function azar() { const L = filtrados().slice(0, 400); if (!L.length) return; sel = L[Math.floor(Math.random() * L.length)]; jugando = false; pintarMaquina(); pintarLista(); }
+function jugar() {
+  if (jugando) return irA(sel);                                   // parar
+  if (!sel) { azar(); return; }
+  jugando = true; pintarMaquina(); pintarLista();
+  const c = $("#canvas");
+  try {
+    const emu = new IALoader(c, sel[0]);
+    emu.start({waitAfterDownloading: false});
+    c.focus();
+    const ajusta = () => { const p = $("#pantalla"), cv = $("#canvas"); if (!p || !cv) return; const w = cv.offsetWidth || cv.width, h = cv.offsetHeight || cv.height; if (!w || !h) return; cv.style.setProperty("--k", Math.min(p.clientWidth / w, p.clientHeight / h)); };
+    setInterval(ajusta, 500); addEventListener("resize", ajusta); document.addEventListener("fullscreenchange", () => setTimeout(ajusta, 100));
+    const quita = setInterval(() => { if (window.Module && Module.calledRun) { const l = $("#cargando"); if (l) l.remove(); clearInterval(quita); } }, 1000);
+    setTimeout(() => { const l = $("#cargando"); if (l) l.remove(); clearInterval(quita); }, 30000);
+  } catch (e) { $("#cargando").textContent = "No se pudo arrancar: " + e.message; }
+}
+function azar() { const L = filtrados().slice(0, 400); if (!L.length) return; const g = L[Math.floor(Math.random() * L.length)]; if (jugando) return irA(g); sel = g; pintarMaquina(); pintarLista(); }
 $("#b-jugar").onclick = jugar;
 $("#b-azar").onclick = azar;
 $("#b-lin").onclick = () => { store.set("dda:lineas", !store.get("dda:lineas", true)); $("#pantalla").classList.toggle("sin-lineas", !store.get("dda:lineas", true)); };
+$("#maquina").addEventListener("click", e => { const c = $("#canvas"); if (c && e.target === c) c.focus(); });
 $("#b-fs").onclick = () => { const p = $("#pantalla"); (p.requestFullscreen || p.webkitRequestFullscreen || (() => {})).call(p); };
 $("#q").oninput = () => { mostrar = 150; pintarLista(); };
 $("#dec").onchange = () => { mostrar = 150; pintarLista(); };
