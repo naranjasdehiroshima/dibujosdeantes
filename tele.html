@@ -410,9 +410,9 @@ body.es-tv .tv:not(.sin-crt) .screen{border-radius:0!important}
 <main id="app"></main>
 <button class="salir-fs" onclick="salirPseudo()">✕ Salir de pantalla completa</button>
 
-<script src="catalogo.js?v=20261211c"></script>
-<script src="cine.js?v=20261211c"></script>
-<script src="nucleo.js?v=20261211c"></script>
+<script src="catalogo.js?v=20261211d"></script>
+<script src="cine.js?v=20261211d"></script>
+<script src="nucleo.js?v=20261211d"></script>
 <script>
 /* modo niños: se esconden las salas para mayores y aparece el candado */
 (() => {
@@ -476,7 +476,8 @@ const CANALPLUS = (CINE.canalplus || []).map(c => ({id: c.id, titulo: c.titulo, 
 const LASERDISC = (CINE.laserdisc || []).map(c => canalSimple(c, "LaserDisc"));
 const CLASICOS = (CINE.clasicos || []).map(c => canalSimple(c, "Cine"));
 const NAVIDAD = (CINE.navidad || []).map(t => ({id: "nav-" + t.id, titulo: t.titulo, emision: 1985, n: t.n, portada: t.portada,
-  fuentes: [t.ok ? {nombre: t.titulo, idioma: [].concat(t.idioma), soporte: "TV", calidad: t.ok.length + " vídeos", tipo: "okru-videos", ids: t.ok.map(v => v.id), titulos: t.ok.map(v => v.titulo)}
+  fuentes: [t.ia ? {nombre: t.titulo, idioma: [].concat(t.idioma), soporte: "VHS", tipo: "archive", ids: t.ia, minMB: 0}
+    : t.ok ? {nombre: t.titulo, idioma: [].concat(t.idioma), soporte: "TV", calidad: t.ok.length + " vídeos", tipo: "okru-videos", ids: t.ok.map(v => v.id), titulos: t.ok.map(v => v.titulo)}
     : {nombre: t.titulo, idioma: [].concat(t.idioma), soporte: "TV", calidad: t.n + " vídeos", tipo: "youtube-videos", ids: t.videos.map(v => v.id), titulos: t.videos.map(v => v.titulo)}]}));
 function hashDe(n) { return T.modo === "cine" ? `#cine${nombreDecada(T.era)}/${n}` : T.modo === "trailers" ? `#trailers/${n}` : T.modo === "navidad" ? `#navidad/${n}` : T.modo === "mtv" ? `#mtv/${n}` : T.modo === "scopitone" ? `#scopitone/${n}` : T.modo === "gramola" ? `#gramola/${n}` : T.modo === "laserdisc" ? `#laserdisc/${n}` : T.modo === "canalplus" ? `#canalplus/${n}` : T.modo === "series" ? `#series/${n}` : T.modo === "clasicos" ? `#clasicos/${n}` : T.modo === "tv" ? `#tv/${n}` : `#${nombreDecada(T.era)}/${n}`; }
 const azar = n => Math.floor(Math.random() * n);
