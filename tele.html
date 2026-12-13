@@ -289,6 +289,16 @@ body.es-tv .tv .screen .fx.glass{display:none!important}
 .cartelera button b{display:block;font:700 12px var(--sans);letter-spacing:.15em;text-transform:uppercase;color:#b3121c}
 .cartelera button small{display:block;margin-top:4px;opacity:.7;font-size:12px}
 .cartelera button.on{background:#ffe08a}
+.c-sesion{grid-column:1/-1;background:#1a0b0c;border:1px solid #7a2a2a;border-radius:6px;padding:12px;margin-bottom:6px}
+.c-sesion h3{text-align:left!important;font-size:17px!important;letter-spacing:.08em!important;margin:0 0 8px!important}
+.c-sesion h3 small{font:12px var(--sans);opacity:.6;letter-spacing:0;text-transform:none}
+.c-sesion p{color:#ffe9a8;opacity:.75;margin:4px 0;font:14px var(--sans)}
+.c-sesion input{width:100%;box-sizing:border-box;padding:8px 10px;margin-bottom:8px;border:1px solid #7a2a2a;border-radius:4px;background:#f3ead3;font:14px var(--sans)}
+.c-lista{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:5px;max-height:340px;overflow:auto}
+.c-lista button{display:flex;gap:8px;align-items:baseline;text-align:left;background:#f3ead3;color:#2a1a10;border:0;border-left:4px solid #b3121c;border-radius:3px;padding:6px 8px;font:13px/1.25 var(--sans);cursor:pointer}
+.c-lista button b{color:#b3121c;min-width:22px;font-size:12px}
+.c-lista button.on{background:#ffe08a;border-left-color:#2a1a10}
+.c-lista button:focus-visible{outline:3px solid #ffd54a}
 .tv.cine:fullscreen,.tv.cine.pseudo-fs{padding:0;background:#000}
 .tv.cine:fullscreen .c-telon,.tv.cine.pseudo-fs .c-telon{display:none}
 .musica-salas{max-width:980px;margin:30px auto;padding:0 16px;color:#f3e7cf}
@@ -410,9 +420,9 @@ body.es-tv .tv:not(.sin-crt) .screen{border-radius:0!important}
 <main id="app"></main>
 <button class="salir-fs" onclick="salirPseudo()">✕ Salir de pantalla completa</button>
 
-<script src="catalogo.js?v=20261211d"></script>
-<script src="cine.js?v=20261211d"></script>
-<script src="nucleo.js?v=20261211d"></script>
+<script src="catalogo.js?v=20261213b"></script>
+<script src="cine.js?v=20261213b"></script>
+<script src="nucleo.js?v=20261213b"></script>
 <script>
 /* modo niños: se esconden las salas para mayores y aparece el candado */
 (() => {
@@ -706,11 +716,28 @@ function pintarSelector() {
   box.querySelectorAll("[data-e]").forEach(b => b.onclick = () => { ponerCap(+b.dataset.e); titular(T.serie, limpio(eps[+b.dataset.e].titulo || "")); });
   const on = box.querySelector(".on"); if (on && on.scrollIntoView && !(bq && document.activeElement === bq)) on.scrollIntoView({block: "nearest"});
 }
+/* Cine clásico: el programa completo de la sesión, para elegir cualquier corto */
+function pintarSesion() {
+  const box = $("#c-sesion"); if (!box || !T || T.modo !== "clasicos") return;
+  const eps = (T.on && T.datos && T.datos.eps) || [];
+  const s = T.lista[T.canal - 1] || {};
+  if (!eps.length) { box.innerHTML = `<h3>Sesión ${T.canal} · ${esc(s.titulo || "")}</h3><p>Pulsa <b>Proyectar</b> o elige una sesión de la cartelera para ver todos sus cortos.</p>`; return; }
+  const f = (T.cFiltro || "").toLowerCase();
+  const lim = t => (t || "").replace(/_/g, " ");
+  box.innerHTML = `<h3>Sesión ${T.canal} · ${esc(s.titulo || "")} <small>${eps.length} títulos</small></h3>
+    <input id="c-buscar" type="search" placeholder="Buscar en esta sesión…" value="${esc(T.cFiltro || "")}">
+    <div class="c-lista">${eps.map((e, i) => ({e, i})).filter(o => !f || lim(o.e.titulo).toLowerCase().includes(f)).map(({e, i}) => `<button data-e="${i}" class="${i === T.epIdx ? "on" : ""}"><b>${i + 1}</b>${esc(lim(e.titulo))}</button>`).join("") || "<p>Nada con ese nombre.</p>"}</div>`;
+  box.querySelectorAll("[data-e]").forEach(b => b.onclick = () => { ponerCap(+b.dataset.e); titular(T.serie, eps[+b.dataset.e].titulo || ""); irALaTele(); });
+  const bq = $("#c-buscar"); if (bq) bq.oninput = () => { T.cFiltro = bq.value; const p = bq.selectionStart; pintarSesion(); const n = $("#c-buscar"); n.focus(); n.setSelectionRange(p, p); };
+  const on = box.querySelector(".c-lista .on"); if (on && !(bq && document.activeElement === bq)) on.scrollIntoView({block: "nearest"});
+}
 function pintarGuia() {
   const g = $("#guia"); if (!g) return;
   if (T.modo === "clasicos") {
     g.innerHTML = `<div class="cartelera"><h3>Cartelera</h3>${T.lista.map((s, i) => `<button data-c="${i + 1}" class="${i + 1 === T.canal ? "on" : ""}"><b>Sesión ${i + 1}</b> ${esc(s.titulo)}<small>${esc(s.sub || "")}</small></button>`).join("")}</div>`;
     g.querySelectorAll("[data-c]").forEach(b => b.onclick = () => { if (!T.on) { T.canal = +b.dataset.c; encender(); } else sintonizar(+b.dataset.c); pintarGuia(); });
+    g.insertAdjacentHTML("afterbegin", `<div class="c-sesion" id="c-sesion"></div>`);
+    pintarSesion();
     return;
   }
   if (T.modo === "gramola") { g.innerHTML = `<p class="g-nota">Cada <b>disco</b> es una década. Elige una canción en el selector (A1, B7…) o deja que suene sola: al acabar pasa a la siguiente.</p>`; return; }
@@ -1115,6 +1142,7 @@ function ytEnlace() {
 }
 function ahora() {
   if (T && esGram(T.modo)) pintarSelector();
+  if (T && T.modo === "clasicos") pintarSesion();
   const a = $("#ahora"); if (!a) return;
   if (!T.on || !T.lista.length) { a.innerHTML = `<span>${T.lista.length} ${T.modo === "clasicos" ? "sesiones · pulsa Proyectar o elige una sesión en la cartelera" : "canales · pulsa encender o elige un programa en la " + (esDial(T.era) ? "programación" : "página de teletexto")}.</span><span class="ctrl"><button id="a-fs" class="fs">⛶ Pantalla completa</button><button id="a-lin" title="Líneas de tele de tubo (tecla L)">Líneas CRT: ${lineasOn() ? "sí" : "no"}</button>${T.modo === "clasicos" || esGram(T.modo) ? "" : `<button id="a-crt" title="Curvatura, viñeta, reflejos y demás (tecla C)">Efectos de tele: ${crtOn() ? "sí" : "no"}</button>`}${botonParpadeo()}</span>`; $("#a-fs").onclick = pantallaCompleta; enlazarParpadeo(); if ($("#a-lin")) $("#a-lin").onclick = () => { store.set("dda:lineas", !lineasOn()); aplicarCRT(); ahora(); }; if ($("#a-crt")) $("#a-crt").onclick = () => { store.set("dda:crt:tele2", !crtOn()); aplicarCRT(); ahora(); }; return; }
   const s = T.lista[T.canal - 1];

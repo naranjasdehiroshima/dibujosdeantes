@@ -73,14 +73,17 @@ const iaDl = (id, name) => `https://archive.org/download/${encodeURIComponent(id
 const VID = /\.(mp4|m4v|mkv|webm|ogv|avi|mpe?g|vob|mov|flv|wmv|ts|m2ts)$/i;
 const ISO = /\.(iso|img)$/i;
 const canMKV = (() => { try { const v = document.createElement("video"); return !!(v.canPlayType('video/x-matroska; codecs="avc1"') || v.canPlayType("video/x-matroska") || /Chrome|Edg\//.test(navigator.userAgent)); } catch { return false; } })();
+/* Chrome ya no pinta vídeo Theora (.ogv): suena pero la imagen sale negra. Se usa el .mp4 de archive.org si existe. */
+const canTheora = (() => { try { return !!document.createElement("video").canPlayType('video/ogg; codecs="theora"'); } catch { return false; } })();
 function jugable(name) {
-  if (/\.(mp4|m4v|webm|ogv)$/i.test(name)) return 2;
+  if (/\.ogv$/i.test(name)) return canTheora ? 2 : 0.5;
+  if (/\.(mp4|m4v|webm)$/i.test(name)) return 2;
   if (/\.mkv$/i.test(name) && canMKV) return 1;
   return 0;
 }
 const RUIDO = /(remux|dvdrip|bdrip|brrip|webrip|hdtv|x26[45]|h\.?26[45]|1080p|720p|480p|micro ?hd|aleitorrent|centuryon|aniversario|e\.e\.|ed\.\d|ac3|aac|dual|multi)/i;
 function limpiar(name, serie) {
-  let b = name.split("/").pop().replace(/\.ia\.mp4$/i, "").replace(/\.[^.]+$/, "");
+  let b = name.split("/").pop().replace(/\.ia\.mp4$/i, "").replace(/\.[^.]+$/, "").replace(/_(512|256|64)kb$/i, "");
   b = b.replace(/\[[^\]]*\]/g, " ").replace(/_/g, " ").replace(/\s{2,}/g, " ").trim();
   let partes = b.split(/\s+-\s+/).map(s => s.trim()).filter(Boolean);
   if (partes.length > 1) {
@@ -99,7 +102,7 @@ function episodiosDeItem(id, meta, fuente, serieTitulo) {
     const size = +f.size || 0;
     if (ISO.test(n)) { descargas.push({name: n, size, url: iaDl(id, n)}); continue; }
     if (!VID.test(n)) continue;
-    const key = n.replace(/\.ia\.mp4$/i, "").replace(/\.[^.\/]+$/, "");
+    const key = n.replace(/\.ia\.mp4$/i, "").replace(/\.[^.\/]+$/, "").replace(/_(512|256|64)kb$/i, "");   /* x.ogv y x_512kb.mp4 son el mismo capítulo */
     if (!grupos.has(key)) grupos.set(key, []);
     grupos.get(key).push({name: n, size, url: iaDl(id, n), fmt: f.format || "", original: f.source === "original", jug: jugable(n)});
   }
@@ -111,7 +114,7 @@ function episodiosDeItem(id, meta, fuente, serieTitulo) {
     const orig = files.find(f => f.original) || files[0];
     eps.push({
       key: id + "/" + key, item: id, titulo: limpiar(orig.name, serieTitulo), files,
-      original: orig, jugables: files.filter(f => f.jug)
+      original: orig, jugables: files.filter(f => f.jug).sort((a, b) => b.jug - a.jug)
     });
   }
   eps.sort((a, b) => nat(a.key, b.key));
