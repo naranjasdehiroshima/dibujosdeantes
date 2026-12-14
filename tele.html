@@ -294,6 +294,7 @@ body.es-tv .tv .screen .fx.glass{display:none!important}
 .c-sesion h3 small{font:12px var(--sans);opacity:.6;letter-spacing:0;text-transform:none}
 .c-sesion p{color:#ffe9a8;opacity:.75;margin:4px 0;font:14px var(--sans)}
 .c-sesion input{width:100%;box-sizing:border-box;padding:8px 10px;margin-bottom:8px;border:1px solid #7a2a2a;border-radius:4px;background:#f3ead3;font:14px var(--sans)}
+.c-sesion .c-ahora{opacity:1;margin:0 0 8px;font-size:15px}.c-sesion.cp{max-width:900px;margin:12px auto}
 .c-lista{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:5px;max-height:340px;overflow:auto}
 .c-lista button{display:flex;gap:8px;align-items:baseline;text-align:left;background:#f3ead3;color:#2a1a10;border:0;border-left:4px solid #b3121c;border-radius:3px;padding:6px 8px;font:13px/1.25 var(--sans);cursor:pointer}
 .c-lista button b{color:#b3121c;min-width:22px;font-size:12px}
@@ -420,9 +421,9 @@ body.es-tv .tv:not(.sin-crt) .screen{border-radius:0!important}
 <main id="app"></main>
 <button class="salir-fs" onclick="salirPseudo()">✕ Salir de pantalla completa</button>
 
-<script src="catalogo.js?v=20261213b"></script>
-<script src="cine.js?v=20261213b"></script>
-<script src="nucleo.js?v=20261213b"></script>
+<script src="catalogo.js?v=20261214e"></script>
+<script src="cine.js?v=20261214e"></script>
+<script src="nucleo.js?v=20261214e"></script>
 <script>
 /* modo niños: se esconden las salas para mayores y aparece el candado */
 (() => {
@@ -450,7 +451,7 @@ const CINE = window.CINE || {pelis: [], trailers: []};
 const decadaCine = y => { y = y || 1985; return y >= 2000 ? 100 : y < 1980 ? 70 : (Math.floor(y / 10) * 10) % 100; };
 const CINE_SERIES = CINE.pelis.map(p => ({
   id: "cine-" + p.id, titulo: p.titulo, emision: p.anyo, anyo: p.anyo, genero: p.genero, origen: p.origen,
-  portada: p.caratula || (p.yt ? `https://i.ytimg.com/vi/${p.yt}/hqdefault.jpg` : iaImg(p.id)), caratula: p.caratula,
+  portada: p.caratula || p.cartel || (p.yt ? `https://i.ytimg.com/vi/${p.yt}/hqdefault.jpg` : p.okru ? "" : iaImg(p.id)), caratula: p.caratula,
   fuentes: [p.okru ? {nombre: p.origen, idioma: [p.idioma], soporte: "Web", tipo: "okru-videos", ids: [p.okru], titulos: [p.titulo]}
           : p.yt ? {nombre: p.origen, idioma: [p.idioma], soporte: "Web", tipo: "youtube-videos", ids: [p.yt], titulos: [p.titulo]}
                  : {nombre: p.origen, idioma: [p.idioma], soporte: /Emisión/.test(p.origen) ? "TV" : "VHS", tipo: "archive", ids: [p.id], minMB: 0}]
@@ -633,7 +634,7 @@ function vistaTele(era, canalInicial, modo = "dibujos") {
     <div class="ahora" id="ahora"></div>
     <div id="guia"></div>
   </section>`;
-  pintarGuia();
+  pintarGuia(); guiaCanalPlus();
   aplicarCRT();
   document.querySelectorAll(".g-discos [data-c]").forEach(el => el.onclick = () => { T.lista = T.lista.filter(c => !c.esAnyo); T.gAnyo = null; const sa = $("#g-anyo"); if (sa) sa.value = ""; if (!T.on) { T.canal = +el.dataset.c; encender(); } else sintonizar(+el.dataset.c); });
   if ($("#g-anyo")) $("#g-anyo").onchange = e => ponerAnyo(+e.target.value || null);
@@ -716,16 +717,21 @@ function pintarSelector() {
   box.querySelectorAll("[data-e]").forEach(b => b.onclick = () => { ponerCap(+b.dataset.e); titular(T.serie, limpio(eps[+b.dataset.e].titulo || "")); });
   const on = box.querySelector(".on"); if (on && on.scrollIntoView && !(bq && document.activeElement === bq)) on.scrollIntoView({block: "nearest"});
 }
+/* Canal+: lista de lo grabado en el canal, para saber qué película es y elegirla */
+function guiaCanalPlus() { const g = $("#guia"); if (!g || T.modo !== "canalplus" || $("#c-sesion")) return; g.insertAdjacentHTML("afterbegin", `<div class="c-sesion cp" id="c-sesion"></div>`); pintarSesion(); }
 /* Cine clásico: el programa completo de la sesión, para elegir cualquier corto */
 function pintarSesion() {
-  const box = $("#c-sesion"); if (!box || !T || T.modo !== "clasicos") return;
+  const box = $("#c-sesion"); if (!box || !T || (T.modo !== "clasicos" && T.modo !== "canalplus")) return;
+  const cp = T.modo === "canalplus";
   const eps = (T.on && T.datos && T.datos.eps) || [];
   const s = T.lista[T.canal - 1] || {};
-  if (!eps.length) { box.innerHTML = `<h3>Sesión ${T.canal} · ${esc(s.titulo || "")}</h3><p>Pulsa <b>Proyectar</b> o elige una sesión de la cartelera para ver todos sus cortos.</p>`; return; }
+  const cab = cp ? `Canal ${T.canal} · ${esc(s.titulo || "")}` : `Sesión ${T.canal} · ${esc(s.titulo || "")}`;
+  if (!eps.length) { box.innerHTML = `<h3>${cab}</h3><p>${cp ? "Enciende la tele o elige un canal para ver qué hay grabado." : "Pulsa <b>Proyectar</b> o elige una sesión de la cartelera para ver todos sus cortos."}</p>`; return; }
   const f = (T.cFiltro || "").toLowerCase();
   const lim = t => (t || "").replace(/_/g, " ");
-  box.innerHTML = `<h3>Sesión ${T.canal} · ${esc(s.titulo || "")} <small>${eps.length} títulos</small></h3>
-    <input id="c-buscar" type="search" placeholder="Buscar en esta sesión…" value="${esc(T.cFiltro || "")}">
+  const act = eps[T.epIdx];
+  box.innerHTML = `<h3>${cab} <small>${eps.length} títulos</small></h3>${act ? `<p class="c-ahora">▶ Ahora: <b>${esc(lim(act.titulo))}</b></p>` : ""}
+    <input id="c-buscar" type="search" placeholder="${cp ? "Buscar en este canal…" : "Buscar en esta sesión…"}" value="${esc(T.cFiltro || "")}">
     <div class="c-lista">${eps.map((e, i) => ({e, i})).filter(o => !f || lim(o.e.titulo).toLowerCase().includes(f)).map(({e, i}) => `<button data-e="${i}" class="${i === T.epIdx ? "on" : ""}"><b>${i + 1}</b>${esc(lim(e.titulo))}</button>`).join("") || "<p>Nada con ese nombre.</p>"}</div>`;
   box.querySelectorAll("[data-e]").forEach(b => b.onclick = () => { ponerCap(+b.dataset.e); titular(T.serie, eps[+b.dataset.e].titulo || ""); irALaTele(); });
   const bq = $("#c-buscar"); if (bq) bq.oninput = () => { T.cFiltro = bq.value; const p = bq.selectionStart; pintarSesion(); const n = $("#c-buscar"); n.focus(); n.setSelectionRange(p, p); };
@@ -807,7 +813,7 @@ async function sintonizar(n, epForzado) {
   history.replaceState(null, "", hashDe(n));
   const s = T.lista[n - 1];
   if (esDial(T.era)) girarDial(); else osd90("CH " + String(n).padStart(2, "0"));
-  pintarGuia();
+  pintarGuia(); guiaCanalPlus();
   setMedio(""); setMsg("");
   ruido(true);
   if ($("#vcr")) { $("#vcr").classList.remove("carga"); vfd("SEARCH ▸▸"); }
@@ -1142,7 +1148,7 @@ function ytEnlace() {
 }
 function ahora() {
   if (T && esGram(T.modo)) pintarSelector();
-  if (T && T.modo === "clasicos") pintarSesion();
+  if (T && (T.modo === "clasicos" || T.modo === "canalplus")) pintarSesion();
   const a = $("#ahora"); if (!a) return;
   if (!T.on || !T.lista.length) { a.innerHTML = `<span>${T.lista.length} ${T.modo === "clasicos" ? "sesiones · pulsa Proyectar o elige una sesión en la cartelera" : "canales · pulsa encender o elige un programa en la " + (esDial(T.era) ? "programación" : "página de teletexto")}.</span><span class="ctrl"><button id="a-fs" class="fs">⛶ Pantalla completa</button><button id="a-lin" title="Líneas de tele de tubo (tecla L)">Líneas CRT: ${lineasOn() ? "sí" : "no"}</button>${T.modo === "clasicos" || esGram(T.modo) ? "" : `<button id="a-crt" title="Curvatura, viñeta, reflejos y demás (tecla C)">Efectos de tele: ${crtOn() ? "sí" : "no"}</button>`}${botonParpadeo()}</span>`; $("#a-fs").onclick = pantallaCompleta; enlazarParpadeo(); if ($("#a-lin")) $("#a-lin").onclick = () => { store.set("dda:lineas", !lineasOn()); aplicarCRT(); ahora(); }; if ($("#a-crt")) $("#a-crt").onclick = () => { store.set("dda:crt:tele2", !crtOn()); aplicarCRT(); ahora(); }; return; }
   const s = T.lista[T.canal - 1];

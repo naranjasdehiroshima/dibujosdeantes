@@ -163,6 +163,7 @@ footer{color:var(--dim);font-size:13px;padding:40px 0 30px;border-top:1px solid 
 #pantalla.pseudo-fs{position:fixed!important;inset:0!important;z-index:9999;width:100vw!important;height:100vh!important;max-width:none!important;border-radius:0!important;background:#000;margin:0!important}
 #pantalla.pseudo-fs video,#pantalla.pseudo-fs iframe{width:100%;height:100%;object-fit:contain}
 #salir-fs{position:fixed;top:14px;right:14px;z-index:10000}
+.card.nov{display:flex;flex-direction:column}.card.nov>a{display:block}.nov-links{display:flex;flex-direction:column;gap:4px;margin-top:6px;font-size:13px}.nov-links a{color:inherit;text-decoration:underline;opacity:.85}
 </style>
 </head>
 <body>
@@ -178,6 +179,7 @@ footer{color:var(--dim);font-size:13px;padding:40px 0 30px;border-top:1px solid 
       <a href="#/series" data-tab="series">📺 Series</a>
       <a href="#/peliculas" data-tab="peliculas">🎬 Películas</a>
       <a href="#/scifi" data-tab="scifi">🚀 Ciencia ficción</a>
+      <a href="#/espana" data-tab="espana">🆕 España hoy</a>
       <a href="tele.html">📺 La tele</a>
       <a href="tele.html#videoclub">📼 Videoclub</a>
       <a href="tele.html#tv/1">📡 Televisión</a>
@@ -205,9 +207,9 @@ footer{color:var(--dim);font-size:13px;padding:40px 0 30px;border-top:1px solid 
   <div class="controles"><button class="btn pri" id="dlg-copy">Copiar</button><button class="btn" onclick="dlg.close()">Cerrar</button></div>
 </dialog>
 
-<script src="catalogo.js?v=20261213b"></script>
-<script src="cine.js?v=20261213b"></script>
-<script src="nucleo.js?v=20261213b"></script>
+<script src="catalogo.js?v=20261214e"></script>
+<script src="cine.js?v=20261214e"></script>
+<script src="nucleo.js?v=20261214e"></script>
 <script>
 /* modo niños: se esconden las salas para mayores y aparece el candado */
 (() => {
@@ -290,7 +292,7 @@ let CTX = null;
 const decadaPeli = y => { y = y || 1985; return y >= 2000 ? 100 : y < 1980 ? 70 : (Math.floor(y / 10) * 10) % 100; };
 const PELIS = ((window.CINE && window.CINE.pelis) || []).map(p => ({
   id: "cine-" + p.id, peli: true, titulo: p.titulo, anyo: p.anyo, genero: p.genero || "Otras", origen: p.origen, edad: p.edad, cartel: p.cartel,
-  portada: p.caratula || (p.yt ? `https://i.ytimg.com/vi/${p.yt}/hqdefault.jpg` : iaImg(p.id)), pais: "", sinopsis: "",
+  portada: p.caratula || p.cartel || (p.yt ? `https://i.ytimg.com/vi/${p.yt}/hqdefault.jpg` : p.okru ? "" : iaImg(p.id)), pais: "", sinopsis: "",
   fuentes: [p.okru ? {nombre: p.origen, idioma: [p.idioma], soporte: "Web", tipo: "okru-videos", ids: [p.okru], titulos: [p.titulo]}
           : p.yt ? {nombre: p.origen, idioma: [p.idioma], soporte: "Web", tipo: "youtube-videos", ids: [p.yt], titulos: [p.titulo]}
                  : {nombre: p.origen, idioma: [p.idioma], soporte: /Emisión/.test(p.origen) ? "TV" : "VHS", tipo: "archive", ids: [p.id], minMB: 0}]
@@ -301,6 +303,22 @@ function enlaceTele(s) {   // mismo orden que en tele.html: por década y títul
   return `tele.html#cine${nombreDecada(e)}/${n}/play`;
 }
 const FP = store.get("dda:filtrosPelis", {idioma: "todos", genero: "", decada: "", texto: ""});
+/* ---------- novedades de España: series y cine actual, para buscarlas en plataformas de México ---------- */
+const NOVEDADES = ((window.CINE && window.CINE.novedades) || []).map(n => ({
+  id: "nuevo-" + n.id, nueva: true, peli: n.tipo === "peli", titulo: n.titulo, anyo: n.anyo, nota: n.nota || "", pais: "España", sinopsis: "", edad: "16",
+  fuentes: [{nombre: "ok.ru", idioma: ["es"], soporte: "Web", tipo: "okru-videos", ids: n.ok, titulos: n.titulos}]
+    .concat(n.ca ? [{nombre: "En català (ok.ru)", idioma: ["ca"], soporte: "Web", tipo: "okru-videos", ids: n.ca, titulos: n.ca.map((_, i) => "Capítol " + (i + 1))}] : [])
+}));
+const buscarMX = t => `https://www.justwatch.com/mx/buscar?q=${encodeURIComponent(t.replace(/\s*\(.*?\)\s*/g, " ").trim())}`;
+function vistaEspana() {
+  const tarjeta = s => `<div class="card nov"><a href="#/serie/${esc(s.id)}">${thumbHTML(s)}</a><div class="meta">
+      <div class="t">${esc(s.titulo)}</div><div class="s">${[s.anyo, s.nota].filter(Boolean).map(esc).join(" · ")}</div>
+      <div class="nov-links"><a href="#/serie/${esc(s.id)}">▶ Ver aquí</a><a href="${buscarMX(s.titulo)}" target="_blank" rel="noopener">🔎 ¿Dónde está en México?</a></div></div></div>`;
+  const bloque = (tit, ls) => ls.length ? `<section><h2 class="sec">${tit} <span>${ls.length}</span></h2><div class="grid">${ls.sort((a, b) => (b.anyo || 0) - (a.anyo || 0) || nat(a.titulo, b.titulo)).map(tarjeta).join("")}</div></section>` : "";
+  app.innerHTML = `<section><h2 class="sec" style="margin-top:22px">🆕 España hoy <span>series y cine español reciente, para tenerlos en cuenta y buscarlos en las plataformas de México (JustWatch)</span></h2></section>
+    ${bloque("Series", NOVEDADES.filter(s => !s.peli))}
+    ${bloque("Películas", NOVEDADES.filter(s => s.peli))}`;
+}
 function vistaPeliculas() {
   const generos = [...new Set(PELIS.map(p => p.genero))].sort((a, b) => nat(a, b));
   app.innerHTML = `
@@ -361,7 +379,7 @@ function vistaScifi() {
 }
 
 function vistaSerie(sid, fi = 0, epKey = null) {
-  const s = CAT_TODO.find(x => x.id === sid) || PELIS.find(x => x.id === sid);
+  const s = CAT_TODO.find(x => x.id === sid) || PELIS.find(x => x.id === sid) || NOVEDADES.find(x => x.id === sid);
   if (!s) { app.innerHTML = `<p class="carga">No encuentro esa serie. <a href="#/">Volver</a></p>`; return; }
   fi = Math.min(+fi || 0, s.fuentes.length - 1);
   if (!+fi && s.fuentes[0] && s.fuentes[0].tipo === "youtube-busqueda") {   // siempre primero una versión que se pueda ver
@@ -766,7 +784,7 @@ window.addEventListener("message", e => {
 function ruta() {
   const h = location.hash.replace(/^#\/?/, "");
   const [a, b, c, ...d] = h.split("/");
-  const tab = a === "mayores" ? "mayores" : a === "scifi" ? "scifi" : a === "buscar" ? "buscar" : (a === "series" || (a === "serie" && SERIES_REAL.some(s => s.id === b))) ? "series" : (a === "peliculas" || (a === "serie" && (b || "").startsWith("cine-"))) ? "peliculas" : "inicio";
+  const tab = a === "mayores" ? "mayores" : a === "scifi" ? "scifi" : (a === "espana" || (a === "serie" && (b || "").startsWith("nuevo-"))) ? "espana" : a === "buscar" ? "buscar" : (a === "series" || (a === "serie" && SERIES_REAL.some(s => s.id === b))) ? "series" : (a === "peliculas" || (a === "serie" && (b || "").startsWith("cine-"))) ? "peliculas" : "inicio";
   document.querySelectorAll("nav.tabs a[data-tab]").forEach(x => x.classList.toggle("on", x.dataset.tab === tab));
   if (a === "serie" && b) {
     if (CTX && CTX.serie.id === b && String(CTX.fi) === String(+c || 0) && d.length) {
@@ -779,6 +797,7 @@ function ruta() {
   else if (a === "peliculas") vistaPeliculas();
   else if (a === "series") vistaInicio(true);
   else if (a === "scifi") vistaScifi();
+  else if (a === "espana") vistaEspana();
   else if (a === "mayores") vistaMayores();
   else vistaInicio(false);
   window.scrollTo(0, 0);
