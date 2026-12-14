@@ -207,9 +207,9 @@ footer{color:var(--dim);font-size:13px;padding:40px 0 30px;border-top:1px solid 
   <div class="controles"><button class="btn pri" id="dlg-copy">Copiar</button><button class="btn" onclick="dlg.close()">Cerrar</button></div>
 </dialog>
 
-<script src="catalogo.js?v=20261214e"></script>
-<script src="cine.js?v=20261214e"></script>
-<script src="nucleo.js?v=20261214e"></script>
+<script src="catalogo.js?v=20261214h"></script>
+<script src="cine.js?v=20261214h"></script>
+<script src="nucleo.js?v=20261214h"></script>
 <script>
 /* modo niños: se esconden las salas para mayores y aparece el candado */
 (() => {
@@ -305,7 +305,7 @@ function enlaceTele(s) {   // mismo orden que en tele.html: por década y títul
 const FP = store.get("dda:filtrosPelis", {idioma: "todos", genero: "", decada: "", texto: ""});
 /* ---------- novedades de España: series y cine actual, para buscarlas en plataformas de México ---------- */
 const NOVEDADES = ((window.CINE && window.CINE.novedades) || []).map(n => ({
-  id: "nuevo-" + n.id, nueva: true, peli: n.tipo === "peli", titulo: n.titulo, anyo: n.anyo, nota: n.nota || "", pais: "España", sinopsis: "", edad: "16",
+  id: "nuevo-" + n.id, nueva: true, peli: n.tipo === "peli", titulo: n.titulo, anyo: n.anyo, nota: n.nota || "", pais: "España", cartel: n.cartel, portada: n.portada || "", sinopsis: "", edad: "16",
   fuentes: [{nombre: "ok.ru", idioma: ["es"], soporte: "Web", tipo: "okru-videos", ids: n.ok, titulos: n.titulos}]
     .concat(n.ca ? [{nombre: "En català (ok.ru)", idioma: ["ca"], soporte: "Web", tipo: "okru-videos", ids: n.ca, titulos: n.ca.map((_, i) => "Capítol " + (i + 1))}] : [])
 }));
@@ -432,6 +432,10 @@ async function cargarFuente(epKey) {
   }
   if (f.tipo === "youtube-videos") {
     CTX.eps = (f.ids || []).map((id, i) => ({key: "yt:" + id, yt: id, titulo: (f.titulos && f.titulos[i]) || "Vídeo " + (i + 1), item: "YouTube"}));
+    montarSala(); elegirInicial(epKey); return;
+  }
+  if (f.tipo === "mp4-videos") {
+    CTX.eps = (await cargarEpisodios(s, CTX.fi)).eps; CTX.descargas = [];
     montarSala(); elegirInicial(epKey); return;
   }
   // archive.org

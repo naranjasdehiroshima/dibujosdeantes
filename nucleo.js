@@ -171,6 +171,10 @@ async function cargarEpisodios(serie, fi) {
   if (f.tipo === "dailymotion-videos") return {tipo: "dm", eps: (f.ids || []).map((id, i) => ({key: "dm:" + id, dm: id, titulo: (f.titulos && f.titulos[i]) || "Vídeo " + (i + 1), item: "Dailymotion"}))};
   if (f.tipo === "mixto") return {tipo: "mixto", eps: (f.items || []).map((x, i) => x.ok ? {key: "ok:" + x.ok, ok: x.ok, titulo: x.titulo || "Vídeo " + (i + 1), item: "ok.ru"} : {key: "yt:" + x.yt, yt: x.yt, titulo: x.titulo || "Vídeo " + (i + 1), item: "YouTube"})};
   if (f.tipo === "youtube-videos") return {tipo: "yt", eps: (f.ids || []).map((id, i) => ({key: "yt:" + id, yt: id, titulo: (f.titulos && f.titulos[i]) || "Vídeo " + (i + 1), item: "YouTube"}))};
+  if (f.tipo === "mp4-videos") return {tipo: "archive", eps: (f.urls || []).map((u, i) => {   /* .mp4 directo (p. ej. 3Cat) */
+    const j = {name: (f.titulos && f.titulos[i] || "video") + ".mp4", size: 0, url: u, fmt: "MPEG4", jug: 2};
+    return {key: "mp4:" + u, item: f.nombre || "", titulo: (f.titulos && f.titulos[i]) || "Vídeo " + (i + 1), files: [j], original: j, jugables: [j]};
+  })};
   if (f.tipo === "youtube-busqueda") return {tipo: "nada", eps: []};
   let ids = f.tipo === "archive-busqueda" ? (await iaSearch(f.q, 500)).map(d => d.identifier).sort(nat) : [...(f.ids || [])];
   ids = [...new Set([...ids, ...extras(serie.id, fi)])];
