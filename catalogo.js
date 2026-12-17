@@ -37726,5 +37726,47 @@ window.CATALOGO = [
    }
   ],
   "edad": "12"
+ },
+ {
+  "id": "el-zorro-peliculas",
+  "real": true,
+  "titulo": "El Zorro (películas de los 60 y 70)",
+  "anyo": 1962,
+  "emision": 1962,
+  "pais": "España / Italia / Francia",
+  "sinopsis": "Las aventuras del Zorro del cine europeo de los 60 y 70: La venganza del Zorro, Las tres espadas del Zorro, El Zorro contra Maciste, El Zorro de Monterrey…",
+  "fuentes": [
+   {
+    "nombre": "Películas (ok.ru)",
+    "idioma": [
+     "es"
+    ],
+    "soporte": "Cine",
+    "calidad": "8 películas",
+    "tipo": "okru-videos",
+    "ids": [
+     "16350169664061",
+     "16318604249661",
+     "16318604642877",
+     "16350168418877",
+     "16318604053053",
+     "16350166125117",
+     "16350164945469",
+     "16350165076541"
+    ],
+    "titulos": [
+     "La venganza del Zorro (1962)",
+     "Las tres espadas del Zorro (1963)",
+     "El Zorro y los 3 Mosqueteros (1963)",
+     "El Zorro contra Maciste (1963)",
+     "El Zorro Cabalga Otra Vez (1964)",
+     "La ultima aventura del Zorro (1970)",
+     "El Zorro de Monterrey (1971)",
+     "El Zorro en la corte de Inglaterra (1971)"
+    ]
+   }
+  ],
+  "genero": "Aventuras",
+  "edad": "7"
  }
 ];
