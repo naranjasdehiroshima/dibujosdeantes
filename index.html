@@ -207,9 +207,9 @@ footer{color:var(--dim);font-size:13px;padding:40px 0 30px;border-top:1px solid 
   <div class="controles"><button class="btn pri" id="dlg-copy">Copiar</button><button class="btn" onclick="dlg.close()">Cerrar</button></div>
 </dialog>
 
-<script src="catalogo.js?v=20261217a"></script>
-<script src="cine.js?v=20261217a"></script>
-<script src="nucleo.js?v=20261217a"></script>
+<script src="catalogo.js?v=20261217b"></script>
+<script src="cine.js?v=20261217b"></script>
+<script src="nucleo.js?v=20261217b"></script>
 <script>
 /* modo niños: se esconden las salas para mayores y aparece el candado */
 (() => {
@@ -306,7 +306,8 @@ const FP = store.get("dda:filtrosPelis", {idioma: "todos", genero: "", decada: "
 /* ---------- novedades de España: series y cine actual, para buscarlas en plataformas de México ---------- */
 const NOVEDADES = ((window.CINE && window.CINE.novedades) || []).map(n => ({
   id: "nuevo-" + n.id, nueva: true, peli: n.tipo === "peli", titulo: n.titulo, anyo: n.anyo, nota: n.nota || "", pais: "España", cartel: n.cartel, portada: n.portada || "", sinopsis: "", edad: "16",
-  fuentes: [{nombre: "ok.ru", idioma: ["es"], soporte: "Web", tipo: "okru-videos", ids: n.ok, titulos: n.titulos}]
+  fuentes: (n.yt ? [{nombre: "YouTube", idioma: ["es"], soporte: "Web", tipo: "youtube-videos", ids: [n.yt], titulos: n.titulos}]
+    : [{nombre: "ok.ru", idioma: ["es"], soporte: "Web", tipo: "okru-videos", ids: n.ok, titulos: n.titulos}])
     .concat(n.ca ? [{nombre: "En català (ok.ru)", idioma: ["ca"], soporte: "Web", tipo: "okru-videos", ids: n.ca, titulos: n.ca.map((_, i) => "Capítol " + (i + 1))}] : [])
 }));
 const buscarMX = t => `https://www.justwatch.com/mx/buscar?q=${encodeURIComponent(t.replace(/\s*\(.*?\)\s*/g, " ").trim())}`;
