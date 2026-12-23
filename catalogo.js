@@ -5736,7 +5736,8 @@ window.CATALOGO = [
     ]
    }
   ],
-  "edad": "TP"
+  "edad": "TP",
+  "portada": "carteles/p-serase-hombre.jpg"
  },
  {
   "id": "erase-una-vez-la-vida",
@@ -6318,7 +6319,8 @@ window.CATALOGO = [
    }
   ],
   "estudio": "Antena 3",
-  "edad": "7"
+  "edad": "7",
+  "portada": "carteles/p-sfarmacia-de-guardia.jpg"
  },
  {
   "id": "flipper-lopaka",
@@ -10241,7 +10243,8 @@ window.CATALOGO = [
     "id": "PLnRWgs8VJa1WM5rS8Sl1iNJaXFAPiHOON"
    }
   ],
-  "edad": "7"
+  "edad": "7",
+  "portada": "carteles/p-spantera-rosa.jpg"
  },
  {
   "id": "memole",
@@ -12433,7 +12436,8 @@ window.CATALOGO = [
    }
   ],
   "genero": "Ciencia ficción",
-  "edad": "12"
+  "edad": "12",
+  "portada": "carteles/p-spistoleros-solitarios.jpg"
  },
  {
   "id": "pitufos",
@@ -20379,7 +20383,8 @@ window.CATALOGO = [
      "15 · El caveperro"
     ]
    }
-  ]
+  ],
+  "portada": "carteles/p-scavernicola-y-su-hijo.jpg"
  },
  {
   "id": "capitan-cavernicola",
@@ -20489,7 +20494,8 @@ window.CATALOGO = [
      "Capitán Cavernícola · recopilación"
     ]
    }
-  ]
+  ],
+  "portada": "carteles/p-scapitan-cavernicola.jpg"
  },
  {
   "id": "travesuras-picapiedra",
@@ -20550,7 +20556,8 @@ window.CATALOGO = [
      "Capítulo 110"
     ]
    }
-  ]
+  ],
+  "portada": "carteles/p-stravesuras-picapiedra.jpg"
  },
  {
   "id": "super-amigos",
@@ -20697,7 +20704,8 @@ window.CATALOGO = [
      "Capítulo 28"
     ]
    }
-  ]
+  ],
+  "portada": "carteles/p-ssuper-amigos.jpg"
  },
  {
   "id": "show-scooby-doo",
@@ -20802,7 +20810,8 @@ window.CATALOGO = [
      "3x16"
     ]
    }
-  ]
+  ],
+  "cartel": "carteles/p-sshow-scooby-doo.jpg"
  },
  {
   "id": "snooper-blabber",
@@ -20932,7 +20941,8 @@ window.CATALOGO = [
      "Snooper y Blabber"
     ]
    }
-  ]
+  ],
+  "portada": "carteles/p-ssnooper-blabber.jpg"
  },
  {
   "id": "street-fighter-2-v",
@@ -21015,7 +21025,8 @@ window.CATALOGO = [
      "29 · Lucha Para El Final (Ultimo Round ) Final serie"
     ]
    }
-  ]
+  ],
+  "cartel": "carteles/p-sstreet-fighter-2-v.jpg"
  },
  {
   "id": "beatles-dibujos",
@@ -21074,7 +21085,8 @@ window.CATALOGO = [
      "Los Beatles"
     ]
    }
-  ]
+  ],
+  "portada": "carteles/p-sbeatles-dibujos.jpg"
  },
  {
   "id": "sombrita",
@@ -21101,7 +21113,8 @@ window.CATALOGO = [
     ]
    }
   ],
-  "original": "The Shadow"
+  "original": "The Shadow",
+  "portada": "carteles/p-ssombrita.jpg"
  },
  {
   "id": "fantasmagorico",
@@ -21134,7 +21147,8 @@ window.CATALOGO = [
     ]
    }
   ],
-  "original": "Space Ghost"
+  "original": "Space Ghost",
+  "portada": "carteles/p-sfantasmagorico.jpg"
  },
  {
   "id": "llanero-solitario-dibujos",
@@ -21162,7 +21176,8 @@ window.CATALOGO = [
     ]
    }
   ],
-  "original": "The Lone Ranger"
+  "original": "The Lone Ranger",
+  "portada": "carteles/p-sllanero-solitario-dibujos.jpg"
  },
  {
   "id": "jeannie-dibujos",
@@ -21189,7 +21204,8 @@ window.CATALOGO = [
     ]
    }
   ],
-  "original": "Jeannie"
+  "original": "Jeannie",
+  "portada": "carteles/p-sjeannie-dibujos.jpg"
  },
  {
   "id": "as-del-espacio",
@@ -21215,7 +21231,8 @@ window.CATALOGO = [
     ]
    }
   ],
-  "original": "Uchū Ace"
+  "original": "Uchū Ace",
+  "portada": "carteles/p-sas-del-espacio.jpg"
  },
  {
   "id": "superboy-dibujos",
@@ -21242,7 +21259,8 @@ window.CATALOGO = [
     ]
    }
   ],
-  "original": "Superboy"
+  "original": "Superboy",
+  "portada": "carteles/p-ssuperboy-dibujos.jpg"
  },
  {
   "id": "astroboy-1963",
@@ -21269,7 +21287,8 @@ window.CATALOGO = [
     ]
    }
   ],
-  "original": "Tetsuwan Atom"
+  "original": "Tetsuwan Atom",
+  "cartel": "carteles/p-sastroboy-1963.jpg"
  },
  {
   "id": "tres-espaciales",
@@ -21296,7 +21315,8 @@ window.CATALOGO = [
     ]
    }
   ],
-  "original": "The Space Kidettes"
+  "original": "The Space Kidettes",
+  "portada": "carteles/p-stres-espaciales.jpg"
  },
  {
   "id": "hormiga-atomica",
@@ -21327,7 +21347,8 @@ window.CATALOGO = [
     ]
    }
   ],
-  "original": "Atom Ant"
+  "original": "Atom Ant",
+  "portada": "carteles/p-shormiga-atomica.jpg"
  },
  {
   "id": "inspector-ardilla",
@@ -21354,7 +21375,8 @@ window.CATALOGO = [
     ]
    }
   ],
-  "original": "Secret Squirrel"
+  "original": "Secret Squirrel",
+  "portada": "carteles/p-sinspector-ardilla.jpg"
  },
  {
   "id": "mickey-mouse",
@@ -21423,7 +21445,8 @@ window.CATALOGO = [
     ]
    }
   ],
-  "original": "Yogi Bear"
+  "original": "Yogi Bear",
+  "portada": "carteles/p-soso-yogui.jpg"
  },
  {
   "id": "moby-dick-mightor",
@@ -21450,7 +21473,8 @@ window.CATALOGO = [
     ]
    }
   ],
-  "original": "Moby Dick and Mighty Mightor"
+  "original": "Moby Dick and Mighty Mightor",
+  "portada": "carteles/p-smoby-dick-mightor.jpg"
  },
  {
   "id": "lobo-hokey",
@@ -21477,7 +21501,8 @@ window.CATALOGO = [
     ]
    }
   ],
-  "original": "Hokey Wolf"
+  "original": "Hokey Wolf",
+  "portada": "carteles/p-slobo-hokey.jpg"
  },
  {
   "id": "tres-mosqueteros-hb",
@@ -21504,7 +21529,8 @@ window.CATALOGO = [
     ]
    }
   ],
-  "original": "The Three Musketeers"
+  "original": "The Three Musketeers",
+  "portada": "carteles/p-stres-mosqueteros-hb.jpg"
  },
  {
   "id": "superman-dibujos",
@@ -21537,7 +21563,8 @@ window.CATALOGO = [
     ]
    }
   ],
-  "original": "Superman"
+  "original": "Superman",
+  "cartel": "carteles/p-ssuperman-dibujos.jpg"
  },
  {
   "id": "gata-loca",
@@ -21563,7 +21590,8 @@ window.CATALOGO = [
     ]
    }
   ],
-  "original": "Krazy Kat"
+  "original": "Krazy Kat",
+  "portada": "carteles/p-sgata-loca.jpg"
  },
  {
   "id": "ironman-28",
@@ -21589,7 +21617,8 @@ window.CATALOGO = [
     ]
    }
   ],
-  "original": "Tetsujin 28-go"
+  "original": "Tetsujin 28-go",
+  "cartel": "carteles/p-sironman-28.jpg"
  },
  {
   "id": "hombre-par",
@@ -21616,7 +21645,8 @@ window.CATALOGO = [
      "El Hombre Par ( 1x03 )"
     ]
    }
-  ]
+  ],
+  "portada": "carteles/p-shombre-par.jpg"
  },
  {
   "id": "cool-mccool",
@@ -21642,7 +21672,8 @@ window.CATALOGO = [
     ]
    }
   ],
-  "original": "Cool McCool"
+  "original": "Cool McCool",
+  "portada": "carteles/p-scool-mccool.jpg"
  },
  {
   "id": "oswald",
@@ -21671,7 +21702,8 @@ window.CATALOGO = [
     ]
    }
   ],
-  "original": "Oswald the Lucky Rabbit"
+  "original": "Oswald the Lucky Rabbit",
+  "portada": "carteles/p-soswald.jpg"
  },
  {
   "id": "cuentos-clasicos",
@@ -21698,7 +21730,8 @@ window.CATALOGO = [
      "Los Tres Chanchitos ( Cuento Musical ) Audio Latino"
     ]
    }
-  ]
+  ],
+  "portada": "carteles/p-scuentos-clasicos.jpg"
  },
  {
   "id": "angel-del-espacio",
@@ -21724,7 +21757,8 @@ window.CATALOGO = [
     ]
    }
   ],
-  "original": "Space Angel"
+  "original": "Space Angel",
+  "portada": "carteles/p-sangel-del-espacio.jpg"
  },
  {
   "id": "mr-magoo",
@@ -21751,7 +21785,8 @@ window.CATALOGO = [
     ]
    }
   ],
-  "original": "The Famous Adventures of Mr. Magoo"
+  "original": "The Famous Adventures of Mr. Magoo",
+  "portada": "carteles/p-smr-magoo.jpg"
  },
  {
   "id": "marvel-1966",
@@ -21788,7 +21823,8 @@ window.CATALOGO = [
     ]
    }
   ],
-  "original": "The Marvel Super Heroes / Spider-Man"
+  "original": "The Marvel Super Heroes / Spider-Man",
+  "portada": "carteles/p-smarvel-1966.jpg"
  },
  {
   "id": "pecos-bill",
@@ -21815,7 +21851,8 @@ window.CATALOGO = [
     ]
    }
   ],
-  "original": "Pecos Bill"
+  "original": "Pecos Bill",
+  "portada": "carteles/p-specos-bill.jpg"
  },
  {
   "id": "rocky-bullwinkle",
@@ -21844,7 +21881,8 @@ window.CATALOGO = [
     ]
    }
   ],
-  "original": "The Rocky and Bullwinkle Show"
+  "original": "The Rocky and Bullwinkle Show",
+  "portada": "carteles/p-srocky-bullwinkle.jpg"
  },
  {
   "id": "shazzan",
@@ -21873,7 +21911,8 @@ window.CATALOGO = [
     ]
    }
   ],
-  "original": "Shazzan"
+  "original": "Shazzan",
+  "portada": "carteles/p-sshazzan.jpg"
  },
  {
   "id": "flash-gordon-1979",
@@ -21900,7 +21939,8 @@ window.CATALOGO = [
     ]
    }
   ],
-  "original": "The New Adventures of Flash Gordon"
+  "original": "The New Adventures of Flash Gordon",
+  "portada": "carteles/p-sflash-gordon-1979.jpg"
  },
  {
   "id": "dick-tracy",
@@ -21927,7 +21967,8 @@ window.CATALOGO = [
     ]
    }
   ],
-  "original": "The Dick Tracy Show"
+  "original": "The Dick Tracy Show",
+  "portada": "carteles/p-sdick-tracy.jpg"
  },
  {
   "id": "capitan-centella",
@@ -21952,7 +21993,8 @@ window.CATALOGO = [
      "Capitán Centella"
     ]
    }
-  ]
+  ],
+  "portada": "carteles/p-scapitan-centella.jpg"
  },
  {
   "id": "pebbles-bamm-bamm",
@@ -21979,7 +22021,8 @@ window.CATALOGO = [
     ]
    }
   ],
-  "original": "The Pebbles and Bamm-Bamm Show"
+  "original": "The Pebbles and Bamm-Bamm Show",
+  "portada": "carteles/p-spebbles-bamm-bamm.jpg"
  },
  {
   "id": "tortuga-dartanan",
@@ -22006,7 +22049,8 @@ window.CATALOGO = [
     ]
    }
   ],
-  "original": "Touché Turtle and Dum Dum"
+  "original": "Touché Turtle and Dum Dum",
+  "portada": "carteles/p-stortuga-dartanan.jpg"
  },
  {
   "id": "super-globetrotters",
@@ -22033,7 +22077,8 @@ window.CATALOGO = [
     ]
    }
   ],
-  "original": "The Super Globetrotters"
+  "original": "The Super Globetrotters",
+  "portada": "carteles/p-ssuper-globetrotters.jpg"
  },
  {
   "id": "godzilla-1978",
@@ -22062,7 +22107,8 @@ window.CATALOGO = [
     ]
    }
   ],
-  "original": "Godzilla"
+  "original": "Godzilla",
+  "portada": "carteles/p-sgodzilla-1978.jpg"
  },
  {
   "id": "jonny-quest",
@@ -22089,7 +22135,8 @@ window.CATALOGO = [
     ]
    }
   ],
-  "original": "Jonny Quest"
+  "original": "Jonny Quest",
+  "portada": "carteles/p-sjonny-quest.jpg"
  },
  {
   "id": "pajaro-loco",
@@ -22116,7 +22163,8 @@ window.CATALOGO = [
     ]
    }
   ],
-  "original": "Woody Woodpecker"
+  "original": "Woody Woodpecker",
+  "portada": "carteles/p-spajaro-loco.jpg"
  },
  {
   "id": "batman-1968",
@@ -22143,7 +22191,8 @@ window.CATALOGO = [
     ]
    }
   ],
-  "original": "The Adventures of Batman"
+  "original": "The Adventures of Batman",
+  "portada": "carteles/p-sbatman-1968.jpg"
  },
  {
   "id": "mandibulin",
@@ -22170,7 +22219,8 @@ window.CATALOGO = [
     ]
    }
   ],
-  "original": "Jabberjaw"
+  "original": "Jabberjaw",
+  "portada": "carteles/p-smandibulin.jpg"
  },
  {
   "id": "pulpo-manotas",
@@ -22197,7 +22247,8 @@ window.CATALOGO = [
     ]
    }
   ],
-  "original": "Squiddly Diddly"
+  "original": "Squiddly Diddly",
+  "portada": "carteles/p-spulpo-manotas.jpg"
  },
  {
   "id": "calabozos-dragones",
@@ -22224,7 +22275,8 @@ window.CATALOGO = [
     ]
    }
   ],
-  "original": "Dungeons & Dragons"
+  "original": "Dungeons & Dragons",
+  "portada": "carteles/p-scalabozos-dragones.jpg"
  },
  {
   "id": "dinamita",
@@ -22251,7 +22303,8 @@ window.CATALOGO = [
     ]
    }
   ],
-  "original": "Dynomutt, Dog Wonder"
+  "original": "Dynomutt, Dog Wonder",
+  "portada": "carteles/p-sdinamita.jpg"
  },
  {
   "id": "fantasma-revoltoso",
@@ -22278,7 +22331,8 @@ window.CATALOGO = [
     ]
    }
   ],
-  "original": "The Funky Phantom"
+  "original": "The Funky Phantom",
+  "portada": "carteles/p-sfantasma-revoltoso.jpg"
  },
  {
   "id": "frankenstein-jr",
@@ -22305,7 +22359,8 @@ window.CATALOGO = [
     ]
    }
   ],
-  "original": "Frankenstein Jr. and The Impossibles"
+  "original": "Frankenstein Jr. and The Impossibles",
+  "portada": "carteles/p-sfrankenstein-jr.jpg"
  },
  {
   "id": "acuaman",
@@ -22332,7 +22387,8 @@ window.CATALOGO = [
     ]
    }
   ],
-  "original": "Aquaman"
+  "original": "Aquaman",
+  "portada": "carteles/p-sacuaman.jpg"
  },
  {
   "id": "princesa-caballero",
@@ -22359,7 +22415,8 @@ window.CATALOGO = [
     ]
    }
   ],
-  "original": "Ribon no Kishi"
+  "original": "Ribon no Kishi",
+  "portada": "carteles/p-sprincesa-caballero.jpg"
  },
  {
   "id": "robotech",
@@ -22386,7 +22443,8 @@ window.CATALOGO = [
     ]
    }
   ],
-  "original": "Robotech"
+  "original": "Robotech",
+  "cartel": "carteles/p-srobotech.jpg"
  },
  {
   "id": "birdman",
@@ -22413,7 +22471,8 @@ window.CATALOGO = [
     ]
    }
   ],
-  "original": "Birdman and the Galaxy Trio"
+  "original": "Birdman and the Galaxy Trio",
+  "cartel": "carteles/p-sbirdman.jpg"
  },
  {
   "id": "cantinflas-amigos",
@@ -22439,7 +22498,8 @@ window.CATALOGO = [
     ]
    }
   ],
-  "original": "Cantinflas Show"
+  "original": "Cantinflas Show",
+  "portada": "carteles/p-scantinflas-amigos.jpg"
  },
  {
   "id": "defensores-interplanetarios",
@@ -22464,7 +22524,8 @@ window.CATALOGO = [
      "Defensores Interplanetarios"
     ]
    }
-  ]
+  ],
+  "portada": "carteles/p-sdefensores-interplanetarios.jpg"
  },
  {
   "id": "huckleberry-hound",
@@ -22491,7 +22552,8 @@ window.CATALOGO = [
     ]
    }
   ],
-  "original": "The Huckleberry Hound Show"
+  "original": "The Huckleberry Hound Show",
+  "cartel": "carteles/p-shuckleberry-hound.jpg"
  },
  {
   "id": "pixie-dixie",
@@ -22518,7 +22580,8 @@ window.CATALOGO = [
     ]
    }
   ],
-  "original": "Pixie and Dixie and Mr. Jinks"
+  "original": "Pixie and Dixie and Mr. Jinks",
+  "portada": "carteles/p-spixie-dixie.jpg"
  },
  {
   "id": "leoncio",
@@ -22545,7 +22608,8 @@ window.CATALOGO = [
     ]
    }
   ],
-  "original": "Lippy the Lion & Hardy Har Har"
+  "original": "Lippy the Lion & Hardy Har Har",
+  "portada": "carteles/p-sleoncio.jpg"
  },
  {
   "id": "querido-maestro",
@@ -22627,7 +22691,8 @@ window.CATALOGO = [
      "36 · (Serie) (Ingluye Rótulos Con Informacion)"
     ]
    }
-  ]
+  ],
+  "portada": "carteles/p-squerido-maestro.jpg"
  },
  {
   "id": "un-dos-tres",
@@ -23195,7 +23260,8 @@ window.CATALOGO = [
      "La revolución francesa"
     ]
    }
-  ]
+  ],
+  "portada": "carteles/p-sun-dos-tres.jpg"
  },
  {
   "id": "super-raton",
@@ -23260,7 +23326,8 @@ window.CATALOGO = [
      "20 · Visitante planetario"
     ]
    }
-  ]
+  ],
+  "portada": "carteles/p-ssuper-raton.jpg"
  },
  {
   "id": "visto-para-sentencia",
@@ -23766,7 +23833,8 @@ window.CATALOGO = [
      "4x16 · A Golpe De Pincel"
     ]
    }
-  ]
+  ],
+  "cartel": "carteles/p-salf.jpg"
  },
  {
   "id": "al-este-del-eden",
@@ -23797,7 +23865,8 @@ window.CATALOGO = [
      "Parte 3"
     ]
    }
-  ]
+  ],
+  "portada": "carteles/p-sal-este-del-eden.jpg"
  },
  {
   "id": "canguros",
@@ -23872,7 +23941,8 @@ window.CATALOGO = [
      "cabecera de entrada y cierre"
     ]
    }
-  ]
+  ],
+  "portada": "carteles/p-scanguros.jpg"
  },
  {
   "id": "lleno-por-favor",
@@ -23923,7 +23993,8 @@ window.CATALOGO = [
      "Capítulo 13"
     ]
    }
-  ]
+  ],
+  "cartel": "carteles/p-slleno-por-favor.jpg"
  },
  {
   "id": "don-quijote",
@@ -24891,7 +24962,8 @@ window.CATALOGO = [
     ]
    }
   ],
-  "edad": "TP"
+  "edad": "TP",
+  "portada": "carteles/p-sisidoro.jpg"
  },
  {
   "id": "joven-indiana-jones",
@@ -25020,7 +25092,8 @@ window.CATALOGO = [
    }
   ],
   "genero": "Aventuras",
-  "edad": "7"
+  "edad": "7",
+  "cartel": "carteles/p-sjoven-indiana-jones.jpg"
  },
  {
   "id": "siete-vidas",
@@ -25273,7 +25346,8 @@ window.CATALOGO = [
     ]
    }
   ],
-  "edad": "12"
+  "edad": "12",
+  "portada": "carteles/p-ssiete-vidas.jpg"
  },
  {
   "id": "aquellos-maravillosos-70",
@@ -25401,7 +25475,8 @@ window.CATALOGO = [
     ]
    }
   ],
-  "edad": "12"
+  "edad": "12",
+  "portada": "carteles/p-saquellos-maravillosos-70.jpg"
  },
  {
   "id": "al-salir-de-clase",
@@ -25947,7 +26022,8 @@ window.CATALOGO = [
     ]
    }
   ],
-  "edad": "12"
+  "edad": "12",
+  "portada": "carteles/p-sal-salir-de-clase.jpg"
  },
  {
   "id": "siete-dias",
@@ -26060,7 +26136,8 @@ window.CATALOGO = [
    }
   ],
   "genero": "Ciencia ficción",
-  "edad": "12"
+  "edad": "12",
+  "portada": "carteles/p-ssiete-dias.jpg"
  },
  {
   "id": "dinosaurios-serie",
@@ -27127,7 +27204,8 @@ window.CATALOGO = [
     ]
    }
   ],
-  "edad": "TP"
+  "edad": "TP",
+  "portada": "carteles/p-sperros-cielo-serie.jpg"
  },
  {
   "id": "plats-bruts",
@@ -27826,7 +27904,8 @@ window.CATALOGO = [
     ]
    }
   ],
-  "edad": "TP"
+  "edad": "TP",
+  "portada": "carteles/p-svolando-voy.jpg"
  },
  {
   "id": "planeta-calleja",
@@ -27862,7 +27941,8 @@ window.CATALOGO = [
     ]
    }
   ],
-  "edad": "TP"
+  "edad": "TP",
+  "portada": "carteles/p-splaneta-calleja.jpg"
  },
  {
   "id": "buenafuente",
@@ -37725,7 +37805,8 @@ window.CATALOGO = [
     ]
    }
   ],
-  "edad": "12"
+  "edad": "12",
+  "portada": "carteles/p-sclub-de-la-comedia.jpg"
  },
  {
   "id": "el-zorro-peliculas",
@@ -37767,7 +37848,8 @@ window.CATALOGO = [
    }
   ],
   "genero": "Aventuras",
-  "edad": "7"
+  "edad": "7",
+  "portada": "carteles/p-sel-zorro-peliculas.jpg"
  },
  {
   "id": "mil-y-una-americas",
@@ -37844,7 +37926,8 @@ window.CATALOGO = [
     ]
    }
   ],
-  "edad": "TP"
+  "edad": "TP",
+  "portada": "carteles/p-smil-y-una-americas.jpg"
  },
  {
   "id": "corona-magica",
@@ -37921,6 +38004,7 @@ window.CATALOGO = [
     ]
    }
   ],
-  "edad": "TP"
+  "edad": "TP",
+  "portada": "carteles/p-scorona-magica.jpg"
  }
 ];
